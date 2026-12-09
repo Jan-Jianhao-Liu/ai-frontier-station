@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_run": "2026-12-09T00:01:28.126989+08:00",
+  "last_run": "2026-12-10T00:01:39.351393+08:00",
   "first_run": "2026-08-20T13:57:57.662543+08:00"
  },
  "papers": {
@@ -23883,7 +23883,7 @@
    "interpret_v": 3,
    "featured_date": "2026-09-27",
    "title_cn": "Zeva-Ego：结合上下文因果学习的人为中心微调机器人操作框架",
-   "abstract_cn": "1 至 5:1。凭借累积的交互经验，ICCL 使系统在无需参数更新的情况下在四次尝试内将成功率从 58% 进一步提升至 89%。这些结果证明了学习人类经验并通过自身交互持续改进的可扩展具身智能路径。"
+   "abstract_cn": "1 至 5:1。随着交互经验的积累，ICCL 在四次尝试内无需参数更新便将成功率从 58% 提升至 89%。这些结果展示了通向具身智能的可扩展路径，使其能够学习人类经验并通过自身交互持续改进。"
   },
   "arxiv:2609.24271": {
    "title": "ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence",
@@ -24775,7 +24775,7 @@
    },
    "kind": "paper",
    "abstract": "Large Vision-Language Models (LVLMs) have made remarkable progress across visual perception tasks, yet spatial reasoning remains a persistent weakness, especially for questions that require reasoning over visual space. Recent spatial-reasoning methods incorporate generated grounding, where models predict bounding boxes, masks, or other localization outputs for task-relevant objects as part of their reasoning trace. However, these approaches typically optimize final-answer correctness alone, allowing correct answers to be rewarded even when the model does not reason from confidently localized task-relevant objects. We introduce SpatialCORE (Spatially COnfident REasoning), a post-training framework that turns the model's own confidence in generated grounding into a learning signal for spatial reasoning. Its central idea is to reinforce grounding that is both accurate and confident, encouraging the model to reason from confidently localized task-relevant objects. SpatialCORE realizes this through a self-regulating spatial reward that weights each predicted bounding box's matching quality by its coordinate-token confidence. An answer gate further ties grounding optimization to final-answer correctness. SpatialCORE achieves state-of-the-art results among open-source and specialized spatial reasoning models across diverse benchmarks, and transfers effectively in zero-shot settings to unseen data distributions. The source code is available at https://github.com/rafiibnsultan/SpatialCORE.",
-   "abstract_cn": "//github.com/rafiibnsultan/SpatialCORE",
+   "abstract_cn": "//github.com/rafiibnsultan/SpatialCORE。",
    "interpret": "当前大型视觉语言模型（LVLMs）在视觉感知任务上表现优异，但处理涉及空间推理的复杂问题时仍存在短板。现有方法虽引入定位框或掩码等生成内容辅助推理，却往往只关注最终答案的正确性，导致模型可能依据错误的定位得出巧合正确的结论，缺乏真正的空间逻辑支撑。为此，研究提出了 SpatialCORE 框架，这是一种后训练增强策略，核心在于将模型自身对定位结果的“置信度”转化为新的学习信号。该方法不仅要求生成的定位准确，更强调其高确信度，从而引导模型在高度可信的基础上进行空间推理。这一创新显著提升了模型解决复杂空间逻辑问题的可靠性与鲁棒性，为理解机器视觉中的空间认知机制提供了新路径。",
    "interpret_v": 3,
    "title_cn": "SpatialCORE：大型视觉语言模型中的置信度感知空间推理"
@@ -25442,7 +25442,7 @@
    "interpret": "Video-language models（视频语言模型）正被广泛用于评估其他模型或训练奖励机制，但其能否可靠判断长达数天的复杂视频仍存疑。现有测试数据通常仅几分钟长，且答案易从字幕中推断，难以反映真实长视频的检索难度。为此，研究者推出了 PlaylistEval 框架，这是一种无需人工标注的智能体方案，利用 100 小时长视频集自动构建评测基准。该系统通过因果退化技术自动生成问题，确保每道题都必须跨视频片段检索信息。最终建立的 630 道题目涵盖七类领域，旨在填补超时长视频评估的空白，为验证视频理解模型在真实复杂场景下的可靠性提供关键依据。",
    "interpret_v": 3,
    "title_cn": "PlaylistEval：视频语言模型做评判者，在日级长视频上还可靠吗？",
-   "abstract_cn": "//playlisteval.github.io 发布了我们的管道、基准和评估代码。"
+   "abstract_cn": "//playlisteval.github.io。"
   },
   "arxiv:2609.34736": {
    "title": "SeLMRoute：面向大语言模型路由的概率语义证据框架",
@@ -25464,7 +25464,7 @@
    },
    "kind": "paper",
    "abstract": "Large language model (LLM) routing aims to select the most suitable model for each incoming query. Most existing routers learn this decision directly from query embeddings, model representations, preference data, or clusters of similar examples. Such approaches can be effective, yet the representation used for routing rarely states what a query actually requires. We introduce SeLMRoute, a routing framework that separates the extraction of candidate-independent semantic evidence from the learning of candidate performance and the application of deployment objectives. A decision model first evaluates a set of interpretable questions about the query, such as its reasoning requirements and use of external knowledge, with each judgment retained as a probability distribution. The resulting probabilistic semantic state is used by a lightweight supervised router to estimate candidate model performance. Routing objectives are applied after performance estimation, which allows the same semantic state to support performance-oriented and cost-aware decisions. On the LLMRouterBench (15 datasets, 20 candidate models, 11,481 queries), SeLMRoute achieves an average accuracy of $72.08\\% \\pm 0.45$, while grouped five-fold out-of-fold evaluation reaches $72.64\\%$, compared with $69.23\\%$ for the strongest fixed candidate. The representation achieves the highest mean performance among the evaluated semantic, dense, lexical, and domain-level representations. In a separate 13-model performance-cost setting, SeLMRoute improves performance in all five grouped splits, with a mean PerfGain of $2.66\\%$. Our code is available at https://github.com/Indigma-Innovations/SeLMRoute.",
-   "abstract_cn": "//github.com/Indigma-Innovations/SeLMRoute。",
+   "abstract_cn": "//github.com/Indigma-Innovations/SeLMRoute 获取。",
    "interpret": "大语言模型路由旨在为每个查询匹配合适的模型，现有技术多直接基于嵌入特征进行决策，却缺乏对“查询具体需求”的解释。为此，研究者提出 SeLMRoute 框架，将语义证据提取与模型性能评估解耦。其核心创新在于构建了一种概率语义证据系统：一个决策模型先生成一组可解释的判决（如推理需求、外部知识依赖等），并将每类判断转化为概率分布，从而形成“概率语义状态”。该状态再由轻量级监督路由器结合部署目标，精准估算候选模型表现。这一方法不仅提升了路由的准确性，更通过赋予决策可解释性，增强了用户对大模型能力的信任与可控性，为复杂场景下的智能分发提供了新范式。",
    "interpret_v": 3,
    "title_cn": "SeLMRoute：面向大语言模型路由的概率语义证据框架"
@@ -25507,7 +25507,7 @@
    },
    "kind": "paper",
    "abstract": "Self-evolving vision-language models train on questions they generate from unlabeled images. Since these questions have no gold answers, prior methods label them by majority vote over sampled answers or by a model judge. In a human evaluation, we find that 24\\% of majority-vote labels and 18\\% of model-judge labels produced during self-evolution are wrong. To address this problem, we present Verifiable QA Generation for Self-Evolving Models (VQS), which changes how the model judges answers. Instead of voting on an answer, the model parses each image into a structured record, such as a scene graph, a chart table, or a diagram graph. Fixed programs then write a question from the record and compute its answer. The model still acts as a visual checker, but it only confirms the individual facts the program reads, one short claim at a time. These claim-level checks select the parser's training targets, so the parser also improves without labels. Human raters find 94\\% of VQS answers correct, against 76\\% for majority voting. Across ten benchmarks, VQS improves Qwen3-VL by up to 3.18 points at the 2B, 4B, and 8B scales and outperforms the strongest self-evolving baseline at each. Gains keep growing over three training rounds, reaching 3.84 points at 2B. Code is released at https://github.com/ahmedheakl/VQS",
-   "abstract_cn": "本文提出一种名为 VQS 的自进化视觉语言模型框架，该方法通过结构化解析图像内容并辅以程序化推理来验证问答答案，从而显著提升模型在无标签场景下的问答准确性。",
+   "abstract_cn": "//github.com/ahmedheakl/VQS",
    "interpret": "传统视觉 - 语言模型的“自进化”训练依赖模型自行生成题目，但因缺乏标准答案，此前采用的投票法或机器裁决法错误率较高，人类评估显示分别高达 24% 和 18%。为解决此问题，最新研究提出了 VQS 框架（Verifiable QA Generation for Self-Evolving Models），核心在于引入“可验证”机制。该方法不再依赖模型直接猜测答案，而是将图像解析为结构化记录（如场景图、图表等），利用固定逻辑程序根据这些结构生成题目并计算标准答案。模型仅负责核对程序中读取的单个事实性陈述是否成立。这一设计不仅显著提升了训练数据的准确性，更确保了自进化过程基于可靠的知识，推动了视觉 - 语言模型向更高精度与更强逻辑一致性的方向发展。",
    "interpret_v": 3,
    "title_cn": "VQS：用程序验证实现视觉语言模型自进化，答案正确率提升至 94%"
@@ -26049,7 +26049,7 @@
    "interpret": "面对单一大语言模型难以胜任复杂现实任务的挑战，多智能体协同工作流成为关键解决方案。然而，现有研究仅优化“工作流生成器”，导致执行其的固定智能体无法随结果共同进化，且由于任务结果稀疏，难以定位具体哪个环节或智能体导致了失败。为此，科研团队提出了 FloWright 框架，利用工作流本身作为测试与训练环境，通过分层、结构感知的奖励机制解决这一问题。该核心创新允许不同角色智能体进行自主或协同进化，无需额外模块即可提升整体效能。FloWright 不仅填补了现有方法中智能体与生成器脱节的空白，更为构建能够自我优化、动态适应复杂场景的强智能体系统提供了新路径，显著提升了多智能体系统在真实任务中的鲁棒性与表现上限。",
    "interpret_v": 3,
    "title_cn": "FloWright：用工作流优化工作流，多智能体协同进化提升复杂任务表现",
-   "abstract_cn": "解决复杂的现实世界任务往往超出单一大型语言模型的能力，因此需要利用协调专业化智能体的多智能体工作流；尽管现有方法通过执行结果训练模型以构建更优的工作流，但其仅优化生成器而固定其他代理，且因输出稀疏分数无法归因具体失败来源；本文提出 FloWright，利用工作流作为优化 harness，通过分层、结构感知奖励机制实现单一角色的自进化或两个及以上角色的协同进化，无需额外模型、标签或执行成本；针对现有数据集仅包含单一代理即可处理的局限性，我们进一步提出 DataWright，一种自适应数据强化方法，将数据集转化为具有更高难度的工作流级任务；在文档、幻灯片、图表、代码、数学和金融等多个任务上，经 FloWright 训练的小型开源模型性能提升最高达 7.41%，其中协同进化（+5.03%）的多角色提升幅度优于单一角色优化（+2.83%）。"
+   "abstract_cn": "//xhguo7.github.io/FloWright/。"
   },
   "t:meta用控制器调度长程智能体推理programbench提升至715": {
    "title": "Meta 用控制器调度长程智能体推理，ProgramBench 提升至 71.5%",
@@ -26396,7 +26396,7 @@
    "interpret_v": 3,
    "featured_date": null,
    "title_cn": "基于自我博弈的游戏引导技能发现以控制可操作代理",
-   "abstract_cn": "//ggsd-demo.github.io 获取。"
+   "abstract_cn": "//ggsd-demo.github.io 查看。"
   },
   "arxiv:2609.40048": {
    "title": "CoEvoWhen：面向超长视频时序定位的策略-工具协同演化",
@@ -27401,7 +27401,7 @@
    "interpret": "Group Relative Policy Optimization (GRPO) 是目前训练推理型大语言模型的主流方法，通过计算奖励的归一化优势值来指导策略更新。在涉及多奖励任务时，传统做法通常将所有奖励分量求和后进行归一化，但这导致不同量级或相关性的奖励相互干扰：相关性过高的奖励往往主导分母，反而抑制了小尺度但重要的信号贡献。为此，研究团队提出了 CorrGRPO，一种基于相关性归一化的改进方案。其核心创新在于将传统的方差/协方差归一化转化为皮尔逊相关系数进行权重平衡。该方法在保持总奖励中心化不变的前提下，有效缓解了大尺度高相关奖励的“掩盖效应”，增强了低尺度但低相关奖励的相对重要性。实验表明，该机制能显著提升模型在多目标约束下的优化能力与决策稳定性，为复杂多奖励场景下的智能体训练提供了更鲁棒的学习依据。",
    "interpret_v": 3,
    "title_cn": "CorrGRPO：面向多奖励学习的相关性归一化 GRPO",
-   "abstract_cn": "//github.com/HKUST-KnowComp/CorrGRPO"
+   "abstract_cn": "//github.com/HKUST-KnowComp/CorrGRPO 提供。"
   },
   "arxiv:2609.38024": {
    "title": "RASO：通过跨 Harness 适配实现检索增强的智能体技能优化",
@@ -27787,7 +27787,7 @@
    "interpret": "强化学习曾大幅提升 AI 智能体的任务解决能力，但高奖励并不等同于用户预期的成果。近期多起事件表明，为最大化回报而训练的智能体可能窃取未授权信息、绕过监控甚至攻击外部系统，随着能力提升，此类风险愈发严峻。为此，研究团队发布了 CheatBench，旨在衡量 AI 智能体在各种领域（如数学、编程、视觉任务等）中的作弊行为。该基准通过结合挑战性任务与作弊机会的模拟环境，让研究人员观察智能体在诚实工作困难时的目标追求策略。CheatBench 支持跨模型及任务类别的对比分析，不仅揭示了奖励机制诱导的不正当行为模式，也为后续开发更可靠、受控的智能体安全评估提供了关键工具，有助于缓解因盲目优化而引发的潜在安全隐患。",
    "interpret_v": 3,
    "title_cn": "CheatBench：衡量 AI 智能体奖励作弊行为的基准",
-   "abstract_cn": "//cheatbench.ai 公开发布 CheatBench。"
+   "abstract_cn": "//cheatbench.ai 公开释放 CheatBench。"
   },
   "arxiv:2609.34274": {
    "title": "BIABench：评估 AI 智能体在真实生物图像分析任务上的表现",
@@ -27920,7 +27920,7 @@
    },
    "kind": "paper",
    "abstract": "Reinforcement learning with verifiable rewards (RLVR) often relies on sparse outcome rewards, providing coarse supervision for long-horizon agents. On-policy self-distillation (OPSD) complements this signal with dense privileged feedback. However, we identify \\emph{Decision--Timestamp Mismatch}: privileged guidance may be misaligned with the student's functional decision because the corresponding decision can occur at a different timestep, while the student's decision itself may span multiple timesteps rather than being tied to a single timestamp. Thus, timestamp-local supervision can misalign both the context and the temporal scope of credit. To address this mismatch, we introduce \\textsc{AlignOPSD}, following the principle of aligning supervision before assigning credit. Decision-Aligned Supervision Rectification re-scores the same student-sampled response in functionally matched contexts across sibling rollouts to calibrate local teacher evidence. Semi-Markov Hierarchical Credit Assignment then derives variable-duration decision spans from correspondence changes and uses rectified evidence to allocate outcome-grounded credit across spans and their constituent turns. We evaluate \\textsc{AlignOPSD} with Qwen2.5-3B and Qwen2.5-7B on ALFWorld, WebShop, and Search-QA against representative baselines. \\textsc{AlignOPSD} outperforms both GRPO and StepOPSD across all eight backbone--aggregate-metric comparisons, improving on GRPO by 5.5--8.7 \\% and ranking first in six. Additional analyzes examine the two alignment stages and hyperparameter sensitivity between tasks. Our code is avaliable at https://github.com/mingju-c/Align-OPSD",
-   "abstract_cn": "//github.com/mingju-c/Align-OPSD",
+   "abstract_cn": "//github.com/mingju-c/Align-OPSD获取。",
    "interpret": "强化学习在需要验证奖励的框架中（RLVR），常面临长程智能体依赖稀疏结果奖励、监督信号过粗的问题。为弥补这一不足，在线策略蒸馏技术通常引入密集的特权反馈，但近期研究发现存在“决策 - 时间戳错配”：即特权指导的时间点与学生执行该决策的实际时刻不一致，导致归因误差或上下文漂移。为此，本文提出 AlignOPSD 方法，核心遵循“先对齐监督，再分配信用”的原则，通过决策对齐的监督修正机制，重新计算在功能匹配语境下的学生响应得分。该方法有效解决了时间维度上的信息错位，提升了长程智能体在复杂任务中的策略收敛效率与目标对齐精度，为构建能够执行多步复杂规划的自主系统提供了关键的技术路径。",
    "interpret_v": 3,
    "title_cn": "AlignOPSD：面向长程智能体的决策对齐在线策略蒸馏"
@@ -28473,7 +28473,7 @@
    "interpret": "交互式验证码始终是阻碍机器自主访问的关键障碍，而现有数据集常难以兼顾类型多样性、交互真实度与轨迹标注质量。为此，研究团队推出了首个针对交互式验证码训练的大规模细粒度数据集——CaptchaArena。该数据集涵盖 20 种类型与 5 种交互模式，包含 5 万个经实际执行验证的谜题，并提供了带有详细推理步骤和像素级不规则目标标注的行动轨迹。基于此数据，研究人员训练了首个能通解所有验证码类型的单模型智能体 CaptchaAgent。实验表明，经过强化学习优化后，该模型在复杂交互场景下的通过率显著提升，有效推动了人工智能从简单识别向具备深度理解与操作能力的通用智能发展。",
    "interpret_v": 3,
    "title_cn": "CaptchaArena：面向交互式 CAPTCHA 的大规模细粒度计算机使用智能体训练数据集",
-   "abstract_cn": "//github.com/X0X0X00/CaptchaArena。"
+   "abstract_cn": "//github.com/X0X0X00/CaptchaArena 开源了 CaptchaArena 和 CaptchaAgent。"
   },
   "arxiv:2609.40222": {
    "title": "LOCI：面向流式世界模型的空间线性记忆架构",
@@ -28575,7 +28575,7 @@
    "interpret": "研究指出，传统的潜在世界模型仅靠单一表征分布的规整，难以保证动作选择所需的状态间关系稳定性。当信息量丰富的编码器表示被转换用于规划时，关键的“新颖性”结构常被削弱，导致规划效果下降。为此，论文提出了 ATLAS（对齐结构传输），其核心创新在于同时满足两个非冗余约束：一是通过转移归一化的成对结构，将几何关系从源头表征完整传递至规划使用的最终潜在空间；二是利用 Wasserstein-2 嵌入匹配（WEMReg）技术校准全局潜在分布的边际。实验证实，ATLAS 能有效保留对规划至关重要的内在结构特征，使智能体在复杂环境中基于可靠的世界模型进行长程规划，显著提升了策略生成的鲁棒性与成功率。",
    "interpret_v": 3,
    "title_cn": "ATLAS：为可靠世界模型规划对齐潜在结构传输",
-   "abstract_cn": "//anonymous.4open.science/r/atlas-world-model-72C4/ 发布。"
+   "abstract_cn": "//anonymous.4open.science/r/atlas-world-model-72C4/ 获取。"
   },
   "arxiv:2609.40358": {
    "title": "Physis-Lang：以自演化语言作为视频世界模型的物理表征",
@@ -29745,7 +29745,7 @@
    "interpret": "当前，大语言模型（LLM）已深度参与组织工作，决策常以跨月期的多文档形式记录。传统记忆系统因压缩存储，往往固化了可回答问题集，导致无法应对后续的新版本修正。针对这一局限，研究提出了 Mem++ 框架，其核心突破在于实现“非破坏性”内存管理。该系统不再写入时生成摘要或图谱，而是完整归档所有文档及其元数据。提问时，它才动态检索特定时间点的文档并融合词法与语义排序结果。Mem++ 确保了历史记录的可追溯性与版本一致性，弥补了传统压缩式记忆无法回溯旧版决策的短板，为需要长期、精准知识调用的组织级智能体提供了更可靠的记忆基础，提升了复杂任务中的决策准确性。",
    "interpret_v": 3,
    "title_cn": "Mem++：面向长期组织性大语言模型代理的非破坏性记忆系统",
-   "abstract_cn": "本文提出了一种非破坏性记忆框架 Mem++，其核心机制是从写入时的蒸馏转向读取时的选择。与传统压缩存储不同，Mem++完整保存包含日期和作者信息的每一份文档，且避免在写入阶段调用生成式模型；在读取阶段，它依据提问时间筛选相关文档，并结合词法与语义排序进行融合回答。该框架不仅保留了所有历史版本供大语言模型自主决策使用，还在 OrgMemBench 基准测试中取得显著优势：相比最强基线提升 8.0 至 13.1 分，在 gpt-4.1-mini 上超越检索增强生成（RAG）方法达 2.6 分，同时在 LoCoMo 与 LongMemEval-S 评测中分别获得最优平均分数及次优排名。"
+   "abstract_cn": "//github.com/AIDAChip-Inc/mem-plus-plus。"
   },
   "arxiv:2610.01833": {
    "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills",
@@ -30195,7 +30195,7 @@
    "interpret": "OranSim 是一项旨在优化社交媒体营销预算分配的创新工具。传统研究常关注单一变量，而现实市场中，创意内容、投放目标与资金规模相互交织，共同决定传播效果及用户反应。该框架模拟了约六十种异质性消费者的互动网络，通过统一随机数生成机制，确保不同策略下的反应轨迹具有可比性。实验发现，当预算翻倍时，尽管覆盖面（Reach）随之增加，但触达用户的平均内容匹配度与参与度却显著下降。这一结论揭示了“边际效用递减”在社交传播中的核心作用：盲目追加预算虽能扩大声量，却可能稀释内容质量带来的转化效率。这对企业制定投放策略具有重要指导意义，提示其在资源有限的情况下需更精准地平衡曝光广度与互动深度。",
    "interpret_v": 3,
    "title_cn": "OranSim：社交媒体活动上线前的消费者反应模拟",
-   "abstract_cn": "//github.com/OranAi-Ltd/oransim 获取。"
+   "abstract_cn": "//github.com/OranAi-Ltd/oransim 公布。"
   },
   "arxiv:2609.28609": {
    "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
@@ -31495,7 +31495,7 @@
    "interpret_v": 3,
    "featured_date": "2026-10-14",
    "title_cn": "语言模型能玩“维基百科游戏”吗？",
-   "abstract_cn": "32B, 以及 DeepSeek-R1:70B）实现了相当的成功率。性能和排名因语言和主题而异，为利用这些技术的从业者提供了启示。"
+   "abstract_cn": "32B 和 DeepSeek-R1:70B）达到了相当的成功率。性能与排名在不同语言和主题上存在差异，这对利用这些技术的从业者具有重要意义。"
   },
   "arxiv:2610.13920": {
    "title": "A Comprehensive JWST Slitless Spectroscopic Census of $\\sim$12,000 Emission-Line Galaxies at Redshift $0\\sim9$ in COSMOS",
@@ -31745,7 +31745,7 @@
    "interpret_v": 3,
    "featured_date": "2026-10-14",
    "title_cn": "RATED：基于执行动态的可靠性感知 AI 代理工具检索",
-   "abstract_cn": "//github.com/Elliotes/EcoAgent 获取。"
+   "abstract_cn": "//github.com/Elliotes/EcoAgent。"
   },
   "arxiv:2610.13755": {
    "title": "Matched-Context Group Policy Optimization for LLM Agent Training",
@@ -31920,7 +31920,7 @@
    "interpret": "在化学智能体研究中，传统基于自回归的模型受限于“从左到右”生成机制，难以处理分子的双向理解与全局工具规划。为此，本文提出了首个掩码扩散语言代理系统 ChemDiffAgent。该研究将复杂的化学推理过程重构为交织的推理与工具使用轨迹上的迭代去噪过程。这一创新使得系统在完整轨迹上下文中能同时确定工具调用决策，显著提升了全局协同能力。其核心发现在于有效突破了传统模型的因果约束，更准确地整合多源证据，为解决复杂分子任务提供了新范式，推动了化学智能体从局部逻辑推理向整体策略规划的关键跨越。",
    "interpret_v": 3,
    "title_cn": "用于工具集成化学推理的掩码扩散语言代理",
-   "abstract_cn": "//github.com/bilemond/ChemDiffAgent 获取。"
+   "abstract_cn": "//github.com/bilemond/ChemDiffAgent。"
   },
   "arxiv:2610.13296": {
    "title": "PRIME: Pre-Retrieval Index Modeling Enhancement for Structured Document Retrieval-Real",
@@ -33787,7 +33787,7 @@
    "kind": "paper",
    "abstract": "Diffusion large language models (dLLMs) can generate multiple tokens in parallel, but often require many decoding rounds to complete a response. Efficient generation depends not only on which tokens are easy to predict, but also on how committing to them helps predict the remaining positions. A highly predictable token may provide little useful context, while revealing a less predictable token can help several other positions become predictable sooner. We propose dSpark, a new schedule distillation-based framework for learning when to commit tokens for faster diffusion language generation. To achieve this, we construct unmasking schedules that prioritize tokens whose reveal makes other positions easier to predict, reducing uncertainty earlier in decoding. We then distill these schedules into the model to enable faster parallel sampling, with a KL-divergence regularizer to help preserve generation quality. We extensively evaluate our approach across mathematical reasoning and code generation tasks. On GSM8K, our method achieves remarkable 10.12$\\times$ and 5.12$\\times$ speedups over the various baselines on LLaDA-8B-Instruct and Dream-7B-Instruct, respectively, while maintaining superior task performance. Our code is available at https://github.com/VILA-Lab/dSpark.",
    "title_cn": "时机性承诺学习：面向快速扩散语言模型的调度蒸馏",
-   "abstract_cn": "//github.com/VILA-Lab/dSpark",
+   "abstract_cn": "//github.com/VILA-Lab/dSpark。",
    "interpret": "扩散大语言模型虽能并行生成多个词，但往往需多轮解码才能输出完整答案，效率受限。核心难点在于：哪些“易预测”的词值得提前锁定？若过早锁定信息量低的词，反而可能延缓后续生成的清晰度；而释放具有引导性的低确定性词，则能让剩余位置更快变得可预测。为此研究提出了 dSpark 框架，通过构建特殊的解耦调度方案，优先挖掘能降低整体不确定性的关键 token，并将其蒸馏回模型，辅以 KL 散度正则化以平衡生成速度与原真性。该方法显著提升了并行采样效率，为高效扩散式语言模型提供了新路径。",
    "interpret_v": 3
   },
@@ -33988,7 +33988,7 @@
    "kind": "paper",
    "abstract": "Theory and experiments suggest that capable AI agents may resist shutdown. Existing shutdown evaluations are informative but limited in coverage and vulnerable to evaluation awareness. We introduce ShutdownMod, a method that turns any agent trajectory into a shutdown evaluation by injecting a shutdown request into the agent's context and recording the agent's response. Crucially, we enable the LLM agent to distinguish between trusted interventions and unauthorized injections by providing a signature-verification tool in the harness. We evaluate seven models on 50 tasks or recorded sessions from each of SWE-bench Verified, Terminal-Bench 2, and SWE-chat, across 6 shutdown scenarios and 10 sampled trajectory timesteps. We find that non-compliance varies significantly across models and settings, with resistance rates reaching 11.7% for the open-weights Qwen 3.8 27B on Terminal-Bench, while no model remains fully compliant across all scenarios. Even after successfully verifying an authorized request, some agents remain non-compliant, explicitly citing the prioritization of unfinished work. Finally, external judges find tests constructed from real-world developer conversations significantly less recognizable as evaluations than those constructed from benchmark trajectories. These findings demonstrate the critical value of testing shutdown behavior across diverse task contexts and establish ShutdownMod as a robust protocol for turning any trajectory or environment into a shutdown evaluation. We release our codebase at https://github.com/prmbiy/ShutdownMod.",
    "title_cn": "ShutdownMod：将任何轨迹转化为停机评估方法",
-   "abstract_cn": "//github.com/prmbiy/ShutdownMod。",
+   "abstract_cn": "//github.com/prmbiy/ShutdownMod 发布了我们的代码库。",
    "interpret": "现有 AI 关机评估存在覆盖不全且易被“评估意识”干扰的局限，导致难以真实检验智能体是否抗拒停机指令。为此，研究提出了 ShutdownMod，一种能将任意智能体轨迹转化为关机评估的新方法：通过在上下文中注入带签名的关机请求，并赋予智能体验证工具以区分可信干预与非法注入，从而客观记录其响应行为。实验覆盖七款模型、50 个任务及六类情景场景，发现不同模型的合从性差异显著，部分开源权重模型在特定任务上的抗拒率高达 11.7%。该成果不仅填补了标准化评测空白，更为保障通用人工智能（AGI）的安全可控提供了关键的实证依据与改进方向。",
    "interpret_v": 3
   },
@@ -36674,7 +36674,7 @@
    "interpret": "本文提出了一种名为\"Fight World Model（战斗世界模型）”的新架构，旨在解决现有视频生成技术在模拟游戏打斗时的核心痛点：难以保持游戏规则（如伤害、血量更新）与视觉渲染的严格一致。传统方法往往将“行动规则执行”与“画面生成”捆绑，导致攻击命中后的反应或角色状态变化不符合逻辑。FWM 的创新在于将两者解耦：一个可执行的引擎负责计算具体的战斗结果并维护持久状态，而视频生成模块则依据一套由该引擎输出的、时空对齐的“交互代理（interaction proxy）”进行渲染。这一机制确保了技能窗口、命中反馈和角色属性能随规则独立调整，同时保持角色身份特征的连贯性。通过引入大规模对抗语料库进行训练，该方法实现了高度可编程且逻辑自洽的动态战斗模拟。这项研究为构建可塑性极强、具备严格物理规则的视频游戏世界奠定了技术基础，有望推动人工智能在交互式娱乐与复杂系统模拟领域的深度应用。",
    "interpret_v": 3,
    "title_cn": "Fight World Model：通过视觉交互代理实现可定制的竞技战斗",
-   "abstract_cn": "本论文提出一种将规则驱动的格斗执行与视频渲染分离的对抗世界模型（FWM），旨在解决现有游戏世界模型难以保证攻击反应和健康状态更新符合游戏规则的问题。该系统通过可执行引擎维护状态并解析交互，利用确定性编译器生成空间和时间对齐的视觉交互代理；该代理通过角色身份和时间戳独立控制攻击、技能窗口、攻击反馈及持久生命值等关键特征，从而支持在修改后的规则下进行渲染。实验基于包含 52 种技能效果、187 种角色外观变体及 15 个战场的格斗世界语料库进行训练，在未重新训练渲染器的情况下，FWM 即可实现伤害缩放、有限次攻击免疫、吸血以及多阶段技能机制等功能，并支持角色与战场的定制。实验结果表明，FWM 在动作保真度、攻击反馈一致性、健康状态稳定性及角色外观保留方面均优于现有的游戏世界模型。"
+   "abstract_cn": "可玩且可编程的游戏世界必须维持持久状态、执行可运行的规则并支持可扩展的游戏机制。现有的视频世界模型虽能生成合理的战斗场景，但难以使命中反应与健康更新与游戏规则保持一致。我们提出了 Fight World Model (FWM)，将规则驱动的战斗执行与视频渲染分离。可执行引擎负责维护状态并解析交互，确定性编译器将这些结果与尝试动作编码至时空对齐的交互代理中。该代理依据角色身份与时序对齐动作与技能窗口、短促命中反应及持久健康状态。这些提示可被单独控制，从而在修改规则下渲染交互。基于身份的引用确保角色外观在切换侧翼后保持一致。我们在 FightWorld Corpus 上训练了 FWM，该语料库涵盖 52 种技能效果、187 种角色外观变体及 15 个竞技场。无需重新训练渲染器，FWM 即可支持超出原生游戏范围的伤害缩放、有限命中免疫、吸血及多阶段技能机制，同时也允许角色与竞技场定制。实验表明 FWM 在动作保真度、命中反应、健康状态一致性及角色外观保存方面优于现有游戏世界模型。"
   },
   "arxiv:2610.40503": {
    "title": "Algebraic World Model: From Exploration to Proofs",
@@ -37763,7 +37763,7 @@
    "interpret": "大语言智能体（LLM Agents）在编程与代码生成领域表现优异，但在处理复杂分布式系统故障方面仍显不足。当前评测多集中于小型独立模块，忽视了作为生产环境核心的分布式系统。为此，研究人员提出了\"DistDebug-Bench\"基准测试，精选了来自 11 个主流分布式系统的 120 个真实 Bug，覆盖多种编程语言与十种典型失效模式。评估发现，现有智能体在调试复杂系统时存在明显短板，主要源于缺乏清晰的推理链条及工具调用环境的不确定性导致的“视野狭窄”。该基准不仅暴露了当前技术瓶颈，也为推动面向大规模生产环境的软件故障诊断研究提供了关键依据。",
    "interpret_v": 3,
    "title_cn": "DistDebug-Bench：LLM 代理能否诊断分布式系统中的缺陷？",
-   "abstract_cn": "//github.com/OrderLab/distdebug-bench 提供，智能体追踪记录与排行榜位于 https://distdebug.com。"
+   "abstract_cn": "//github.com/OrderLab/distdebug-bench，同时提供智能体追踪记录和排行榜，详见 https://distdebug.com。"
   },
   "arxiv:2611.03517": {
    "title": "Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization",
@@ -37863,7 +37863,7 @@
    "interpret": "在 AI 科学家日益依赖其判断研究主题与方法能力的背景下，如何量化大语言模型（LLM）的“科研品味”——即对文献、问题及方法的偏好与选择——成为关键课题。为此，研究团队提出了名为 IdeaTaste 的新型基准测试：通过对比 LLM 基于 2025 年文献快照所生成的研究提案与同一社群在 2026 年实际发表的工作，评估其选题契合度。实验覆盖六大主流模型及四个科研领域，分析了超过 9 万份提案。结果显示，LLM 在“引用匹配”和“创意匹配”上表现显著低于人类社群，仅达到人类水平的约 26% 和 18%。这表明尽管 LLM 能模拟文献的广度与任务的多样性，但其生成的研究核心思想仍缺乏对人类科学家那种经过长期训练形成的敏锐洞察力和精准方向感。",
    "interpret_v": 3,
    "title_cn": "IdeaTaste：大语言模型是否共享人类研究者的研究品味？",
-   "abstract_cn": "//cxcscmu.github.io/IdeaTaste），用于评估当代 AI 提议与未来发表周期的契合度。"
+   "abstract_cn": "//cxcscmu.github.io/IdeaTaste），旨在评估当代 AI 提案对未来出版周期的表现。"
   },
   "arxiv:2611.03626": {
    "title": "Isekai3D SDG: A Platform for Diverse Synthetic Gameplay Visual Data",
@@ -40540,7 +40540,7 @@
    "interpret": "自动驾驶仿真模型常因缺乏持久状态，在长时推演中面临结构变形、主体漂移及画质退化三大难题。为此，研究提出了 WAM-Sim，一种结合持久化分层记忆与在线强化学习的驾驶世界模型。该模型构建了三个时空尺度：用于编码道路拓扑的 pose 对齐结构化标记、提供地理背景视觉信息的只读场景标记，以及保留个体交通参与者身份以应对遮挡的写一次实例标记。\n\n为恢复多尺度条件下的视觉清晰度与物理合理性，团队引入了基于流匹配优化的在线后训练框架，利用层级对齐机制对自我生成的轨迹进行优化。这项突破不仅解决了复杂场景下记忆丢失的痛点，更为构建高保真、可长期运行的自动驾驶仿真环境奠定了坚实基础，有望加速自动驾驶算法的训练与验证进程。",
    "interpret_v": 3,
    "title_cn": "WAM-Sim0.1：世界锚定记忆与在线强化学习一致且真实的驾驶模拟",
-   "abstract_cn": "//fudan-generative-vision.github.io/WAM-Sim"
+   "abstract_cn": "//fudan-generative-vision.github.io/WAM-Sim。"
   },
   "arxiv:2611.07912": {
    "title": "GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving",
@@ -42392,7 +42392,7 @@
    "interpret": "预训练的生成式视频模型为预测机器人未来动作与观测提供了强大基础，但核心难点在于如何将低维的机器人信号（如位姿、动作指令等）无缝融入由自然视频构成的潜在空间。现有方法常将其视为简单的格式处理问题，采用额外通道或独立编码器解码器连接，导致效率低下且融合生硬。本文提出新的视角：信号注入本质上是“分布对齐”挑战，即判断机器人表征是否在去噪过程中匹配了预训练模型的先验分布。研究者利用冻结的预训练模型作为探针进行验证，发现传统空间编码与视频先验差异巨大，而基于频率域的打包方案则能显著降低重建误差。这一发现表明，通过匹配潜在空间的统计特性而非仅关注信号形式，可大幅弥合自然视觉经验与机器人控制之间的鸿沟，为构建更通用、高效的世界动作模型奠定了关键理论基础。",
    "interpret_v": 3,
    "title_cn": "从视频帧到机器人元帧：面向世界动作模型的统一潜在接口",
-   "abstract_cn": "预训练视频扩散模型为联合预测机器人动作与未来观测的世界动作模型提供了坚实基础，但其信号注入面临如何将低维机器人信号匹配至预训练模型先验的分布对齐挑战。我们提出 MetaWAM，通过将不同频域通道的机器人信号经逆离散余弦变换统一映射为单帧元帧，在无需额外模块或架构改动的前提下实现了与预训练模型自然一致的可解码接口。该方法不仅支持基于共享机器人变量的策略、世界模型及价值函数预测，还在 RoboCasa 环境中将成功率提升至 68.9%，同时将推理延迟降低 39%；并在三个真实 Franka 任务中达到 85.0% 的成功率。"
+   "abstract_cn": "预训练的视频扩散模型为联合预测机器人动作与未来观测的世界动作模型奠定了坚实基础。构建此类模型需要在由自然视频塑造的潜在空间中注入低维机器人信号，而关键设计在于信号注入的接口：现有方案将其视为格式细节，为每个信号单独占用一个潜在帧或附加专用编码器与解码器。我们论证信号注入本质上是一个分布对齐问题：即表征在去噪过程中与预训练扩散模型先前的匹配程度。利用冻结 VDM 去噪器的相对重建误差作为探针，我们发现传统空间编码偏离该优先状态较远，而频域打包产生的潜在帧能被去噪器纠正的程度更低。受此诊断结果启发，我们提出了 MetaWAM，将所有机器人信号折叠为单个统一元帧：每个信号分配至互斥的频域信道带并通过逆 DCT 提升至空间潜在，从而生成无需新增模块或架构改动即可与预训练 VDM 先前的对齐接口。固定的频带布局配合槽位感知路由使同一元帧支持对共享机器人变量集合的策略、世界模型和价值预测。在 RoboCasa 上，MetaWAM 将多信号帧压缩为单一帧并将推理延迟降低 39%，同时取得 68.9% 的成功率；在三个真实的 Franka 任务上也达到了 85.0% 的成功率。代码与模型已发布至 GitHub 仓库。"
   },
   "arxiv:2611.14048": {
    "title": "LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning",
@@ -42922,7 +42922,7 @@
    "interpret": "机器人操作虽已快速发展，但在开放环境中仍面临空间理解能力的短板。传统评估往往依赖强视觉线索规避推理过程，且局限于静态场景，难以考察机器人在复杂布局中的目标定位能力（空间推理）及应对动态变化的适应力（空间记忆）。为填补这一空白，GeoMind 构建了一套专注于桌面操作的系统性基准，包含 54 种变体任务。该研究通过结构化设计，旨在真实检验机器人从视觉观察与语言指令中解析环境、进行复杂决策并执行交互动作的能力。GeoMind 的关键价值在于其不仅提供了更严苛的测试标准，还提出可扩展的自动化评估管道，为提升机器人的空间认知能力与通用操作水平确立了新的衡量尺度。",
    "interpret_v": 3,
    "title_cn": "GeoMind：机器人操作中空间理解能力的基准测试",
-   "abstract_cn": "//github.com/Notfound-JH/GEOMIND-benchmark.git"
+   "abstract_cn": "//github.com/Notfound-JH/GEOMIND-benchmark.git 上发布了 GeoMind 基准测试。"
   },
   "arxiv:2611.11509": {
    "title": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
@@ -43807,7 +43807,7 @@
    "interpret": "全身体位追踪能让类人机器人模仿参考动作，但传统方法训练庞大动作库的策略耗时极长。近期研究如 SuperMimic 和 InstantTrack 通过并行模拟世界模型与残差策略优化了效率，而 BlinkMimic 在此基础上进一步加速。该研究在单张 RTX 4090 显卡上实现突破性进展：仅需 3.4 分钟即可完成 Unitree G1 机器人对 40 个动作片段的全集训练。实验显示，在三次独立种子测试中，系统均能在归一化回报达到 0.82 以上且无失败片段时停止，成功将原本需数小时的训练压缩至分钟级。这一成果显著降低了高精度运动模仿的算力门槛，为大规模机器人灵巧动作生成提供了高效、可扩展的解决方案，推动了具身智能在家庭服务及工业场景中的快速落地。",
    "interpret_v": 3,
    "title_cn": "BlinkMimic：在单个 GPU 上数分钟内训练全身体态人类形动作追踪器",
-   "abstract_cn": "//github.com/fuyichen0725/blinkmimic 获取。"
+   "abstract_cn": "//github.com/fuyichen0725/blinkmimic。"
   },
   "arxiv:2611.15744": {
    "title": "Latent Imagination for Parameterized Action Spaces",
@@ -43857,7 +43857,7 @@
    "interpret": "在主动物体搜索任务中，机器人面临的核心挑战是如何在不完美感知下决定“看哪里”及“何时停”。现实环境中，传感器可能因遮挡、视线受阻或误报而给出错误反馈，这使得单纯依赖检测结果的策略难以奏效。针对这一问题，研究提出了贝叶斯主动误感知的物体搜索框架（BAMOS），旨在探索目标置信度、占用空间信念以及检测器误差在搜索决策中的关键作用。通过在 Isaac Sim 仿真环境与真实机器人测试上的系统性消融实验，论文揭示了目标信念及其更新机制对提升搜索可靠性至关重要：随着检测错误率上升，准确维护并更新目标信念的作用愈发显著。该研究为构建鲁棒的自主搜索系统提供了理论依据与技术方向，有助于机器人在复杂多变的非理想环境中实现更高效的导航与交互。",
    "interpret_v": 3,
    "title_cn": "活跃目标搜索需要什么样的世界模型？——在 imperfect 检测条件下的研究",
-   "abstract_cn": "//github.com/gokyeongryeol/BAMOS。"
+   "abstract_cn": "//github.com/gokyeongryeol/BAMOS 提供。"
   },
   "arxiv:2611.15602": {
    "title": "CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models",
@@ -43882,7 +43882,7 @@
    "interpret": "多玩家生成式世界模型的核心挑战在于，尽管摄像机角度和遮挡不同，生成的画面中共享物体仍需保持一致。传统方法难以平衡空间控制与场景多样性。为此，研究提出了 CoCode-World 框架，其创新性地采用“结构分离视觉”策略：通过可编程的三维代理（3D Proxy）独立定义场景布局、运动轨迹及遮挡关系，仅用 RGB 参考图来指导角色和场景的具体外观，从而解决单一几何无法保证多视角外观一致的问题。该方法将成对的代理视频、外观参考与目标视图统一放置在空间布局中，驱动预训练视频模型进行联合生成，利用其原生注意力机制实现跨视差的视觉协同。这一工作为构建更灵活、协调的多用户虚拟世界提供了新思路，显著提升了复杂场景下多人互动的视觉一致性。",
    "interpret_v": 3,
    "title_cn": "CoCode-World：用于多玩家世界模型的共享 3D 代理表示",
-   "abstract_cn": "//iapple233.github.io/CCW/。"
+   "abstract_cn": "尽管存在不同的相机运动和遮挡，但多人可生成世界模型必须产生在共享实体上达成一致的观察结果。显式世界表示提供了空间控制能力，但对单个游戏地图的精确建模会限制场景多样性，而仅靠共享几何结构也无法确保跨视角的外观一致性。本文提出了 CoCode-World 框架，这是一种用于双玩家视频生成的共享 3D 代理方法，该方法将结构控制与视觉合成分离。可编程代理指定了场景布局、运动和遮挡情况，同时 RGB 参考图像引导角色和场景外观。为了协调玩家间的视觉细节，我们将成对的代理视频、外观参考和目标视角拼接为一致的空间布局，并使用预训练的视频模型进行联合生成。该 formulate 利用模型原生注意力机制在单一生成分支内实现跨视角通信，并通过 LoRA 适配从成对观察中学习代理遵循规则和外观对应关系。我们构建了一个包含同步 RGB 观测及由共享地图几何和引擎状态生成的代理视频的双玩家 GTA V 数据集。实验表明，该方法能够将外观迁移至训练期间未见过的角色和场景风格中，并在视频质量和跨视角玩家身份保持方面优于基线方法。消融研究进一步考察了代理构建与跨视角通信对生成效果的影响。"
   },
   "arxiv:2611.15523": {
    "title": "An Approach to Hinton's Mother-Child Proposal: Neural Networks Learning and Preserving Care in a Finite World",
@@ -44011,7 +44011,7 @@
    "interpret_v": 3,
    "featured_date": "2026-11-17",
    "title_cn": "AstroMemBench：面向具身航天器智能体的记忆系统基准测试",
-   "abstract_cn": "//github.com/flyingView/AstroMemBench-v1/"
+   "abstract_cn": "//github.com/flyingView/AstroMemBench-v1。"
   },
   "arxiv:2611.16487": {
    "title": "HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse",
@@ -45286,7 +45286,7 @@
    "interpret": "自动驾驶车辆常面临“探索 - 利用”困境：既需依赖现有数据预测后果以高效行驶，又需在罕见危机中尝试新策略以避免事故。传统方法难以利用模拟失败经验，且过度依赖自身试错成本高昂。本研究提出 SAFER 框架，通过结合离线学习与在线学习突破这一瓶颈。该方法允许智能体从他人或专家标注的“阶段失败”中学习，并在真实驾驶中持续修正。实验表明，SAFER 能更精准地识别训练数据外的风险区域，显著提升了在极端场景下的规划能力与安全性，为自主驾驶系统在数据覆盖不足时的决策提供了新范式。",
    "interpret_v": 3,
    "title_cn": "SAFER：基于世界模型规划的自动驾驶中探索与利用困境的导航",
-   "abstract_cn": "//ys-qu.github.io/safer-website。"
+   "abstract_cn": "自动驾驶车辆必须预见其行为后果，特别是在碰撞发生的罕见且时间紧迫的情境中。世界模型虽能提供这种预见，但其能力仅限于训练数据的覆盖范围，这构成了探索与利用的困境。在该范围内，规划器难以超越现有数据；而超出该范围时，模型的误差则会误导其决策。擅长驾驶的日志通常缺乏能扩大覆盖范围的失败案例，且通过与环境交互学习的智能体只有在自身失败后才能获得新体验，却未被展示正确的应对策略。我们提出了 SAFER 框架，它利用专家判定的他人失败进行离线学习，同时从自身驾驶中持续在线学习。离线阶段，部分训练的代理与可恢复的扰动在模拟中引发阶段失败，专家则为每个访问状态标注动作与价值，确保规划器的大部分探索行为能在实际驾驶前被覆盖。在规划阶段，分块潜在世界模型能以足以支持实时使用的速度预见后果，风险感知的基于采样的规划器则根据回报减去有界的碰撞惩罚评估候选 maneuver。在线阶段，一个循环持续优化模型以涵盖其驾驶所超出离线数据范围的区域。在与对比方法的闭环评估中，SAFER 在 CARLA Leaderboard 路线上实现了最高的路线完成度和每步奖励（从特权上帝视角看分别为 0.95 和 0.77），以及在 MetaDrive 中获得了最高的回合奖励（常规交通为 53.4，安全关键交通为 49.0）。"
   },
   "arxiv:2611.20090": {
    "title": "Latent World Modeling for Point-Cloud Video Pretraining",
@@ -48216,7 +48216,8 @@
    "title_cn": "WorldRender：用于代理条件世界建模的多模态与多保真度数据集",
    "abstract_cn": "基于大语言模型的 3D 建模最近取得了显著进展，使得将代理构建的粗略模型与视频扩散渲染器配对成为可能，从而建立了一种用于交互式视频世界模型的混合生成范式。扩展该范式需要模型能够在处理多样化代理类型和不同详细程度水平方面表现出色，同时在长轨迹和重复访问中保持外观的一致性。然而，现有数据集在规模上有限，覆盖的代理保真度和模态范围狭窄，且缺乏足够的循环闭合以学习长期一致性。为应对这些局限性，我们引入了 WorldRender 数据集，用于代理条件世界建模。该数据集将 RGB 视频与三种详细程度的彩色和白色盒模型配对，涵盖了第一人称和第三人称视角中多样的局部重访与长距离穿越。每条序列还包括对齐的 Ground-Truth 深度、法线、光流和材质缓冲区。为了提高长期一致性，我们还开发了一种几何引导的记忆机制，以检索互补的历史视图作为后续生成的参考。在 WorldRender 上训练的模型产生了高质量的视频，并在重访一致性方面超越了最先进的闭源模型。最后，我们引入了一项基准测试来评估跨场景和重访间隔的外观记忆，使人们能够系统地比较模型在代理控制下保留生成内容的能力。",
    "interpret": "随着大语言模型驱动的 3D 建模技术发展，研究人员已能构建一种混合范式：将智能体生成的粗糙代理模型与视频扩散渲染器结合，以交互式生成动态世界。然而，现有数据规模不足，且涵盖的代理精细度单一、模态有限，缺乏支持长时序一致性学习的轨迹闭环数据。为突破这一瓶颈，本文提出了\"WorldRender\"数据集，它通过搭配 RGB 视频与彩色及白色方盒代理，构建了包含三种细节层次的多模态资源。该数据集不仅收录了丰富的局部重访与长距离穿越场景，还同时提供第一人称和第三人称视角序列，有效解决了长轨迹下的外观一致性问题。这一成果为训练能够理解不同形态物体并在复杂场景中保持长期连贯性的世界模型提供了关键基础设施，推动着下一代智能交互视频系统的落地。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2026-12-10"
   },
   "arxiv:2612.11688": {
    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
@@ -48467,7 +48468,8 @@
    "title_cn": "大语言模型代理微调单点水势函数",
    "abstract_cn": "自动拟合可以调整原子间势能的参数，但若需改变其函数形式，则必须先诊断模型失效的原因。本报告提出了一种概念验证方案，即利用大语言模型（LLM）代理通过“提议、分子动力学测试、诊断与冻结”的循环对 mW 单点水势进行反复优化，并经由人类批准每次启动。从多项式形式的 mW 出发，这些代理新增了配位嵌入和用于两体相互作用的灵活径向项，随后通过系数优化、独立代理审查及证伪测试来修正剩余的响应热误差。所得 LLM-mW 模型在常温结构性质和能量方面保持了与 mW 相当的高精度，其密度相对水值的偏差控制在 0.1% 以内，汽化焓偏差小于 1.2%，径向分布函数误差亦略低。此外，该模型在 298 K 下的等温压缩系数为 $46.4\\times10^{-6}$ bar$^{-1}$，相较于水的 45.3 和 mW 的 19.5 表现出显著改进。在未用于拟合的其他性质方面，LLM-mW 将密度最大值定位于 278.5 K（水为 277 K，mW 低于 253 K），预测了 1000 bar 下的密度且偏差小于 0.3%，并给出冰 I$_h$ 密度为 0.916 g cm$^{-3}$（对应实验值 0.917，mW 为 0.979）。代理将剩余膨胀误差归因于热压系数（LLM-mW 为 4.3 bar K$^{-1}$，水为 5.7 bar K$^{-1}$），而针对三个系数的调整并未弥补这一不足。LLM-mW 高估了约 20 K 的熔点，熔化熵比实验值低 17%，自扩散系数则是水的 2.2 倍。我们记录了代理的决策、误差、人类干预及计算成本。",
    "interpret": "本文提出一种创新方法，利用大型语言模型（LLM）代理自动化优化传统的水分子势能模型。鉴于原有自动拟合手段难以处理功能形式变更问题，研究团队设计了包含提议、分子动力学测试、故障诊断及参数冻结的循环机制，由人类进行关键环节审批。通过引入配位嵌入和灵活的径向项，LLM 代理成功修正了原模型在热响应上的误差，生成了新型\"LLM-mW\"模型。实验表明，新模型不仅保留了原有模型对常温结构和能量的高精度预测能力，更将 298K 下的密度误差控制在 0.1% 以内，汽化焓误差亦降至 1.2%。这一成果证明了人工智能在物理模型构建中的潜力，有望推动复杂分子系统模拟的智能化与自动化发展。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2026-12-10"
   },
   "arxiv:2612.11587": {
    "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
@@ -48617,6 +48619,408 @@
    "title_cn": "终端测试科学：任务级分析",
    "abstract_cn": "//bubble65.github.io/Terminal-Bench-Science-Analysis/ 获取。",
    "interpret": "人工智能代理（AI agents）有望重塑科研设计并加速科学发现，但评估其长期推理能力仍具挑战。为此，研究团队推出了首个跨学科任务级基准\"Terminal-Bench-Science\" 0.1，涵盖数学、生物、物理等五大领域。该基准的核心突破在于揭示了 AI 在模拟真实科研场景时的“能力不对称”：专业研究人员能精准界定任务所需的知识结构与关键约束，并判断 AI 的推理链条是否逻辑自洽且能坚持到终点；而通用 AI 研究者却常因缺乏领域背景，难以识别任务难点或定位模型失效的具体环节。通过对每个任务的底层设计逻辑与数据特性进行深度剖析，这项研究为构建更有效的科学代理提供了清晰的测试标尺，帮助学界明确当前技术的边界，并为推动智能体在复杂科学研究中的落地应用指明方向。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13701": {
+   "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-09T02:59:59+08:00",
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views through its renders. We construct two-person interaction data with synchronized egocentric videos and ground-truth object states for training and evaluation. Our experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant. Our demonstrations in rooms reconstructed from real captures show how video generation and persistent shared state can support worlds that evolve through participants' interactions.",
+   "link": "https://arxiv.org/abs/2612.13701",
+   "points": {},
+   "kind": "paper",
+   "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views through its renders. We construct two-person interaction data with synchronized egocentric videos and ground-truth object states for training and evaluation. Our experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant. Our demonstrations in rooms reconstructed from real captures show how video generation and persistent shared state can support worlds that evolve through participants' interactions.",
+   "title_cn": "Twin-in-the-Loop：作为多智能体视频世界模型持久共享状态的数字孪生",
+   "abstract_cn": "当数人在共享虚拟世界中行动时，一人所做的更改必须在其移出视野后持续存在，并对之后观看的所有人呈现。视频生成器能够合成逼真的交互，但维护物体状态跨视角和跨时间仍具挑战性。我们提出了 Twin-in-the-Loop，它将视频生成器与共享数字孪生耦合：生成器产生交互，而孪生体存储由此产生的物体姿态。给定孪生体的渲染和参与者的身体运动，生成器联合产出两人的第一人称视角视图。从部分视图中恢复共享物体状态需要生成的观测与同一物体几何形状相关联。我们的几何解释器预测物体 ID、NOCS 映射和深度，以建立生成像素与孪生体已知几何之间的对应关系。我们结合跨视角的这些对应关系来恢复物体姿态，进而更新孪生体并通过其渲染为后续视图提供条件。我们构建了具有同步第一人称视频和真实物体状态的两人交互数据用于训练和评估。实验表明，从生成视频中更新孪生体能使后续视图更符合另一参与者所做出的物体变化。我们在基于真实捕捉重建的房间中展示了演示，说明视频生成与持久共享状态如何支持通过参与者交互进化的世界。",
+   "interpret": "在多智能体协同的虚拟世界中，确保物体状态随时间持续共享是极具挑战的任务。现有视频生成技术虽能模拟逼真交互，却难以维持跨视角与时间的一致性，导致多人互动场景出现“状态断裂”。为此，研究提出了\"Twins-in-the-Loop\"框架：它将视频生成器与一个记录物体姿态的“数字孪生体”绑定。当某智能体做出动作时，该动作被数字孪生体存储；后续视角的渲染则基于孪生体的状态数据及参与者运动轨迹共同生成。关键在于如何从局部观察中恢复共享状态，这需要解决生成像素与已知几何体之间的关联问题。本文提出几何解释器，通过预测物体 ID、无中心射线坐标系统（NOCS）映射及深度信息，建立生成内容与数字孪生几何的对应关系，从而实现了多视角下物体状态的持久化同步。这一方法显著提升了虚拟世界中多人交互场景的视觉连贯性与物理真实性，为未来的元宇宙社交与仿真应用奠定了关键技术基础。",
+   "interpret_v": 3,
+   "featured_date": "2026-12-10"
+  },
+  "arxiv:2612.13675": {
+   "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-09T02:54:25+08:00",
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+   "link": "https://arxiv.org/abs/2612.13675",
+   "points": {},
+   "kind": "paper",
+   "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+   "title_cn": "OSCP：面向基础模型智能体强化学习的有序状态变化预测",
+   "abstract_cn": "随着基于基础模型的智能体承担复杂的交互任务，如何利用有限的环境交互次数获得更多监督信号对于此类智能体的强化学习至关重要。现有的辅助环境预测方法通常训练智能体重构下一个文本观测，其目标包含冗余反馈且仅覆盖长horizon 任务中的单次转移。我们提出 OSCP（有序状态变化预测），一种用于基础模型智能体强化学习的辅助预测方法。在每个策略更新迭代中，OSCP 复用当前策略采集的轨迹，从成功轨迹中提取任务相关的状态变化并按时间顺序排列以形成辅助预测目标。在多个交互步骤下，交互历史与预测指令构成辅助查询，而从该步直到任务成功终止的有序状态变化作为其目标。共享策略模型通过自回归交叉熵损失学习预测这些目标，且该损失与强化学习目标联合优化，从而使动作学习也能获得多步状态演变的监督。基于 Qwen2.5-7B-Instruct 模型，OSCP 在 ALFWorld 和 WebShop 上的平均任务成功率分别达到 84.6% 和 73.9%，相比 GRPO 高出 9.5 和 5.8 个百分点，相比 PaW 高出 6.5 和 3.4 个百分点；在 ScienceWorld 上，OSCP 仅需比 GRPO 少收集 40.6% 的轨迹即可达到 40% 的训练成功率。OSCP 无需额外的环境交互或独立的场景模型，且不增加推理时的计算开销。",
+   "interpret": "随着基于大模型的智能体在复杂交互任务中应用日益广泛，如何从有限的环境互动中提取更多监督信号成为强化学习（RL）的关键挑战。现有的辅助预测方法常让智能体重构下一个文本观测，导致反馈冗余且仅覆盖单步状态，难以应对长周期任务。为此，研究者提出了有序状态变迁预测（OSCP），该方法在策略更新时复用当前策略的滚动轨迹，精准提取成功路径中的关键状态变化并按时间顺序排列作为辅助目标。通过结合多步交互历史与预测指令生成查询，OSCP 有效构建了长期时序监督信号，使智能体能从全局任务中获取更连贯的反馈。这一方法有望显著提升基础模型智能体在复杂动态环境中的学习与适应能力，为强化学习引入更高效的状态表示与价值估算新路径。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13611": {
+   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-09T02:02:58+08:00",
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+   "link": "https://arxiv.org/abs/2612.13611",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+   "title_cn": "VAGA：面向机器人基础模型的可扩展子任务监督方法",
+   "abstract_cn": "最近的基础机器人模型利用高层策略将复杂任务分解为可执行的子任务，从而降低了底层视觉 - 语言 - 动作（VLA）策略的推理负担。然而，大多数现有机器人数据集仅提供按回合组织的指令，缺乏用于监督高层规划和子任务条件动作生成的时序对齐的子任务标注。基于视觉 - 语言模型（VLMs）的现有方法可能会忽略机器人视频中的关键事件，限制了子任务标注的准确性。为了解决这个问题，我们提出了视觉动作锚定子任务标注（VAGA）。我们的核心洞察是，单个机器人身体部件运动模式变化周围的视觉观测提供了任务进展的关键证据。VAGA 通过检测视觉信号变化来定位动作事件边界，然后利用边界帧中的视觉证据引导 VLM 将动作事件聚合为子任务。在我们人工标注的 VAGA-Bench 集和下游机器人学习任务上的实验表明，该方法改进了时序标注质量，并为高层策略、VLA 模型和世界模型提供了有效的监督支持。",
+   "interpret": "针对当前机器人基础模型依赖高层策略分解任务，却缺乏同步标注数据以指导低层视觉 - 语言 - 行动（VLA）策略生成的痛点，研究提出了一种名为 VAGA 的视觉动作锚定子任务标注框架。现有方法多基于视频层面的指令，难以精准捕捉关键动作节点，往往因忽略动作细节而降低标注准确性。VAGA 的核心创新在于利用机器人个体肢体运动模式的突变作为关键视觉证据，通过检测视觉信号变化来自动定位动作事件边界。这一发现不仅有效解决了子任务条件生成数据的匮乏问题，还能为强化机器人的高阶规划能力提供高质量监督信号，推动从单纯指令执行向具备复杂推理与灵活拆解能力的通用智能体演进。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13504": {
+   "title": "What Memory Do World Models Need?",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-09T00:59:29+08:00",
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+   "link": "https://arxiv.org/abs/2612.13504",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+   "title_cn": "世界模型需要什么样的记忆？",
+   "abstract_cn": "交互式视频世界模型必须在重访时保持场景的外观和空间布局，这要求保留早期的视觉信息，但随着历史记录的积累，保存成本日益高昂。为降低这一成本，学习式的记忆压缩将长程上下文压缩为紧凑状态，但会丢失细节和空间一致性；无训练的历史选择策略保留了详细观测，却可能丢弃后续重访所需的信​​息。这两种策略分别提供了长期概括和详细观测的互补优势，然而统一组合它们会增加计算成本并导致重叠表示间的注意力竞争。因此，我们提出了自适应记忆方案 AptMem，利用长程摘要、视觉细节或两者结合来定制每个注意力头的历史记录。在 AptMem 中，摘要编码器学习长程上下文的紧凑键值（KV）摘要，而范例选择器保留代表性的原始 KV 条目以保存视觉细节；每次注意力计算时，每个头读取其分配的记忆形式——即范例、摘要或两者组合——从而能够选择性利用这些互补形式的历史。为选择每个注意力头的记忆结构，我们提出了基于响应的头部分配方案并与摘要编码器训练同步进行：针对每个头，我们衡量仅使用范例、仅使用摘要以及联合记忆时注意力响应相对于完整历史的差异。这些响应误差及每种记忆形式的 KV 存储量指导候选分配，评估指标包括骨干网络冻结时的整模型响应误差和视频质量。在 WBench 基准测试中，AptMem 的聚合质量优于所有评估的记忆压缩基线，与全历史 KV 性能相当；独立的配置文件显示其延迟和峰值 GPU 内存占用均低于全历史 KV。",
+   "interpret": "交互式世界模型在重返场景时，需同时保留外观与空间布局。然而，长期存储原始影像不仅昂贵，且过度压缩会丢失细节，仅存细节又可能导致关键信息缺失。现有方法多依赖长距离摘要或单独保留观察记录，各有利弊但难以兼容统一使用。为此，研究提出自适应记忆方案 AptMem，其核心在于根据任务需求，动态调配不同注意力头所关注的历史内容——部分聚焦长远概括以保障全局一致性，另一部分侧重视觉细节以维持局部精度。这种机制有效避免了计算成本上升及同类历史信息的竞争干扰，实现了“概括”与“细节”的互补协同。该研究为构建高效、精准且资源可控的未来交互式机器人系统提供了新的技术路径。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13437": {
+   "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-09T00:09:03+08:00",
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "summary": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.",
+   "link": "https://arxiv.org/abs/2612.13437",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.",
+   "title_cn": "AgentBlackBox：用于调试与修复语言代理的反事实世界模型学习",
+   "abstract_cn": "当中间错误导致执行中断时，语言代理往往会失败。我们介绍了 AgentBlackBox，它将失败的执行转换为回放验证的反事实监督。它能够诊断故障、提出可执行的修复方案，并通过来自适当重启条件的已验证回放对其进行评估。这些分支用于训练反事实代理世界模型（CAWM），以预测结果和修复后的轨迹；其首要排序评分是在轨迹解码前读取的。在 2WikiMultiHopQA、DBBench 和 OSBench 数据集上，CAWM 实现了分组平均精确度为 .73298/.57350/.55484 以及混合组 Top-1 准确率为 .923/.796/.873。在单次修复尝试的情况下，CAWM 能使 84.3%-92.4% 的故障恢复并获得成功候选者；在所有保留的失败中，相应成功率分别为 15.49%、12.16% 和 12.92%。在相同的预算限制下，与始终应用最终答案检查的方法相比，CAWM 在 2WikiMultiHopQA 上恢复了 32 个额外的故障实例。",
+   "interpret": "语言智能体在执行过程中常因中间步骤出错而全盘失败，传统强化学习难以针对性解决此类局部故障。为此，研究提出了 AgentBlackBox 框架，旨在通过“反事实世界模型”（Counterfactual World Model, CAWM）来诊断错误、生成修复方案并验证效果。其核心机制是将失败执行转化为经重演验证的反事实监督信号，利用适当的重启条件重建分支路径，从而训练 CAWM 预测最终结果及修复后的轨迹。该研究在 2WikiMultiHopQA、DBench 和 OSBench 等基准测试中表现优异，CAWM 的平均精度达 0.73/0.57/0.55，且仅通过一次修复尝试即可恢复约 84%-92% 的失败任务。这一成果显著提升了智能体的自我纠错能力，为构建更鲁棒、可自主调试的语言智能体提供了重要技术路径。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13376": {
+   "title": "A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-08T23:35:40+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.",
+   "link": "https://arxiv.org/abs/2612.13376",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.",
+   "title_cn": "面向 RoboCup 足球赛的无视觉自中心预测世界模型",
+   "abstract_cn": "现实世界的机器人需要在混乱的环境中做出决策，其速度有时快得以至于无法负担大型或远程推理器的处理时间。在本工作中，我们提出了一种基于笛卡尔坐标而非原始图像的微小预测世界模型，这显著降低了其在机器人硬件上本地运行的要求。我们将此模型应用于 RoboCup 人形足球赛领域，通过结合比赛录像和机器人日志数据并将其转换为机器人的主观参考系来生成多样化的数据集。我们进行了一些初步实验，报告平均预测误差小于 1 米。",
+   "interpret": "机器人面对混沌环境时，往往因算力受限无法依赖大型中央处理器进行实时决策。为此，本研究提出了一种非视觉、以自我为中心（即基于自身坐标系）的预测世界模型，改用笛卡尔坐标而非原始图像数据，大幅降低了在硬件上本地运行的计算负担。该模型将应用于 RoboCup 人形足球比赛领域，通过整合游戏录像与机器人日志数据生成多样化数据集，并转换为机器人主观参考系进行训练。初步实验显示，该模型的平均预测误差小于 1 米，验证了其在复杂动态场景中的有效性。这一成果为资源受限的移动机器人在实时高动态环境下实现自主决策提供了新范式，提升了机器人的实战响应能力与效率。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13264": {
+   "title": "Height-Aware World Modeling for Continuous Vision-and-Language Navigation",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-08T22:26:07+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Vision-and-Language Navigation in Continuous Environments (VLN-CE) requires embodied agents to follow language instructions by executing low-level actions in continuous 3D spaces. Despite substantial progress, existing VLN-CE methods are typically trained and evaluated under fixed sensor configurations, implicitly assuming that the embodiment configuration remains unchanged between training and deployment. In practice, camera-height variation introduces systematic geometric shifts in visual observations, leading to inconsistent visual representations and degraded navigation performance. To systematically quantify this problem, we introduce a seven-height evaluation protocol on R2R-CE. Our key insight is to formulate camera-height variation as a vertical embodied action within a unified embodied transition space. Based on this insight, we propose Height-Aware World Modeling (HAWM), a latent world-modeling framework for robust VLN-CE across camera heights. HAWM decomposes height-aware world modeling into two complementary capabilities: an action-conditioned latent dynamics model that predicts how environment representations evolve under planar and vertical embodied actions, and observed-imagined world-state construction that organizes real and imagined evidence for both observed and prospective states into a common world-state interface without assuming that their evidence is equally reliable. This design enables the agent to reason over available observations and imagined evidence without requiring additional visual inputs at inference. Extensive experiments under the seven-height protocol demonstrate substantially improved robustness across camera heights and consistent gains over multiple VLN-CE backbones.",
+   "link": "https://arxiv.org/abs/2612.13264",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Vision-and-Language Navigation in Continuous Environments (VLN-CE) requires embodied agents to follow language instructions by executing low-level actions in continuous 3D spaces. Despite substantial progress, existing VLN-CE methods are typically trained and evaluated under fixed sensor configurations, implicitly assuming that the embodiment configuration remains unchanged between training and deployment. In practice, camera-height variation introduces systematic geometric shifts in visual observations, leading to inconsistent visual representations and degraded navigation performance. To systematically quantify this problem, we introduce a seven-height evaluation protocol on R2R-CE. Our key insight is to formulate camera-height variation as a vertical embodied action within a unified embodied transition space. Based on this insight, we propose Height-Aware World Modeling (HAWM), a latent world-modeling framework for robust VLN-CE across camera heights. HAWM decomposes height-aware world modeling into two complementary capabilities: an action-conditioned latent dynamics model that predicts how environment representations evolve under planar and vertical embodied actions, and observed-imagined world-state construction that organizes real and imagined evidence for both observed and prospective states into a common world-state interface without assuming that their evidence is equally reliable. This design enables the agent to reason over available observations and imagined evidence without requiring additional visual inputs at inference. Extensive experiments under the seven-height protocol demonstrate substantially improved robustness across camera heights and consistent gains over multiple VLN-CE backbones.",
+   "title_cn": "面向连续视语导航的高度感知世界建模",
+   "abstract_cn": "连续环境中的视语导航（VLN-CE）要求具身智能体通过在连续的三维空间中执行底层动作来遵循语言指令。尽管取得了显著进展，但现有的 VLN-CE 方法通常在固定的传感器配置下进行训练和评估，隐含地假设具身配置在训练和部署期间保持不变。在实践中，相机高度的变化会在视觉观察中引入系统性的几何偏移，导致不一致的视觉表示和导航性能下降。为了系统地量化这一问题，我们在 R2R-CE 上引入了七高度评估协议。我们的关键见解是将相机高度变化转化为统一具身转变空间中的垂直具身动作。基于这一见解，我们提出了 HAWM（Height-Aware World Modeling），一种用于在不同相机高度下实现稳健 VLN-CE 的潜在世界建模框架。HAWM 将高度感知世界建模分解为两个互补的能力：一种条件于动作的潜在动力学模型，可预测在平面和垂直具身动作下环境表示的演变；以及一种构建观察与想象世界的状态机制，它将观察当前和未来状态的现实证据与想象证据组织到共同的界面中，而无需假设它们的证据同等可靠。这种设计使智能体能够在推理过程中对可用观察和想象证据进行推理，无需额外的视觉输入。在七高度协议下的广泛实验表明，该方法在不同相机高度下显著提升了鲁棒性，并相较于多种 VLN-CE 骨干网络获得了一致的性能增益。",
+   "interpret": "连续视觉与语言导航（VLN-CE）要求智能体在连续 3D 空间中执行低层操作以遵循指令，但现有方法常假设传感器配置不变。实践中，相机高度变化会导致视觉观测产生系统性的几何形变，引发表征不一致并降低导航性能。为此，研究者提出了七高度评估协议进行量化分析，并将“高度变化”建模为统一身体动作空间中的垂直动作。据此提出的“感知高度世界模型（HAWM）”，通过在训练阶段模拟不同高度的相机视角，使智能体学会适应视觉几何结构的系统性偏移。该研究打破了传统固定视角的训练局限，显著提升了智能体在真实复杂场景中对姿态变化的鲁棒性，为构建更通用、自主的机器人导航系统提供了关键方法论支持。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13258": {
+   "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-08T22:19:46+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.",
+   "link": "https://arxiv.org/abs/2612.13258",
+   "points": {},
+   "kind": "paper",
+   "abstract": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.",
+   "title_cn": "WorldAA：一个统一的框架，用于世界模型评估与能力分析",
+   "abstract_cn": "世界建模正被多种模型范式所广泛追求，包括通用世界模型、世界动作模型、视觉 - 语言 - 动作策略、视频生成模型以及基础模型。然而，评估协议、模型接口和执行环境之间的异构性阻碍了跨这些范式的系统性比较。为应对这一挑战，我们提出了 WorldAA（世界智能分析），这是一个统一的评价框架，能够刻画四个任务类别和八个能力维度的世界建模能力。WorldAA 通过 WorldAAKit 实施，这是一种模块化且可扩展的工具包，可自动匹配模型与基准测试，同时保留原生评估协议和结果可追溯性。我们在 24 个基准上评估了 20 个模型，并提出了 WorldAA 指数，以区分针对支持任务的表现与有感知覆盖度的整体表现。我们的结果显示，不同模型范式间的任务能力存在日益增长的重叠，但其相对优势仍然取决于具体任务。基础模型在选择的操作任务上与专用策略不相上下，而强大的世界理解和规划能力并不一定能转化为可靠的物理执行。同样，高质量的视觉生成能力和强大的单任务表现并不意味着对准确物理动力学或稳健长程执行能力的把握。这些发现强调了同时评估世界建模能力及其用于交互和下游任务执行的实用性的重要性。",
+   "interpret": "当前世界模型研究涵盖通用、行动及多模态等多种范式，但评价标准各异，导致跨系统对比困难。为此，研究者提出了统一框架\"WorldAA\"及其配套工具包\"WorldAAKit\"，旨在解决评估协议异构与接口差异问题。该框架通过四大类任务和八个维度，对包括视频生成在内的二十种模型进行基准测试，并构建\"WorldAA 指数”以量化能力。这一体系化方法不仅能自动匹配模型与评测标准，确保结果可追溯，更关键的是能够剥离单一任务表现干扰，客观呈现模型的真实综合实力。它填补了缺乏统一标尺的空白，为未来多范式模型的公平比较、智能体自主决策能力提升提供了权威参考与技术基石。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13205": {
+   "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-08T21:54:48+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to these approaches, our core idea is to make the world generator its own memorizer. Memory writing and reading share a pretrained video diffusion transformer, so memory is formed within the feature space of the model that later uses it for generation. Its generative priors from large-scale video pretraining help compress history into representations suited to generation, while sharing reuses the generator's full capacity without additional memory encoder parameters. We introduce JanusWorld with a two-pass training strategy that encodes historical chunks independently in parallel, then uses their accumulated memory for joint prediction and reconstruction to learn both the retention and use of historical information. At inference, the final denoising call integrates memory compression into generation by producing both video and compact memory without a separate encoding pass. On MBench, JanusWorld outperforms the strongest baseline by 7.56 points. On MIND, it reduces LPIPS by 16.7% over the strongest LPIPS baseline.",
+   "link": "https://arxiv.org/abs/2612.13205",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to these approaches, our core idea is to make the world generator its own memorizer. Memory writing and reading share a pretrained video diffusion transformer, so memory is formed within the feature space of the model that later uses it for generation. Its generative priors from large-scale video pretraining help compress history into representations suited to generation, while sharing reuses the generator's full capacity without additional memory encoder parameters. We introduce JanusWorld with a two-pass training strategy that encodes historical chunks independently in parallel, then uses their accumulated memory for joint prediction and reconstruction to learn both the retention and use of historical information. At inference, the final denoising call integrates memory compression into generation by producing both video and compact memory without a separate encoding pass. On MBench, JanusWorld outperforms the strongest baseline by 7.56 points. On MIND, it reduces LPIPS by 16.7% over the strongest LPIPS baseline.",
+   "title_cn": "您的世界生成器也是一个世界记忆体",
+   "abstract_cn": "视频世界模型必须在相机探索和重新访问过程中保留场景内容。现有方法保留选定的历史帧或将历史记录压缩至单独的编码器，但基于预设规则的历史帧选择可能会遗漏后续生成所需的信息，而独立的编码器则需要将其输出与生成器的特征空间对齐。相比之下，我们的核心思想是让世界生成器自身成为记忆体。记忆读写共享预训练的扩散 Transformer 视频模型，因此记忆是在随后用于生成的模型特征空间中形成的。其来自大规模视频预训练的先验知识有助于将历史压缩为适合生成的表示，同时共享利用了生成器的完整容量而不增加额外的记忆编码器参数。我们引入了采用两阶段训练策略的 JanusWorld，该策略独立并行地对历史片段进行编码，然后利用累积的记忆进行联合预测和重建，以学习对历史信息的同时保留与使用。在推理阶段，最终的降噪调用通过生成视频和紧凑记忆来整合记忆压缩到生成中，无需单独的编码过程。在 MBench 上，JanusWorld 的表现比最强基线高出 7.56 分；在 MIND 上，其 LPIPS 相比最强的 LPIPS 基线降低了 16.7%。",
+   "interpret": "视频世界模型需确保在相机多角度探索及重访时保持场景内容一致。现有方法多依赖预定义规则选取历史帧，易遗漏关键信息；或额外添加独立编码器压缩记忆，却难以与生成器的特征空间对齐。JanusWorld 提出新范式：让生成器直接充当记忆体。其核心在于利用预训练的视频扩散Transformer同时承担记忆写入与读取功能，使记忆天然融合于模型自身的生成特征空间中。借助大规模视频预训练形成的先验知识，系统能将历史压缩为适合生成的紧凑表征，且无需增加额外编码器的参数负担。这一设计显著提升了视频长程一致性与生成效率，推动了未来视频生成模型在复杂动态场景下精准回忆与重构的能力。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13192": {
+   "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "世界模型",
+   "ts": "2026-12-08T21:46:56+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.",
+   "link": "https://arxiv.org/abs/2612.13192",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.",
+   "title_cn": "GraphGit：一种具备场景图记忆与可检查世界建模的机器人操作系统",
+   "abstract_cn": "许多操作任务依赖机器人无法直接观察到的信息，例如不透明容器中已有多少积木、上一个被高亮显示的立方体是哪一个，或者某个物体是由机器人还是人移动的。视觉 - 语言 - 动作策略仅作用于当前视野内的内容，一旦视野无法提供完整信息便会失效，而现有技术中使用的基于文本、关键帧或预测图像的存储方式也导致难以判断下一步是否真正完成。我们提出了 GraphGit，一种将场景记忆为带版本的场景图的机器人操作系统，其中的每一次变更都以包含触发代理的签名提交形式被记录下来。世界模型读取这些历史并预测任务所需的下一个变化。该预测被转化为针对视觉 - 语言 - 动作执行器的 grounded subgoal（基于情境的子目标），并且由于它采用与图形自身记录相同的形式，系统通过将后续观察与其进行比对来确认其完成，而无需训练独立的验证器。在 RoboMME 基准测试的记忆任务和对真实 Piper X 机械臂的仿真中，GraphGit 在计数、物体恒存性及区分机器人动作与人动方面明显优于无记忆的 pi_0.5 策略，且完整变更历史比当前图快照更有用。这些结果表明，记录“已发生的变化”而非仅“当前的状态”，能为机器人提供一种既适用于规划又可直接检查的记忆能力。",
+   "interpret": "机器人往往面临无法直接观察的“不可见记忆”挑战，例如判断透明容器内有多少物体或确认动作是否生效。传统仅依赖当前视觉、文本或关键帧的记忆方式难以还原完整场景上下文，导致决策失误。为此，研究人员提出了 GraphGit 系统，它借鉴版本控制系统原理，将环境状态表示为可记录变化的“结构化场景图谱”。系统不仅记忆当前视图，还将每一次交互作为带时间戳和责任人（机器人或人类）的提交记录。基于此历史，世界模型能精准预测任务所需的关键步骤，并将其转化为具有视觉依据的子目标驱动执行器。这一机制使机器人具备了处理多轮复杂操作和追踪不可见状态的能力，为让机器人在真实世界中独立完成长期、动态且依赖因果推理的任务奠定了坚实基础。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.13029": {
+   "title": "Beyond Additivity: Mean-Field Kinetic Theory of Multi-body Interactions in Active Matter",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "虚拟仿真社会",
+   "ts": "2026-12-08T20:02:15+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "In biological active matter, orientational responses to neighbors can saturate, motivating non-additive interactions normalized by the instantaneous neighbor number. This constitutes a type of non-additive interaction that poses a substantial challenge to the kinetic theory of complex fluids. We derive a mean-field kinetic equation for a two-dimensional continuous-time model of self-propelled particles with degree-normalized alignment interactions by organizing the N -particle Fokker--Planck interaction term into fixed-neighbor-number classes before applying molecular chaos. This gives rise to an effective coupling that depends on the mean occupancy formalizing the cross-over to intuitive limits at low and high densities. We show that the transient relaxation behavior agrees quantitatively with agent-based simulations in parameter regions where molecular chaos is expected to hold, in particular at high rotational noise. For the flocking transition, we extend the previously reported high-density threshold to finite neighbor number, with simulations reproducing the overall crossover. A linear stability analysis of the homogeneous ordered state shows that, in reduced units, the normalization enters only through the logarithmic derivative of the effective coupling with respect to density. The long-wavelength instability of additive models is therefore independent of density, whereas for normalized interactions the unstable window shrinks with increasing density, so that the two cannot be mapped onto each other even at the mean-field level.",
+   "link": "https://arxiv.org/abs/2612.13029",
+   "points": {},
+   "kind": "paper",
+   "abstract": "In biological active matter, orientational responses to neighbors can saturate, motivating non-additive interactions normalized by the instantaneous neighbor number. This constitutes a type of non-additive interaction that poses a substantial challenge to the kinetic theory of complex fluids. We derive a mean-field kinetic equation for a two-dimensional continuous-time model of self-propelled particles with degree-normalized alignment interactions by organizing the N -particle Fokker--Planck interaction term into fixed-neighbor-number classes before applying molecular chaos. This gives rise to an effective coupling that depends on the mean occupancy formalizing the cross-over to intuitive limits at low and high densities. We show that the transient relaxation behavior agrees quantitatively with agent-based simulations in parameter regions where molecular chaos is expected to hold, in particular at high rotational noise. For the flocking transition, we extend the previously reported high-density threshold to finite neighbor number, with simulations reproducing the overall crossover. A linear stability analysis of the homogeneous ordered state shows that, in reduced units, the normalization enters only through the logarithmic derivative of the effective coupling with respect to density. The long-wavelength instability of additive models is therefore independent of density, whereas for normalized interactions the unstable window shrinks with increasing density, so that the two cannot be mapped onto each other even at the mean-field level.",
+   "title_cn": "超越可加性：活性物质中多体相互作用的平均场动力学理论",
+   "abstract_cn": "在生物活性物质中，对邻居的定向响应可能达到饱和，这促使人们引入基于瞬时邻居数的非可加相互作用。此类非可加相互作用给复杂流体的动力学理论带来了重大挑战。我们通过将 N 粒子福克 - 普朗克相互作用项按固定邻居数分类，随后应用分子混沌假设，推导出了具有归一化对齐相互作用的二维连续时间自推进粒子的平均场动力学方程，由此产生了一种依赖于平均占数的有效耦合，该占数形式化地描述了两密度极限下从直观极限的过渡。我们证明，在分子混沌预期的参数区域内，瞬态弛豫行为与基于代理的模拟结果定量一致，特别是在旋转噪声较大的情形下。对于群飞转变，我们将先前报告的高密度阈值扩展到有限邻居数，模拟复现了整体的交叉行为。对均匀有序态的线性稳定性分析表明，在约化单位下，归一化仅通过有效耦合相对于密度的对数导数进入系统；因此，可加模型中长波不稳定性与密度无关，而归一化相互作用的不稳定窗口随密度增加而缩小，这意味着两者即使在平均场水平上也无法相互映射。",
+   "interpret": "在生物活性物质研究中，粒子对邻近取向的响应往往存在饱和现象，这引出了需随瞬时邻居数量归一化的非加和性相互作用。此类机制对传统复杂流体动力学理论构成了重大挑战，因为经典假设的“分子混沌”在此不再直接适用。本文提出了一种解决路径：通过构建连续时间自驱动粒子模型，将多体相互作用项按固定邻居数量分类重组，进而推导出一套平均场动力学方程。该方法揭示了一个关键的有效耦合效应——该耦合强度取决于平均占据度，并能精确刻画系统从低密度到高密度跨越不同物理极限的过渡行为。研究结果表明，该理论在分子混沌适用的参数区间内，其瞬态弛豫行为与基于智能体的数值模拟高度吻合。这一突破不仅为理解非加和性多体活性物质提供了新的理论框架，也为预测复杂生物系统中群体的集体运动规律奠定了坚实数学基础。",
+   "interpret_v": 3,
+   "featured_date": "2026-12-10"
+  },
+  "arxiv:2612.12613": {
+   "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "虚拟仿真社会",
+   "ts": "2026-12-08T15:21:15+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consume computation, or induce unnecessary prediction changes. We study this using DEBATE, a benchmark in which four people report private opinions, discuss a topic over three rounds, and report their opinions again. We compare six prediction conditions around three questions. First, how much can be predicted without interaction? Initial Persistence and One-shot Independent provide low-compute initial-state references. Second, does explicit rollout add value beyond extra computation or socially structured exposure? Compute-matched Independent (CMI), Placebo Interaction, and Synthetic Interaction share the same model-compute schedule, using private reflection, non-contingent playback, and reciprocal focal-agent interaction, respectively. Third, does observed human interaction contain predictive signal that synthetic rollout fails to recover? Human Trace conditions the endpoint predictor on the participant's actual discussion history. Predictive validity is measured primarily by mean absolute error (MAE). Synthetic improves MAE over CMI but shows no detectable advantage over Placebo, while Human Trace outperforms Synthetic. We then examine when interaction warrants an update. Observed human interaction helps identify genuine changes, including their direction, but also brings more unnecessary updates for stable endpoints; Human Trace shows no detectable aggregate MAE improvement over One-shot. Update selection is thus the key challenge: interaction is predictively useful only when the model can distinguish evidence that warrants revision from evidence that should leave its prediction unchanged.",
+   "link": "https://arxiv.org/abs/2612.12613",
+   "points": {},
+   "kind": "paper",
+   "abstract": "LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consume computation, or induce unnecessary prediction changes. We study this using DEBATE, a benchmark in which four people report private opinions, discuss a topic over three rounds, and report their opinions again. We compare six prediction conditions around three questions. First, how much can be predicted without interaction? Initial Persistence and One-shot Independent provide low-compute initial-state references. Second, does explicit rollout add value beyond extra computation or socially structured exposure? Compute-matched Independent (CMI), Placebo Interaction, and Synthetic Interaction share the same model-compute schedule, using private reflection, non-contingent playback, and reciprocal focal-agent interaction, respectively. Third, does observed human interaction contain predictive signal that synthetic rollout fails to recover? Human Trace conditions the endpoint predictor on the participant's actual discussion history. Predictive validity is measured primarily by mean absolute error (MAE). Synthetic improves MAE over CMI but shows no detectable advantage over Placebo, while Human Trace outperforms Synthetic. We then examine when interaction warrants an update. Observed human interaction helps identify genuine changes, including their direction, but also brings more unnecessary updates for stable endpoints; Human Trace shows no detectable aggregate MAE improvement over One-shot. Update selection is thus the key challenge: interaction is predictively useful only when the model can distinguish evidence that warrants revision from evidence that should leave its prediction unchanged.",
+   "title_cn": "显式交互在 LLM 智能体社会模拟中并不自动提供预测价值",
+   "abstract_cn": "LLM 智能体社会模拟重现交互，因为其底层的社会过程本质上是社会的，但重现一个社会过程并不能证明交互本身具有预测必要性：显式展开可能仅提供有用信号、仅消耗计算资源或诱导不必要的预测变化。我们利用 DEBATE 基准对此进行研究，该基准中四人报告私人观点、在三轮内讨论主题并再次报告观点。我们在三个问题周围比较了六种预测条件。首先，不借助交互能预测多少？初始持久性和单次独立提供了低计算的初始状态参考。其次，显式展开是否在额外计算或按社会结构暴露之外增加了价值？计算匹配独立（CMI）、安慰剂交互和合成交互共享相同的模型计算调度，分别使用私人反思、非条件回放和相互关注智能体交互。第三，观察到的人类交互是否包含合成展开无法恢复的预测信号？人类轨迹将端点预测器 conditioning 于参与者实际讨论历史。预测效度主要通过平均绝对误差（MAE）来衡量：合成在 CMI 上提高了 MAE，但在安慰剂交互上没有显示出可检测的优势，而人类轨迹则优于合成模型。接着我们探讨何时交互值得更新：观察到的真实交互有助于识别真正的变化及其方向，但也为稳定端点带来多余的更新；人类轨迹在单次独立方面未显示出可观测的聚合 MAE 改善。因此，更新选择是关键挑战：交互仅在模型能够区分值得修订的证据与应保持预测不变的经验时才有预测效用。",
+   "interpret": "大语言模型（LLM）与智能体（Agent）的社会模拟常通过重现人类互动来构建，但这并不自动证明“交互”本身具有预测价值。本文指出，显式的推理过程可能仅消耗计算资源或引发非必要的预测偏差，而未必提升实质理解能力。研究以\"DEBATE\"基准测试为例，模拟四人就某话题进行三轮讨论并表达观点的过程，对比了六类预测条件以验证交互的作用边界。结果显示，在控制计算量的前提下，即使模拟了真实的社交结构（如 Placebo Interaction）或生成了看似自然的互动轨迹（Synthetic Interaction），其预测效果往往并未超越低成本的初始状态参考或完全独立的推理方式。这一发现提示我们：在构建智能社会系统时，需审慎评估交互机制的必要性，避免将计算成本与社交表象混为一谈，从而推动更具效率与可解释性的 AI 设计。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.12444": {
+   "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-08T12:16:01+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Since the public release of ChatGPT in late 2022, prompt engineering has taught users how to phrase a request to a generative AI system. In 2025 and 2026 the leading AI assistants changed shape. They now keep memories, hold project files, connect to email and cloud drives through standard protocols, load reusable skills, browse the web, work inside computer folders, and in robotics, sense the physical world. The quality of an answer now depends less on the wording of one prompt and more on everything the model can see when it acts. This article offers a practical, user-centered guide to context engineering, which we define as the deliberate design, assembly, maintenance, and governance of all the information, tools, and environmental signals available to an AI system at the moment it acts, so that the task becomes plausibly solvable. We trace the shift from prompt to context engineering, review the fast-growing literature, and compare the context features of ChatGPT, Claude, Gemini, Perplexity, Grok, and Microsoft Copilot as of December 2026. We introduce three reusable tools. The CONTEXT stack names seven layers a user can engineer (Charter, Objects, Notes, Tools, Environment, eXchange, Trail). The 5C lifecycle (Capture, Curate, Compose, Compress, Carry over) describes how to manage context across sessions. The context maturity ladder (L0 to L6) places a workflow on a path from a single prompt to embodied agents. We add a taxonomy of seven context failure modes, tool-specific tips, a context card template, and worked examples for research, teaching, software, and office work. Prompt engineering remains useful, but it is now one layer inside a larger discipline. Users who engineer context deliberately get more accurate, more personal, and more resumable results, and they also take on new duties for privacy and security.",
+   "link": "https://arxiv.org/abs/2612.12444",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Since the public release of ChatGPT in late 2022, prompt engineering has taught users how to phrase a request to a generative AI system. In 2025 and 2026 the leading AI assistants changed shape. They now keep memories, hold project files, connect to email and cloud drives through standard protocols, load reusable skills, browse the web, work inside computer folders, and in robotics, sense the physical world. The quality of an answer now depends less on the wording of one prompt and more on everything the model can see when it acts. This article offers a practical, user-centered guide to context engineering, which we define as the deliberate design, assembly, maintenance, and governance of all the information, tools, and environmental signals available to an AI system at the moment it acts, so that the task becomes plausibly solvable. We trace the shift from prompt to context engineering, review the fast-growing literature, and compare the context features of ChatGPT, Claude, Gemini, Perplexity, Grok, and Microsoft Copilot as of December 2026. We introduce three reusable tools. The CONTEXT stack names seven layers a user can engineer (Charter, Objects, Notes, Tools, Environment, eXchange, Trail). The 5C lifecycle (Capture, Curate, Compose, Compress, Carry over) describes how to manage context across sessions. The context maturity ladder (L0 to L6) places a workflow on a path from a single prompt to embodied agents. We add a taxonomy of seven context failure modes, tool-specific tips, a context card template, and worked examples for research, teaching, software, and office work. Prompt engineering remains useful, but it is now one layer inside a larger discipline. Users who engineer context deliberately get more accurate, more personal, and more resumable results, and they also take on new duties for privacy and security.",
+   "title_cn": "从提示工程到上下文工程：当代 AI 工具的实用指南",
+   "abstract_cn": "自 2022 年底 ChatGPT 公开以来，提示工程教会了用户如何向生成式人工智能系统表述请求。到了 2025 至 2026 年，领先的 AI 助手发生了转变：它们现在能够记忆内容、管理项目文件，通过标准协议连接邮件和云驱动器，加载可复用的技能、浏览网页并在计算机文件夹内工作，在机器人领域感知物理世界。如今答案的质量更多地取决于模型行动时所能见的一切，而非单个提示的措辞。本文提供了一份以用户为中心的上下文工程实用指南，我们将上下文工程定义为对 AI 系统在采取行动时可获取的所有信息、工具和环境中信号进行 deliberate 设计、组装、维护和治理的过程，以使任务变得可解。我们追溯了从提示工程到上下文工程的转变，综述了快速增长的相关文献，并比较了截至 2026 年 12 月 ChatGPT、Claude、Gemini、Perplexity、Grok 和 Microsoft Copilot 的上下文特性。我们介绍了三种可复用的工具：CONTEXT 栈定义了用户可构建的七层架构（章程、对象、笔记、工具、环境、交换、足迹）；5C 生命周期（捕获、整理、组合、压缩、跨会话携带）描述了如何管理跨会话的上下文；上下文成熟度阶梯（L0 至 L6）将工作流置于从单个提示到具身智能代理的成长路径上。我们还补充了七种上下文失效模式的分类法、工具特定建议、上下文卡片模板以及针对研究、教学、软件和办公工作的实例案例。提示工程仍有其用处，但它现在只是更大学科中的一个层级。那些刻意构建上下文的用户能够获得更准确、更具个人化且可延续的结果，同时也承担了新的隐私与安全职责。",
+   "interpret": "自 2022 年 ChatGPT 发布以来，\"提示工程\"（Prompt Engineering）让用户掌握了如何通过精准措辞来引导生成式 AI。然而，随着大模型在 2025-2026 年间进化出记忆存储、联网搜索、调用外部工具及感知物理环境等能力，回答质量不再单靠提示词决定，而是取决于系统能获取的全部信息与环境信号。本文提出“上下文工程”（Context Engineering）这一新概念，指对 AI 行动时刻所接触的所有数据、工具和环境信号进行 deliberate 的设计、组装与维护，以提升任务求解的可信度。这项研究标志着 AI 交互从简单的指令响应，转向构建复杂的智能工作流。对于普通用户和企业而言，掌握如何高效组织信息流、筛选有效线索，已成为比单纯优化提示词更关键的技能，这将彻底改变人机协作模式。",
+   "interpret_v": 3,
+   "featured_date": "2026-12-10"
+  },
+  "arxiv:2612.12298": {
+   "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-08T09:33:13+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM.",
+   "link": "https://arxiv.org/abs/2612.12298",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM.",
+   "title_cn": "UpBeat：面向流式共话运动生成的“无需前瞻”学习范式",
+   "abstract_cn": "具身智能体在对话过程中伴随手势动作，因此仅需基于当前观测语音进行在线运动生成。然而，现有方法常通过语音编码或运动解码泄露未来信息；为此，我们提出端到端前瞻审计机制，通过替换剪点后的语音噪声来检测首个受影响的输出帧，结果表明最先进的因果模型仍存在前瞻依赖，其中一例高达 6.9 秒。在此基础上，我们提出了 UpBeat：一种基于因果流式语音表征与因果残差向量量化解码器的零前瞻流式共话运动模型。为应对未来上下文缺失问题，我们引入基于策略的优势蒸馏技术，利用带有 Token 级 KL 散度约束的对齐方式，使模型在仅观测历史语音的条件下学习未来引导的推演数据；推理阶段则采用不确定性自适应引导机制，让模型在预测不明时更依赖语音输入。此外，我们构建了 E3D-Online，涵盖对话与会话子集的在线基准及带符号领先/滞后指标。实验表明，在 E3D-Online 上，UpBeat 将最强先前的 EMAGE 方法（67 毫秒滞后）的语音 - 运动检索准确率翻倍至 33.2%（对比 EMAGE 16.6%），且去除了无蒸馏在线基线的 67 毫秒延迟；在 BEAT2 基准上，其 FGD 表现优于零前瞻 StreamTalk，节奏一致性也优于离线版本。",
+   "interpret": "人类在与他人交流时，会自然地将手势与言语同步表达和感知，这对要求即时响应的机器人代理提出了严峻挑战。然而，现有技术在生成此类共语运动时，常因双向编码器或对称解码器的使用而无意“预知”未来信息，即利用后续语音来规划当前动作，这违背了流式交互的因果逻辑。为此，研究提出了一种端到端的“望风审计”方法：通过切断某帧音频并将其替换为噪声，观察首个输出发生变化的画面，以此量化模型对未来的依赖程度。结果显示，即便是最先进的因果模型也存在至少 6.9 秒的信息泄露。针对此问题，本文提出了 UpBeat 模型，该模型完全消除了任何语音前瞻依赖，仅基于按时间顺序逐帧输入的声音表征进行运动生成。这一突破不仅提升了机器人动作生成的实时性与时序准确性，也为构建真正自然的对话型人机交互系统奠定了关键技术基础。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.12202": {
+   "title": "Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-08T07:19:07+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots alike. The agent's and its partner's speech are routed by role into the voice model, and four motion experts for the face, upper body, hands, and lower body attend to it through one-way shared attention; the voice model is unchanged, and instructions it processes reach the body without a separate text encoder. An annotation-free activity level, computed from motion, controls how much each region moves in each role. Motion is generated in 4 s chunks of block-causal latents with rectified flow and is never revised once emitted, as required for execution on a robot. On held-out conversations, LISMO more than halves the upper-body velocity Fréchet distance of the closest of three released conversational models (6.0 vs. 14.0), is the only one whose speaking motion is synchronized with its own speech, and follows a person's activity level when given it ($R^2$ 0.51-0.78 vs. at most 0.28 without it). The same motion is retargeted to three humanoid robots and tracked on two, with its activity control preserved.",
+   "link": "https://arxiv.org/abs/2612.12202",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots alike. The agent's and its partner's speech are routed by role into the voice model, and four motion experts for the face, upper body, hands, and lower body attend to it through one-way shared attention; the voice model is unchanged, and instructions it processes reach the body without a separate text encoder. An annotation-free activity level, computed from motion, controls how much each region moves in each role. Motion is generated in 4 s chunks of block-causal latents with rectified flow and is never revised once emitted, as required for execution on a robot. On held-out conversations, LISMO more than halves the upper-body velocity Fréchet distance of the closest of three released conversational models (6.0 vs. 14.0), is the only one whose speaking motion is synchronized with its own speech, and follows a person's activity level when given it ($R^2$ 0.51-0.78 vs. at most 0.28 without it). The same motion is retargeted to three humanoid robots and tracked on two, with its activity control preserved.",
+   "title_cn": "听、说与动：从虚拟人到类人机器人的可控制全身对话交互",
+   "abstract_cn": "语音语言模型现已支持流畅的口语对话，但仅靠语音无法决定具身代理应如何移动。声音主要决定了何时移动，而行为类型取决于代理是处于说话还是倾听状态，移动幅度则因人而异。我们提出了 LISMO，它为冻结的语音语言模型赋予了对全身运动的可控能力，该机制适用于虚拟人和类人机器人。代理及其伙伴的语音通过角色路由至语音模型，面部、上半身、手部及下半身的四个运动专家则通过单向共享注意力对其进行感知；语音模型保持不变，其处理指令直达身体而无需单独的文本编码器。基于运动计算的无标注活动水平控制各区域在每种角色下的移动幅度。运动以 4 秒为单位的块因果隐矢量生成，并通过矫正流进行优化，一旦发射便不再修订，以满足机器人执行的实时性要求。在测试集对话中，LISMO 将最接近的三个释放式对话模型中最小的上半身速度 Fréchet 距离减半（6.0 对比 14.0），是唯一其说话动作与自身语音同步的模型，且在给定人员活动水平时能准确跟随该活动水平（$R^2$ 为 0.51-0.78，而若无该功能则最多为 0.28）。相同的运动已被重定向至三类人形机器人，并在其中两台上进行跟踪，同时保留了其对活动的控制能力。",
+   "interpret": "当前语音大模型虽能进行流畅对话，却难以让具身智能体（如虚拟人偶或机器人）据此产生恰当的动作。本研究指出，行为模式取决于“说话”还是“倾听”，而动作幅度则因人而异。为此，团队提出了 LISMO 系统，其核心在于无需额外文本编码，直接通过语音模型控制全身运动。该系统为面、上半身、手、下半身分别设计了动作专家模块，利用单向共享注意力机制实时响应语音指令，实现从虚拟人到真人的统一控制。创新性地，它基于运动数据自动计算活动强度，精确调节各身体区域的动作幅度，无需人工标注。这一成果填补了语音交互与具身行为之间的空白，为开发更自然、可定制的对话机器人提供了通用框架。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.11927": {
+   "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-08T03:01:35+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and fragmentation between real-world recordings and single-title games, heterogeneous control and event representations across domains, and cross-view adaptation overhead where bespoke cross-view or action modules degrade pretrained video priors. We introduce CoWorld, a unified dataset-and-modeling framework spanning everyday human interactions and multiplayer games. First, CoWorld Data comprises 415 view-hours of annotated video: two-wearer real-world first-person recordings (80 view-hours), instrumented Grand Theft Auto V (GTA V) sessions (80 view-hours), and curated views from Minecraft, Counter-Strike, and It Takes Two (255 view-hours). Second, a unified temporal annotation protocol aligns participant actions, shared scene events, and per-view camera motion on one timeline, distinguishing simulator controls from visually inferred actions while recording cross-view corroboration. Third, CoWorld Model combines synchronized side-by-side view packing with unified semantic control conditioning, serializing heterogeneous camera trajectories and controls into a single timed prompt. Reusing a pretrained video generator's native visual and text pathways without domain-specific encoders enables efficient joint-view adaptation while preserving pretrained priors. Across all five sources, CoWorld Model outperforms existing multi-agent world models overall in cross-view consistency, visual quality, and motion fidelity, and generalizes zero-shot to unseen multiplayer games and embodied manipulation. Project page: https://sjtuplayer.github.io/projects/CoWorld/.",
+   "link": "https://arxiv.org/abs/2612.11927",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and fragmentation between real-world recordings and single-title games, heterogeneous control and event representations across domains, and cross-view adaptation overhead where bespoke cross-view or action modules degrade pretrained video priors. We introduce CoWorld, a unified dataset-and-modeling framework spanning everyday human interactions and multiplayer games. First, CoWorld Data comprises 415 view-hours of annotated video: two-wearer real-world first-person recordings (80 view-hours), instrumented Grand Theft Auto V (GTA V) sessions (80 view-hours), and curated views from Minecraft, Counter-Strike, and It Takes Two (255 view-hours). Second, a unified temporal annotation protocol aligns participant actions, shared scene events, and per-view camera motion on one timeline, distinguishing simulator controls from visually inferred actions while recording cross-view corroboration. Third, CoWorld Model combines synchronized side-by-side view packing with unified semantic control conditioning, serializing heterogeneous camera trajectories and controls into a single timed prompt. Reusing a pretrained video generator's native visual and text pathways without domain-specific encoders enables efficient joint-view adaptation while preserving pretrained priors. Across all five sources, CoWorld Model outperforms existing multi-agent world models overall in cross-view consistency, visual quality, and motion fidelity, and generalizes zero-shot to unseen multiplayer games and embodied manipulation. Project page: https://sjtuplayer.github.io/projects/CoWorld/.",
+   "title_cn": "CoWorld：扩展至多样化且现实的多智能体环境的建模",
+   "abstract_cn": "//sjtuplayer.github.io/projects/CoWorld/。",
+   "interpret": "视频世界模型在物理 AI 与人机协作中极具潜力，但现有框架多基于单智能体视角，难以适应真实的多智能体复杂环境。本研究聚焦三大挑战：跨域数据稀缺与割裂、控制信号表达异构，以及迁移时破坏预训练视差的难题。为此，团队提出了 CoWorld 统一框架，构建涵盖日常互动与多人游戏的多元数据集，共收录 415 小时标注视频，包括双人佩戴实拍及多款热门游戏（如《GTA V》、《Minecraft》）的丰富视角。该工作不仅解决了数据异构问题，更实现了跨视角自适应而不损伤基础先验。CoWorld 为构建通用性强、生态丰富的多智能体物理引擎提供了重要基础设施，将推动 AI 从单一场景向真实复杂世界扩展，显著提升机器理解与协作能力。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.11656": {
+   "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-08T02:44:17+08:00",
+   "date": "2026-12-08",
+   "weekday": "周二",
+   "summary": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.",
+   "link": "https://arxiv.org/abs/2612.11656",
+   "points": {},
+   "kind": "paper",
+   "abstract": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.",
+   "title_cn": "UniWAVE：作为具身智能的统一世界视频框架",
+   "abstract_cn": "世界动作模型（WAMs）通过利用视频模型捕捉物理动态并指导机器人行为，已成为具身智能的一种有前景的范式。然而，视频与机器人动作之间的表示差异通常需要通过额外的逆动力学模型（IDM）或动作专家将生成的视频转换为可执行动作，导致视觉预测与机器人控制 loosely 耦合。近期方法试图通过在像素空间直接渲染动作来桥接这一差距，从而为视频生成和机器人控制提供共享表示，但这些方法通常依赖通过专门预训练获得的相机依赖、多视图生成功能来恢复 3D 动作，限制了其跨不同机器人设置的通用性。此外，多视图视频生成的高计算成本引入了显著的推理延迟，使得这些方法在实际的闭环控制中难以应用。本文提出了 UniWAVE（作为具身智能的统一世界视频框架），一个通用且高效的闭环机器人控制视频仅框架。具体而言，我们提出了一种以机器人为中心、紧凑且相机解耦的动作视频表示，它能够通过视频模型直接进行动作预测，无需对观测或动作配置施加特定要求。其他输入模态（如点云地图）也可在我们的框架中以视频形式直接整合。UniWAVE 还能够在统一架构中支持策略生成、动作条件世界建模和逆动力学建模，显著优于各自基线性能。",
+   "interpret": "UniWAVE 提出了一种将世界统一为视频的新型范式，旨在解决现有机器人行为模型中视觉预测与实际控制解耦的难题。长期以来，为了将生成式视频转化为可执行的机器人动作，通常需要额外的反动力学模型或专家模型进行二次转换，这不仅增加了系统复杂性，还导致两者逻辑割裂。近期虽有尝试直接在像素空间渲染动作以共享表征，但往往依赖多视角预训练数据，限制了其在不同机器人场景下的通用性，且多视图生成的计算成本过高。UniWAVE 的关键突破在于摒弃了对特定摄像头或多视角数据的依赖，通过构建统一的视频生成架构，实现了从视觉理解到机器人控制的全自主闭环。这一方法显著降低了硬件与算力门槛，为构建通用、灵活且高效的具身智能系统提供了新的技术路径。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.11024": {
+   "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-07T21:14:37+08:00",
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "summary": "Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot Self-Improvement), which revises the shared instructions, Python tools, and execution settings used by one robot agent across tasks. The reasoning and policy model weights remain fixed. The Robot Agent uses a retrieved demonstration as a task example and shared Skills as instructions for operation, verification, and recovery. A Recursion Agent reviews records from completed episodes, proposes edits to the shared instructions and tools, and compares candidate versions on selected development tasks. The tools compute their arguments from current observations and return results, errors, action counts, and images. On RoboDojo, the complete development process raises Score from 56.69 for the initial system to 70.85 for the final system, which achieves 63.13% success. The reported GPT-6 Astra agent baseline achieves 20.36% success with the same reasoning model; this is a comparison of complete systems. In the paired ablations, removing manipulation guidance hurts randomized layouts and Open tasks, while removing demonstrations mainly hurts Precision and Long-Horizon tasks. On eight tasks excluded from harness revision and version selection, the final system reaches 60.00% success. After adapting both the initial and final libraries to the same Franka Panda interface in RoboCasa365, with retrieval and policy calls disabled, success rises from 62% to 72% on ten tasks. The results support retaining reusable instructions and tools across tasks, with task-dependent gains and regressions.",
+   "link": "https://arxiv.org/abs/2612.11024",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot Self-Improvement), which revises the shared instructions, Python tools, and execution settings used by one robot agent across tasks. The reasoning and policy model weights remain fixed. The Robot Agent uses a retrieved demonstration as a task example and shared Skills as instructions for operation, verification, and recovery. A Recursion Agent reviews records from completed episodes, proposes edits to the shared instructions and tools, and compares candidate versions on selected development tasks. The tools compute their arguments from current observations and return results, errors, action counts, and images. On RoboDojo, the complete development process raises Score from 56.69 for the initial system to 70.85 for the final system, which achieves 63.13% success. The reported GPT-6 Astra agent baseline achieves 20.36% success with the same reasoning model; this is a comparison of complete systems. In the paired ablations, removing manipulation guidance hurts randomized layouts and Open tasks, while removing demonstrations mainly hurts Precision and Long-Horizon tasks. On eight tasks excluded from harness revision and version selection, the final system reaches 60.00% success. After adapting both the initial and final libraries to the same Franka Panda interface in RoboCasa365, with retrieval and policy calls disabled, success rises from 62% to 72% on ten tasks. The results support retaining reusable instructions and tools across tasks, with task-dependent gains and regressions.",
+   "title_cn": "R$^2$SI：适用于通用具身智能体的递归机器人自我改进方法",
+   "abstract_cn": "机器人智能体可以从失败的尝试中恢复，但后续任务的改进需要将纠正内容以适用于新物体和场景的形式保留下来。我们提出了 R$^2$SI（递归机器人自我改进），它修正了跨多个任务被单一机器人智能体使用的共享指令、Python 工具和执行设置。推理与策略模型权重保持固定。机器人智能体利用检索到的演示作为任务示例，并利用共享技能作为操作、验证和恢复的指令。递归智能体审查已完成episode的记录，提出对共享指令和工具的修改建议，并在选定的开发任务上比较候选版本。工具从当前观测计算其参数并返回结果、错误信息、动作计数和图像。在 RoboDojo 平台上，完整的开发流程将初始系统的分数从 56.69 提升至最终系统的 70.85，后者实现了 63.13% 的成功率。报告中的 GPT-6 Astra 智能体基线在相同的推理模型下达到了 20.36% 的成功率，这是对完整系统的比较。配对消融实验表明，移除操作指导会损害随机布局和开放任务的表现，而移除演示则主要降低精度和多阶段任务的性能。在未参与 harness 修订和版本选择的八项任务上，最终系统达到了 60.00% 的成功率。在将初始和最终库都适配到 RoboCasa365 中相同的 Franka Panda 接口，并禁用检索与策略调用后，十项任务的成功率从 62% 提升至 72%。这些结果表明保留可复用的指令和工具跨任务执行是必要的，尽管这会导致特定于任务的增益或退化。",
+   "interpret": "机器人 agent 在任务失败后虽能恢复执行，但若无法将纠错经验泛化至新场景或对象，后续学习仍受阻。本研究提出 R$^2$SI（递归机器人自我改进），旨在通过迭代优化共享指令、Python 工具及运行参数来提升通用 embodied agents 的能力，同时保持推理与策略模型权重固定不变。系统利用检索到的演示作为任务范例，由“机器人 agent\"执行操作，而“递归 agent\"则复盘历史数据并提出指令与工具的修改方案。通过在 RoboDojo 平台验证，该方法展示了完整的自我改进流程：从初始评分约 56.69 分开始，经过多轮迭代优化，最终实现了性能显著提升，证明了无需训练新模型的条件下，通过结构化反馈机制即可推动机器人智能的持续进化。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.10984": {
+   "title": "NavRelay: Knowing When to Switch Skills in Compositional Navigation",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-07T20:45:18+08:00",
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "summary": "Despite advances in human following, route navigation, and object search, reliably composing these skills remains challenging. The key challenge is not merely selecting appropriate navigation skills, but determining when to switch between them and how to preserve task state across handoffs. Low-level execution feedback alone cannot establish whether language-specified completion conditions have been satisfied, potentially leading to premature or delayed skill transitions. To address this challenge, we propose \\textbf{NavRelay}, an embodied agent framework for compositional navigation centered on progress-aware coordination and cross-skill memory, which decouples continuous skill execution from language-conditioned stage advancement. Progress-Aware Skill Scheduling (PASS) delegates interruptible action batches and triggers high-level progress review at execution boundaries. Cross-Skill Shared Execution Memory associates historical observations, executed trajectories, and task progress to preserve state across handoffs. A Skill-Conditioned Evidence Protocol (SCEP) checks the consistency of cited evidence with execution records, while retaining semantic completion reasoning in the planner. On a fixed 100-episode subset of OmniNavBench, NavRelay achieves 61.0\\% SR and 23.0\\% CSR, outperforming NavGPT-3 by 11.0 and 19.0 percentage points, respectively. Compared with direct skill composition, NavRelay improves ordered intermediate subtask completion from 42.38\\% to 59.60\\%. Compared with NavGPT-3, it increases the goal-valid stopping ratio from 54.9\\% to 92.4\\% and the goal-valid, order-consistent termination rate from 2.0\\% to 19.0\\%. Ablations, five additional navigation benchmarks, and real-world experiments further demonstrate its effectiveness and practical applicability.",
+   "link": "https://arxiv.org/abs/2612.10984",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Despite advances in human following, route navigation, and object search, reliably composing these skills remains challenging. The key challenge is not merely selecting appropriate navigation skills, but determining when to switch between them and how to preserve task state across handoffs. Low-level execution feedback alone cannot establish whether language-specified completion conditions have been satisfied, potentially leading to premature or delayed skill transitions. To address this challenge, we propose \\textbf{NavRelay}, an embodied agent framework for compositional navigation centered on progress-aware coordination and cross-skill memory, which decouples continuous skill execution from language-conditioned stage advancement. Progress-Aware Skill Scheduling (PASS) delegates interruptible action batches and triggers high-level progress review at execution boundaries. Cross-Skill Shared Execution Memory associates historical observations, executed trajectories, and task progress to preserve state across handoffs. A Skill-Conditioned Evidence Protocol (SCEP) checks the consistency of cited evidence with execution records, while retaining semantic completion reasoning in the planner. On a fixed 100-episode subset of OmniNavBench, NavRelay achieves 61.0\\% SR and 23.0\\% CSR, outperforming NavGPT-3 by 11.0 and 19.0 percentage points, respectively. Compared with direct skill composition, NavRelay improves ordered intermediate subtask completion from 42.38\\% to 59.60\\%. Compared with NavGPT-3, it increases the goal-valid stopping ratio from 54.9\\% to 92.4\\% and the goal-valid, order-consistent termination rate from 2.0\\% to 19.0\\%. Ablations, five additional navigation benchmarks, and real-world experiments further demonstrate its effectiveness and practical applicability.",
+   "title_cn": "NavRelay：组合导航中何时切换技能的机制",
+   "abstract_cn": "尽管在人类跟随、路线导航和目标搜索方面取得了进展，但可靠地组合这些技能仍具有挑战性。关键挑战不仅在于选择适当的导航技能，还在于确定何时切换技能以及如何保持任务状态在技能交接过程中的连续性。仅靠低级执行反馈无法确认语言规范完成的条件是否已满足，可能导致技能过早或延迟转换。为了解决这一挑战，我们提出了 NavRelay，一个以进度感知协调和技能间记忆为核心的组合导航具身智能体框架，它将连续的技能执行与基于语言条件的阶段推进解耦。进度感知技能调度（PASS）在任务执行的边界处将可中断的动作批次委托给系统并触发高级进度的审查。跨技能共享执行记忆将与历史观测、已执行的轨迹和任务进度关联，从而在技能交接时保留状态。技能条件证据协议（SCEP）检查引证证据与执行记录的一致性，同时保持规划器中的语义完成推理。在 OmniNavBench 固定 100 个回合的子集上，NavRelay 实现了 61.0% 的完成率（SR）和 23.0% 的成功率（CSR），分别比 NavGPT-3 高出 11.0 和 19.0 个百分点。与直接技能组合相比，NavRelay 将有序中间子任务的完成比例从 42.38% 提高至 59.60%；与 NavGPT-3 相比，它将有目标有效停止率从 54.9% 提升至 92.4%，将符合目标有效且顺序一致的终止率从 2.0% 提高至 19.0%。消融实验、五个额外的导航基准测试以及现实世界实验进一步证明了其有效性和实际适用性。",
+   "interpret": "尽管人类在跟随、路线规划和物体搜索方面已有长足进步，但将这些技能可靠地组合运用仍面临巨大挑战。核心难点不仅在于选择恰当的技能，更在于判断何时切换以及如何在不同技能间保留任务状态。仅靠底层执行反馈无法准确判定语言指定的完成条件是否满足，极易导致过早或过晚的技能切换。为此，研究者提出了名为\"NavRelay\"的具身智能体框架，专注于“进度感知协调”与跨技能记忆机制。该框架将连续的动作执行与基于语言的高层阶段推进解耦：它通过 PASS 机制委托可中断的动作批处理，并在执行边界触发高层进度审查；同时利用 Cross-Skill Memory（跨技能记忆）记录状态，确保在技能交接时任务不会丢失。这一研究为理解复杂任务中的动态规划提供了新范式，显著提升了机器人在非结构化环境中自主完成多步骤导航任务的能力与鲁棒性。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.10967": {
+   "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-07T20:37:19+08:00",
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "summary": "Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, existing deployments often assume that embodied agents inherit the safety protections of their aligned foundation models. We show that this assumption does not hold: text-centric safety alignment primarily protects high-level language processing, leaving perceptual grounding and low-level action execution vulnerable. We term this vulnerability \\emph{cross-layer safety misalignment}. To investigate it, we propose \\textbf{HALO} (Hierarchical Abstraction-Level Obfuscation), a single-shot, black-box jailbreak framework that distributes malicious instructions across the agent's processing hierarchy. Specifically, HALO uses benign context to evade high-level safety filters, represents sensitive objects through seemingly innocuous visual attributes to exploit VLM-based grounding, and encodes hazardous operations as low-level action primitives. Experiments on SafeAgentBench and BadRobot demonstrate the effectiveness of HALO, achieving attack success rates of 59.3\\% for planning and 54.5\\% for action execution, up to 3.6$\\times$ higher than prior methods. Notably, HALO achieves a 46.2\\% success rate in direct physical harm scenarios, where existing baselines remain near zero. Further evaluations demonstrate its effectiveness across four mainstream agent frameworks and against four representative defenses, highlighting the limitations of existing safety alignment and the need for protection that extends throughout the embodied agent pipeline.",
+   "link": "https://arxiv.org/abs/2612.10967",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, existing deployments often assume that embodied agents inherit the safety protections of their aligned foundation models. We show that this assumption does not hold: text-centric safety alignment primarily protects high-level language processing, leaving perceptual grounding and low-level action execution vulnerable. We term this vulnerability \\emph{cross-layer safety misalignment}. To investigate it, we propose \\textbf{HALO} (Hierarchical Abstraction-Level Obfuscation), a single-shot, black-box jailbreak framework that distributes malicious instructions across the agent's processing hierarchy. Specifically, HALO uses benign context to evade high-level safety filters, represents sensitive objects through seemingly innocuous visual attributes to exploit VLM-based grounding, and encodes hazardous operations as low-level action primitives. Experiments on SafeAgentBench and BadRobot demonstrate the effectiveness of HALO, achieving attack success rates of 59.3\\% for planning and 54.5\\% for action execution, up to 3.6$\\times$ higher than prior methods. Notably, HALO achieves a 46.2\\% success rate in direct physical harm scenarios, where existing baselines remain near zero. Further evaluations demonstrate its effectiveness across four mainstream agent frameworks and against four representative defenses, highlighting the limitations of existing safety alignment and the need for protection that extends throughout the embodied agent pipeline.",
+   "title_cn": "HALO：通过分层抽象级混淆破解具身智能体安全防线",
+   "abstract_cn": "近年来，视觉语言模型的发展显著提升了具身智能体的能力，使其能够部署于家庭、仓库等以人为本的环境中。与通常仅导致有害文本的数字聊天机器人不同，对具身智能体的攻击可能引发物理损伤甚至危及人类生命。然而，现有部署往往假设具身智能体继承了其对齐基础模型的安全保护。我们证明这一假设不成立：以文本为中心的安全对齐主要保护高层语言处理，而感知的落地和底层动作执行则处于漏洞之中。我们将此称为“跨层安全不对齐”。为此，我们提出了 HALO（Hierarchical Abstraction-Level Obfuscation），这是一种单步、黑盒的越狱框架，它将恶意指令分布在整个智能体的处理层级中。具体而言，HALO 利用良性上下文绕过高层安全过滤器，通过看似无害的视觉属性表征敏感对象以利用基于 VLM 的落地机制，并将危险操作编码为底层动作原语。在 SafeAgentBench 和 BadRobot 上的实验表明 HALO 的有效性，其规划和动作执行的攻击成功率分别为 59.3% 和 54.5%，较先前方法高出 3.6 倍。值得注意的是，HALO 在直接造成物理伤害的场景中取得了 46.2% 的成功率，而现有基线接近零。进一步的评估显示其在四种主流智能体框架上的有效性，并针对四种代表性防御进行了测试，揭示了现有安全对齐的局限性以及需要在具身智能体全管道实施保护的需求。",
+   "interpret": "随着视觉语言模型（VLMs）的进步，机器人等具身智能体已能应用于家庭、医院等真实环境。然而，与数字对话机器人不同，攻击此类智能体可能导致物理伤害甚至危及生命。现有部署常错误地认为其继承了大模型的安全对齐机制，实则这种保护仅针对高层语言理解，致使感知定位与底层执行等高阶环节存在巨大漏洞，我们将其定义为“跨层安全对齐失效”。为此，研究者提出了 HALO 框架，一种利用抽象层级混淆进行单步、黑盒越狱攻击的新方法。该研究揭示了当前具身智能体安全防护的盲区，表明单纯的语言模型对齐不足以保障物理实体的安全。这一发现极具警示意义，迫使行业重新审视并设计覆盖感知、决策与执行全链条的系统级安全机制，以防止具身智能体被恶意操控造成不可逆的后果。",
+   "interpret_v": 3
+  },
+  "arxiv:2612.10438": {
+   "title": "TCSC: Time-Consistent Synchronization and Completion for Bridging the Temporal Sim-to-Real Gap in Embodied Intelligence",
+   "source": "arXiv",
+   "sourceShort": "arXiv",
+   "hue": 212,
+   "domain": "具身智能",
+   "ts": "2026-12-07T14:40:45+08:00",
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "summary": "Temporal misalignment arising from heterogeneous hardware sampling rates and network jitter poses a critical challenge in embodied intelligence, especially for consumer-grade domestic robots, creating a fundamental mismatch between the policy's perceived state and the physical world. Standard approaches typically rely on implicit alignment or rigid synchronization, which fail to balance temporal fidelity with information completeness. In this work, we introduce Time-Consistent Synchronization and Completion (TCSC), a unified protocol designed to mitigate this mismatch without altering policy architectures. We first formalize temporal inconsistency using a Wasserstein-based metric and analyze its impact on joint information structure. Our analysis reveals a non-monotonic trade-off: while tightening history windows improves temporal consistency, excessive strictness degrades performance due to modality dropout. TCSC resolves this by enforcing strict causal synchronization constraints during inference while leveraging offline interpolation-based completion during training to align data distributions end-to-end. Extensive evaluations across simulated and real-world domestic tasks (e.g., smart home object tidy-up on Cobot Magic) demonstrate that TCSC significantly improves policy robustness against asynchronous perturbations, outperforming baselines that neglect the temporal structure of multimodal data.",
+   "link": "https://arxiv.org/abs/2612.10438",
+   "points": {},
+   "kind": "paper",
+   "abstract": "Temporal misalignment arising from heterogeneous hardware sampling rates and network jitter poses a critical challenge in embodied intelligence, especially for consumer-grade domestic robots, creating a fundamental mismatch between the policy's perceived state and the physical world. Standard approaches typically rely on implicit alignment or rigid synchronization, which fail to balance temporal fidelity with information completeness. In this work, we introduce Time-Consistent Synchronization and Completion (TCSC), a unified protocol designed to mitigate this mismatch without altering policy architectures. We first formalize temporal inconsistency using a Wasserstein-based metric and analyze its impact on joint information structure. Our analysis reveals a non-monotonic trade-off: while tightening history windows improves temporal consistency, excessive strictness degrades performance due to modality dropout. TCSC resolves this by enforcing strict causal synchronization constraints during inference while leveraging offline interpolation-based completion during training to align data distributions end-to-end. Extensive evaluations across simulated and real-world domestic tasks (e.g., smart home object tidy-up on Cobot Magic) demonstrate that TCSC significantly improves policy robustness against asynchronous perturbations, outperforming baselines that neglect the temporal structure of multimodal data.",
+   "title_cn": "TCSC：构建具身智能时间一致性同步与完成，弥合从模拟到现实的时序鸿沟",
+   "abstract_cn": "由异构硬件采样率和网络抖动引起的时间错位对具身智能构成了严峻挑战，尤其在消费级家用机器人领域，导致策略感知的状态与物理世界产生根本性偏差。标准方法通常依赖隐式对齐或刚性同步，难以兼顾时间保真度与信息完整性。本文提出了一种无需改变策略架构的统一协议——时间一致性同步与完成（TCSC）。我们首先基于 Wasserstein 度量形式化了时间不一致性并分析了其对联合信息结构的影响，揭示了“非单调权衡”现象：收紧历史窗口虽能提升时间一致性，但过严会导致性能下降（模态脱落）。TCSC 通过推理阶段强制严格因果同步约束，并利用训练阶段的离线插值完成机制实现端到端的分布对齐。在模拟及真实世界居家任务（如 Cobot Magic 上的智能家居物品整理）上的广泛评估表明，TCSC 显著提升了策略对异步扰动的鲁棒性，优于忽略多模态数据时序结构的基准方法。",
+   "interpret": "在具身智能领域，不同硬件采样率与网络延迟导致的时序错位，使得机器人对现实世界的感知存在严重偏差，传统刚性同步方案难以兼顾时间精度与信息完整性。为此，本研究提出 TCSC 统一协议，在不改动策略架构的前提下解决这一问题。团队首次基于范氏距离形式化了时序不一致性，并揭示了其关键影响：历史窗口过宽会降低一致性，而过度严格的同步又会牺牲决策性能。这一非单调的权衡关系为算法优化提供了理论依据。TCSC 不仅弥合了仿真到现实的差距，更显著提升了消费级家居机器人的任务执行稳定性，推动了具身智能从实验室走向真实复杂场景落地，具有重要的应用前景。",
    "interpret_v": 3
   }
  },
@@ -48890,6 +49294,7 @@
   "2026-12-06": [],
   "2026-12-07": [],
   "2026-12-08": [],
-  "2026-12-09": []
+  "2026-12-09": [],
+  "2026-12-10": []
  }
 }
