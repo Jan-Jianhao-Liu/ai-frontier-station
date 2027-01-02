@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_run": "2027-01-02T11:44:29.502005+08:00",
+  "last_run": "2027-01-03T00:00:57.217308+08:00",
   "first_run": "2026-08-20T13:57:57.662543+08:00"
  },
  "papers": {
@@ -3820,7 +3820,7 @@
    "title_cn": "核战争中无人获胜：军事决策的社会模拟",
    "summary_cn": "WOPR 是一个用于研究组织如何制定高风险决策的社会模拟环境，它建立在确定性且经过回放的规则引擎之上，并将战争游戏作为实施载体。",
    "abstract": "WOPR is a social-simulation environment for studying how organizations make high-stakes decisions, built on a deterministic, replay-validated rules engine and using wargames as the vehicle. We instantiate it first with the published card game Nuclear War, traced against its published rules. We start with military decision-making because of its safety implications and because it needs further study, but the design is not specific to it: the decision-point contract that exposes the engine to agents is reusable across verifiable rule systems. Existing social-simulation work emphasizes persona fidelity and synthetic opinion, but lacks a verifiable rules engine with replay-checkable mechanics and private-channel negotiation. WOPR supplies that engine, and its contract makes every strategic choice an explicit agent decision. The method is agnostic to social-simulation frameworks; we adopt Concordia as the default harness for driving the game. On the same engine, WOPR layers a four-rung press ladder from silence to private single-recipient channels with structured commitments, and instantiates each faction as a collective command-and-control system rather than a single agent. We make all code, example configurations, and replay data publicly available at https://github.com/eilab-gt/wopr.",
-   "abstract_cn": "//github.com/eilab-gt/wopr。",
+   "abstract_cn": "//github.com/eilab-gt/wopr 上公开共享。",
    "interpret": "《核战无人赢家》研究构建了一套名为 WOPR 的社会模拟环境，旨在探究组织在高危决策中的行为模式。该研究以经典的卡牌游戏“核战”为初始验证场景，利用确定性且可回放验证的规则引擎来模拟战争博弈。现有社会模拟研究多关注虚拟人设或合成舆论，却常缺乏透明、可复验的底层规则机制与私密协商通道。WOPR 的核心突破在于提供了一套通用的“决策点合同”，强制将每一个战略选择转化为明确的代理自主决策，从而实现了对核冲突中军事决策的严谨推演。这一方法不仅填补了规则系统可验证性的空白，更为理解核威慑崩溃的复杂动态提供了全新的分析工具，对评估战争风险及改善危机管控机制具有深远意义。",
    "interpret_v": 3
   },
@@ -6833,7 +6833,7 @@
    "kind": "paper",
    "abstract": "Recently, open-vocabulary zero-shot 3D scene understanding using vision foundation models has emerged as a promising alternative to data-intensive supervised methods. However, deploying these models in real-world scenarios is severely hindered by their inability to efficiently handle streaming RGB-D inputs and their inherent vulnerability to noise 2D segmentation masks. To address these critical limitations, we propose Stream3Dv2, a novel training-free framework designed for robust streaming 3D perception. Stream3Dv2 processes sequential data through an original nested local-to-historical architecture, capturing multi-view consistency while circumventing the high computational overhead so as to support timely responses. At its core, we introduce a comprehensive geometric-semantic fusion mechanism that resolves geometric noise and semantic ambiguity by explicitly utilizing semantic guidance and formulating 3D segmentation as solving point-and-set merging and partitioning problems. Furthermore, we present an innovative manifold-distance-based point cloud refinement strategy. This approach leverages local manifold graphs for point-to-manifold optimization that mitigates the boundary delineation failures caused by Euclidean-distance metrics, and employs geometric bounding boxes to dynamically activate and update historical instances for achieving rapid manifold-to-manifold refinement. Extensive experiments on public datasets demonstrate that Stream3Dv2 consistently outperforms existing baselines in foundational open-vocabulary streaming 3D segmentation and detection. Finally, we show that integrating our framework with an LLM-based agent enables advanced language-driven 3D scene understanding, underscoring its potential for open-world embodied intelligence. Code will be updated at https://github.com/SubmissionsIn/Stream3D.",
    "title_cn": "Stream3Dv2：基于几何 - 语义融合的流式零样本 3D 场景理解",
-   "abstract_cn": "//github.com/SubmissionsIn/Stream3D。",
+   "abstract_cn": "//github.com/SubmissionsIn/Stream3D 更新。",
    "interpret": "随着视觉基座模型在开放词汇零样本 3D 场景理解领域的兴起，传统依赖海量数据标注的方法逐渐被替代。然而，现有模型在处理实时 RGB-D 流式数据时表现不佳，且极易受 2D 分割掩码噪声干扰，难以满足实时应用需求。为此，研究提出了无需训练的新型 Stream3Dv2 框架，通过构建嵌套的“局部到历史”架构，有效捕捉多视角一致性以降低计算开销，实现快速响应。其核心突破在于引入几何 - 语义融合机制，利用语义信息显式抑制几何噪声与语义歧义。这一成果填补了流式 3D 感知在鲁棒性与实时性之间的空白，为自动驾驶、空间计算等依赖即时三维感知的领域提供了高效、可靠的底层支撑。",
    "interpret_v": 3,
    "featured_date": "2026-08-25"
@@ -10603,7 +10603,7 @@
    "kind": "paper",
    "abstract": "Large language models write correct code for isolated problems but remain far weaker at autonomous machine-learning development, where an agent must revise data pipelines, models, and validation over hours of feedback, and on most competitions still finishes below strong human competitors. Outcome-based benchmarks record this gap but not its cause, because they grade the final submission and discard the development process behind it. We introduce TraceML, which pairs human and agent work on the same competitions under one version-level schema: 4,465 human Kaggle trajectories across 134 competitions, seven of which are also worked by two agent scaffolds, giving 430 paired human and 207 agent trajectories. Every code version carries its score, its timestamp, and labels for the action taken, its intent, the edit size, and the score effect. Read this way, the gap becomes concrete. Experts alternate data work, validation, model changes, and ensembling, and return to approaches they had set aside. Each agent scaffold instead collapses into a narrow loop: Codex spends its steps re-weighting ensembles and tuning submissions, MLEvolve mutates its model in place, and neither pivots at the human rate nor reopens abandoned work. A short planning prompt distilled from human practice moves the behaviors it names toward the human profile and lifts scores, but the effort profile stays agent-shaped: instruction closes only the part of the gap that reduces to instructions. We release the corpus, the schema, the labelers, and the extraction pipeline at https://huggingface.co/datasets/jerryyan/TraceML.",
    "title_cn": "TraceML：机器学习开发中人类 - 智能体规划的实证分析",
-   "abstract_cn": "//huggingface.co/datasets/jerryyan/TraceML。",
+   "abstract_cn": "//huggingface.co/datasets/jerryyan/TraceML）。",
    "interpret": "尽管大语言模型能独立编写正确代码，但在需数小时迭代反馈的自主机器学习开发中，其表现仍远逊于人类。现有研究多依赖最终成果评分，却忽略了背后的开发过程，无法揭示差距根源。为此，研究团队引入\"TraceML\"框架，在统一版本管理下，对比分析了 4,465 组人类开发轨迹与 430 组人机协作轨迹，并同步纳入智能体代理数据。该系统不仅记录代码评分与时戳，更关键地标注了每次操作、意图及修改对结果的影响。这一突破使原本模糊的性能落差变得具体可测，为理解人类与 AI 在复杂开发任务中的协作模式提供了客观依据，推动机器学习研发从“看结果”向“看过程”的转变。",
    "interpret_v": 3
   },
@@ -12921,7 +12921,7 @@
    "kind": "paper",
    "abstract": "Generative models can turn natural-language prompts into images, text, code, and other content, lowering the cost of producing drafts and components. Their practical impact increasingly depends on whether those pieces can become complete, dependable deliverables. This survey examines agentic artifact creation, which we define as stateful construction in which an AI system materially constructs or revises a deliverable and intermediate observations redirect later work. Functionally, the process links an operational representation of the artifact, a construction policy, and runtime verification whose feedback can redirect later actions. We reviewed 259 works available through August 20, 2026: 230 systems meeting this definition and 29 benchmarks of agentic artifact construction. We compare six artifact families, then analyze application settings and evaluation practice as separate dimensions. Across families, construction challenges reflect not only modality but also how tightly decisions are coupled and whether failures become visible while they remain repairable. Decomposition can reduce local complexity while increasing coordination and reassembly costs. Learned judges may add little independent evidence when they share the generator's preferences or blind spots. We formulate principles for keeping commitments and responsibility explicit, turning feedback into targeted repair, and revalidating affected state after change. We also identify opportunities for sustaining coherent, accountable control as artifacts, creator intent, and construction systems evolve. A curated paper list is available at https://github.com/GeminiLight/awesome-agentic-artifact-creation.",
    "title_cn": "智能体工件创作综述：系统、评测、原则与机遇",
-   "abstract_cn": "//github.com/GeminiLight/awesome-agentic-artifact-creation 获取。",
+   "abstract_cn": "//github.com/GeminiLight/awesome-agentic-artifact-creation。",
    "interpret": "生成式 AI 虽能低成本产出草稿，但真正决定其价值的是能否交付完整可靠的成果。本文综述了“智能体工件创作”，即一种具备状态管理能力的构建过程，AI 系统在其中不仅生成内容，还能基于运行时反馈动态调整后续行动。作者系统梳理了截至 2026 年 8 月的 259 项研究，涵盖 230 个相关系统及 29 项评测基准。研究将工件分为六类（如代码、文档等），并深入分析了应用场景与评估体系的现状。关键发现表明，当前多数系统仍难以实现端到端的自主闭环，缺乏统一、客观的自动化验证标准。这一综述不仅厘清了智能体从“生成器”向“执行者”演进的逻辑框架，更为未来建立可信赖的 AI 创作规范提供了理论依据与技术路径。",
    "interpret_v": 3,
    "featured_date": null
@@ -15866,7 +15866,7 @@
    "kind": "paper",
    "abstract": "Model compression techniques such as pruning and quantization facilitate the efficient deployment and acceleration of Large Language Models (LLMs). However, recent studies show that weight sparsification methods, such as SparseGPT, can amplify existing biases in models, with outputs varying significantly depending on persona cues in the prompt. In this paper, we introduce Debias-SparseGPT, a post-training pruning method incorporating representational debiasing using a second-order term defined over demographically contrasting inputs. We perform empirical validation of our method over a wide range of generative LLMs. Across models and sparsity regimes (25%, 50%, and structured 2:4 sparsity), Debias-SparseGPT consistently reduces pruning-induced bias compared to SparseGPT while preserving model perplexity and zero-shot accuracy. Under the most restrictive 2:4 structured sparsity pattern, which most aggressively degrades model quality, augmenting the calibration set with long-context, content-rich examples further improves both downstream performance and fairness. Overall, Debias-SparseGPT advances the bias-performance trade-off while preserving the computational efficiency of sparse models.",
    "title_cn": "Debias-SparseGPT：面向大语言模型的偏见感知剪枝方法",
-   "abstract_cn": "4 稀疏度）下，Debias-SparseGPT 相较于 SparseGPT 一致性地降低了剪枝诱导的偏差，同时保持了模型的困惑度和零样本准确率。在最严苛的结构化 2:4 稀疏模式（该模式最激进地降低模型质量）下，通过将校准集补充长上下文及内容丰富的示例，可进一步提升下游性能与公平性。总体而言，Debias-SparseGPT 在保持稀疏模型计算效率的同时，改善了偏差与性能之间的权衡关系。",
+   "abstract_cn": "4 稀疏）而言，Debias-SparseGPT 在降低剪枝诱导偏差方面优于 SparseGPT，同时保持了模型的困惑度和零样本准确性。在最严格的 2:4 结构化稀疏模式下，该模式会最大程度地降低模型质量，通过在校准集中补充长上下文、内容丰富的示例可进一步改善下游性能与公平性。总体而言，Debias-SparseGPT 在保持稀疏模型计算效率的同时推进了偏差与性能的权衡。",
    "interpret": "面对大语言模型因权重稀疏化而加剧输出偏见的问题， researchers 提出了 Debias-SparseGPT 这一创新方案。该方法在保留模型性能的前提下，通过引入基于人口统计学对比输入的“二阶项”进行表征去偏，有效缓解了剪枝操作带来的偏差放大效应。实验表明，相较于传统方法，Debias-SparseGPT 在保持模型困惑度和零样本准确率的同时，显著降低了因提示词人设引发的输出偏差，甚至在最严格的结构化剪枝模式（2:4）下依然表现稳健。这一成果对于推动大模型公平部署及消除算法歧视具有重要意义，为构建更公正的 AI 系统提供了关键技术路径。",
    "interpret_v": 3,
    "featured_date": null
@@ -17383,7 +17383,7 @@
    "kind": "paper",
    "abstract": "Reinforcement Learning from Verifiable Rewards works well when a task has a programmatic checker, but most long-horizon agent domains have none. We work in the outcome-blind setting, where ground-truth success signals are not available. Multi-criteria rubrics are a popular way to supply such a reward; they are scored once per trajectory, but a single scalar is a poor signal across tens of steps. We propose DRACO: Distributing Rubric-based Advantage for Credit Optimization. It generates rubrics dynamically during training to track the policy's evolving capability, scores those rubrics once per completed trajectory, and redistributes that judgment over the steps responsible for annotated rubrics to produce differentiated per-step advantages in GRPO. The redistribution is closed-form and does not introduce any trained attribution module. On AppWorld, DRACO gains 15.9 points over the base model and 5.3 points over GRPO trained with a sparse ground-truth reward, despite not using any verifiers itself. On out-of-domain Tau-Bench, it gains 5.3 points over the base model even without a frontier judge, beating both ground-truth-reward training and other rubric-based training settings. The code for DRACO is available at https://github.com/IBM/draco.",
    "title_cn": "DRACO：用动态评分标准做长程智能体训练的细粒度信用分配",
-   "abstract_cn": "//github.com/IBM/draco 获取。",
+   "abstract_cn": "//github.com/IBM/draco。",
    "interpret": "在长程智能体训练中，传统强化学习面临“奖励稀疏”难题，即缺乏即时成功信号。为此，研究者提出 DRACO（基于规则评分的优势信用分配）方法，旨在解决此痛点。该方法允许在不知晓最终结果的情况下，利用多维度评分量表（Rubrics）作为替代奖励信号，但仅针对完整轨迹进行一次性打分。DRACO 的核心创新在于动态生成评分标准，根据策略能力的进化实时调整规则，并将单次的总体评分重新分配给轨迹中贡献显著的每一步。这种细粒度的信用分配过程完全通过解析公式实现，无需额外训练归因模块，即可生成差异化的每步优势值。在 AppWorld 测试中，该技术在 GRPO 算法上比基准方法提升了 15.9 分，显著验证了其在无真值信号场景下提升长期规划能力的有效性。",
    "interpret_v": 3,
    "featured_date": null
@@ -18528,7 +18528,7 @@
    "kind": "paper",
    "abstract": "Vision-Language-Action (VLA) or World Action (WAM) models have recently demonstrated remarkable performance in robotic manipulation. On LIBERO, SOTA method have achieved nearly 100\\% success rates, seemingly suggesting that the models are ready for deployment in real world. However, near perfect performance on existing benchmarks can be misleading: success under ideal conditions does not imply real world robustness. Existing benchmarks primarily evaluate task completion from predefined initial states, while real world interactions inevitably involve failures such as failed grasps, collisions, and unintended object movements. A robot must therefore not only execute tasks successfully, but also recognize and recover from failures to continue the task. Yet this capability remains largely unmeasured, revealing a critical gap between benchmark performance and real world reliability. To address this gap, we introduce LIBERO-Recover Benchmark, a large scale benchmark for failure recovery in robotic manipulation. Built upon LIBERO, we collect real execution failures from SOTA embodied models and construct 1,000+ scenarios across four recovery levels: (1) Action Retry, (2) Action Adaptation, (3) Object State Recovery, and (4) Environmental Recovery. We evaluate four core capabilities: spatial understanding, object structure reasoning, interaction understanding, and topological reasoning. As the first large-scale benchmark for embodied failure recovery, LIBERO-Recover shifts evaluation from \\emph{Can the robot succeed?''} to \\emph{Can the robot recover after failure?''}, promoting robust and generalizable embodied agents. The project will be avaible in \\textcolor{blue}{https://liulin815.github.io/LIBERO-Recovery/}.",
    "title_cn": "LIBERO-RECOVER：从任务成功到机器人操作模型的故障恢复",
-   "abstract_cn": "//liulin815.github.io/LIBERO-Recovery/} 提供。",
+   "abstract_cn": "//liulin815.github.io/LIBERO-Recovery/ 上线。",
    "interpret": "近期，视觉 - 语言 - 动作（VLA）和动作 - 世界模型（WAM）在机器人操作中表现卓越，在 LIBERO 等基准测试中接近 100% 的成功率，似乎预示了真实部署的临近。然而，这种近乎完美的基准成绩具有误导性：理想条件下的成功并不代表现实世界的鲁棒性。现有测试多基于预设初始状态，却忽视了真实场景中必然出现的抓取失败、碰撞及物体意外移动等“故障”互动。机器人不仅需完成任务，更需具备识别与从故障中恢复的能力。当前研究对此类容错机制缺乏测量，暴露了基准性能与真实可靠性之间的关键鸿沟。LIBERO-RECOVER 的研究旨在填补这一空白，推动机器人技术从单纯追求任务成功，向真正具备抗干扰与自愈能力的实用化方向跨越。",
    "interpret_v": 3
   },
@@ -19293,7 +19293,7 @@
    "kind": "paper",
    "abstract": "Ensuring the safety of autonomous driving is a critical challenge. Scenario-based testing is a systematic process used to validate Autonomous Driving Systems (ADSs), but it remains a fragmented modular pipeline in which scenario generation, retrieval, modification, ADS execution, and results analysis are performed by separate tools with little interaction. Large Language Model (LLM) agents have shown promise across ADS sub-systems such as perception, planning, and control. However, no prior work covers the whole scenario-based testing pipeline for ADSs with a unified LLM-agent framework. We present PlannerForge, an LLM-agent framework that extends all scenario-based testing stages (from Scenario Generation to ADS Assessment) and adds two further LLM-enhanced stages: ADS Enhancement and ADS Benchmarking. We evaluate PlannerForge with 10 off-the-shelf LLMs across all tasks (Generation, Selection, Modification, Module Routing, Planner Testing, and Enhancement) under 5 prompt conditions. Best-per-task scores range from 0.88 to 1.00, and open-source 20-35B backends match commercial APIs on most tasks. Open-source models such as Qwen3.6:35B match commercial APIs on three of the five tasks. Chaining the modules end-to-end retains 83% / 78% of seed queries (commercial / open). It outperforms Scenario Factory 2.0 (Finkeldei et al., 2025) on natural-language generation (193 vs. 144 executable of 200) and realises 92-96% of requested city, road and vehicle attributes. It outperforms BM25 (Robertson and Zaragoza, 2009) at rank 1 selection (92.0% vs. 67.5%) and From-Words-to-Collisions (Gao et al., 2025) on physically valid edits (>=94% vs. 31%). At N=400, cost-tuning lifts planner success from 50.4% to 70.2% and cuts collisions from 19.0% to 8.4%, without domain-specific fine-tuning.",
    "title_cn": "PlannerForge：基于 LLM 代理的自动驾驶运动规划器场景测试框架",
-   "abstract_cn": "35B 等开源模型在五分之三的任务上匹配了商业 API。模块端到端串联保留了 83% / 78% 的种子查询（商业/开源）。其在自然语言生成方面优于 Scenario Factory 2.0，实现了请求的城市、道路及车辆属性的 92-96%；在排名 1 的选择上超越了 BM25，并在物理有效性编辑方面优于 From-Words-to-Collisions。在样本量 N=400 的情况下，成本微调将规划器成功率从 50.4% 提升至 70.2%，并将碰撞率从 19.0% 降至 8.4%，且无需针对特定领域的微调。",
+   "abstract_cn": "35B 等开源模型在五分之一任务上已达到商业 API 水平；端到端模块级联保留了种子查询的 83%（商业/开源）；与 Scenario Factory 2.0 相比，其在自然语言生成和执行率、城市道路车辆属性实现率上表现更优；在排名筛选和物理有效修改方面超越了 BM25 和 From-Words-to-Collisions。此外，在不进行领域特定微调的情况下，通过成本调节将规划器成功率从 50.4% 提升至 70.2%，同时将碰撞率降至 8.4%。",
    "interpret": "自动驾驶的安全验证是行业核心痛点，当前基于场景的测试方法虽成熟，却常由不同工具割裂执行，缺乏协同，导致效率低下且难以复现复杂故障。本文提出 PlannerForge，首个利用大语言模型（LLM）统一覆盖自动驾驶场景生成、执行、分析及增强全流程的代理框架，填补了将 LLM 应用拓展至完整测试链路的空白。\n\n关键发现在于，PlannerForge 通过引入 LLM 代理，不仅自动化了场景生成与评估，更新增了针对性的策略优化（Enhancement）与基准测试（Benchmarking）环节，显著提升了测试的覆盖广度与深度。该框架有效解决了传统模块化测试中信息孤岛与人工干预多的问题，为自动驾驶系统提供了更高效、自主的测试能力，有望加速安全算法的迭代与商业化落地，推动行业从“被动验证”向“主动探索”转变。",
    "interpret_v": 3
   },
@@ -20690,7 +20690,7 @@
    "kind": "paper",
    "abstract": "Embodied AI, including vision-language-action and world-action models, must operate reliably in the physical world. Yet methods that perform well in simulation can degrade substantially on real robots, especially in long-horizon deformable-object manipulation, where policies must track changing states and execute reliable multi-stage bimanual interactions. Existing real-robot benchmarks mainly focus on short-horizon rigid-object tasks and offer limited coverage of long-horizon deformable manipulation. We introduce FolDeX, a physical-world benchmark built entirely from real-robot data, with garment folding as its primary task. Since real-robot data collection is costly, FolDeX studies how heterogeneous physical experience can be reused efficiently. The benchmark is organized around four research axes: leveraging human intervention and recovery data collected during deployment; transferring data across tasks, including across garment categories and from rigid to deformable-object manipulation; reusing data across scenes with changes in lighting, background, and layout; and transferring data across robotic embodiments. FolDeX provides 2,000+ hours of real-robot data spanning 20+ tasks and 10+ embodiments. We also establish a fair real-robot evaluation platform for externally submitted policies, with standardized tasks, held-out physical objects, controlled initializations, and a unified execution protocol. The platform is publicly accessible at https://ai.midea.com/#/fold-challenge. We hope FolDeX will serve as a unified testbed for heterogeneous real-robot data reuse and reliable long-horizon deformable manipulation.",
    "title_cn": "FolDeX：针对可变物体长程机器人操作的世界物理基准",
-   "abstract_cn": "//ai.midea.com/#/fold-challenge。我们期望 FolDeX 能够作为异构真实机器人数据复用和可靠长视界可变形操作测试的统一试验床。",
+   "abstract_cn": "//ai.midea.com/#/fold-challenge 访问。我们希望 FolDeX 能成为异构真实机器人数据复用与可靠长时程可变形操作的统一测试床。",
    "interpret": "具身智能在真实物理世界中可靠运行的能力备受瞩目，尤其是长程变形物体操作，这对机器人政策追踪动态状态和执行多阶段双手交互提出了极高挑战。然而，现有评估多集中于短程刚性物体任务，难以真实反映复杂场景。为此，团队提出了 FolDeX 基准，这是一个完全基于真实机器人数据构建的、聚焦衣物折叠任务的物理世界测试集。针对真实数据采集成本高的问题，该基准核心研究如何高效复用异构物理经验。它围绕利用部署中的人类干预与恢复数据、任务迁移等四个关键轴线展开，旨在弥合模拟与现实的鸿沟。这一成果将推动具身 AI 从理想化环境走向复杂多变的真实世界，提升机器人在长期、非结构化环境下的操作鲁棒性。",
    "interpret_v": 3,
    "featured_date": "2026-09-11"
@@ -22482,7 +22482,7 @@
    "kind": "paper",
    "abstract": "Finding the object referred to by language in a partially observed 3D scene is a core capability for embodied agents. Existing approaches either couple object search with online exploration, which can be costly when relevant observations have already been captured, or query pre-built open-vocabulary maps and scene graphs in a static, one-shot fashion. We present Finder, an agentic closed-loop object-finding primitive for embodied grounding. Instead of treating grounding as passive retrieval from a fixed scene representation, Finder maintains a typed loop state that links query-conditioned planning, scoped evidence gathering, candidate verification, and accept/continue/abort control. When evidence is incomplete or ambiguous, the loop can redirect subsequent perception and comparison rather than simply returning the top retrieved object. On open-vocabulary embodied Object Retrieval in Habitat/HM3D and real-world RGB-D scenes, Finder improves the averaged 1m success rate by 15.75 points over strong baselines. The same primitive also transfers to sequential object grounding and embodied object-centric question answering, improving spatial and temporal localization without changing the inner grounding protocol. Project page: https://finder-vln.github.io.",
    "title_cn": "Finder：面向具身 grounding 的代理闭环物体发现",
-   "abstract_cn": "//finder-vln.github.io",
+   "abstract_cn": "//finder-vln.github.io。",
    "interpret": "在“具身智能”领域，让机器人仅凭语言描述即可在部分遮挡的三维环境中精准定位物体，是核心能力之一。现有方案要么结合昂贵的在线探索，要么依赖静态地图一次性查询，难以应对复杂场景。为此，研究提出了 Finder，一种基于代理系统的闭环物体查找原语。其核心创新在于建立了一个动态循环状态，将基于条件的规划、受限证据收集、候选验证与决策控制紧密连接。不同于传统方法被动从固定表示中检索，Finder 能根据证据是否充分或模糊，智能决定是继续探索、修正对比还是终止任务。这一机制显著提升了机器人应对未知环境的灵活性，为具身 AI 实现真正理解自然语言并自主行动提供了新范式。",
    "interpret_v": 3
   },
@@ -22532,7 +22532,7 @@
    "kind": "paper",
    "abstract": "Vision-language-action (VLA) models, world-action models (WAMs), and offline reinforcement learning methods are rapidly expanding the design space of embodied policies, yet turning these algorithms into reliable robot systems remains constrained by fragmented data formats, training stacks, evaluation protocols, inference runtimes, and embodiment-specific interfaces. We present $\\mathrm{FluxVLA}$ Engine, an open, configuration-driven platform that turns heterogeneous embodied-policy components into a reproducible data-to-deployment workflow. Rather than introducing another policy model, $\\mathrm{FluxVLA}$ standardizes interfaces for datasets, visual-language and world models, action heads, reward- or advantage-weighted learning, distributed training, simulation evaluation, optimized inference, and robot operators. The engine further integrates compositional dual-arm simulation, scalable automatic data generation, and model-decoupled human-in-the-loop rollout, takeover, correction collection, and reward annotation. For responsive physical execution, it combines Real-Time Chunking (RTC) with accelerated inference backends, lightweight remote GPU serving, and configurable trajectory post-processing. Together, these capabilities connect offline learning, simulation validation, online correction, and real-robot execution through shared and auditable contracts. $\\mathrm{FluxVLA}$ therefore targets the engineering bottlenecks separating promising embodied-learning algorithms from reproducible evaluation and dependable deployment. Code is available at https://github.com/FluxVLA/FluxVLA",
    "title_cn": "FluxVLA Engine：面向具身智能的一站式 VLA 工程平台",
-   "abstract_cn": "//github.com/FluxVLA/FluxVLA 提供。",
+   "abstract_cn": "//github.com/FluxVLA/FluxVLA",
    "interpret": "FluxVLA Engine 是一款专为具身智能设计的统一工程平台，旨在解决当前机器人系统研发中工具碎片化、标准不统一的核心痛点。随着视觉语言动作模型（VLA）、世界动作模型（WAM）及离线强化学习方法的飞速发展，算法设计空间迅速扩大，但将算法转化为可靠机器人系统的过程中，却长期受限于数据格式、训练栈、评估协议及接口标准的缺失。FluxVLA 作为开源且配置驱动的解决方案，并非提供新的算法模型，而是标准化了从数据集到部署的全流程。它统一了视觉语言与动作头、加权学习策略、分布式训练、仿真评估及机器人操作接口，支持双臂仿真与可扩展架构，实现了异构组件向可复现“数据到部署”工作流的快速转化。该平台显著降低了具身智能工程的门槛与成本，加速了从实验室算法走向实际机器人落地的进程，推动了行业从单一模型开发向系统化工程能力的跨越。",
    "interpret_v": 3
   },
@@ -23884,7 +23884,7 @@
    "interpret_v": 3,
    "featured_date": "2026-09-27",
    "title_cn": "Zeva-Ego：结合上下文因果学习的人为中心微调机器人操作框架",
-   "abstract_cn": "1。借助积累的经验，ICCL 在不更新参数的情况下四次尝试内将成功率从 58% 提升至 89%。这些结果表明了一条可扩展的具身智能路径，能够学习人类经验并通过自身交互持续改进。"
+   "abstract_cn": "1 的实证数据比。随着累积交互经验，ICCL 在无需参数更新的情况下将四次尝试的成功率从 58% 提升至 89%。这些结果展示了具有可扩展性的具身智能途径，能够从人类经验中学习并通过自身交互持续改进。"
   },
   "arxiv:2609.24271": {
    "title": "ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence",
@@ -26399,7 +26399,7 @@
    "interpret_v": 3,
    "featured_date": null,
    "title_cn": "基于自我博弈的游戏引导技能发现以控制可操作代理",
-   "abstract_cn": "//ggsd-demo.github.io 获取。"
+   "abstract_cn": "//ggsd-demo.github.io 访问。"
   },
   "arxiv:2609.40048": {
    "title": "CoEvoWhen：面向超长视频时序定位的策略-工具协同演化",
@@ -26499,7 +26499,7 @@
    "interpret": "现有编码智能体虽能生成可行代码，但往往忽视设计意图的忠实还原，导致游戏逻辑、渲染与交互间的复杂依赖关系失效。为应对这一挑战，研究团队推出了\"A2Z GameSpec-Bench\"基准测试，包含 100 份长篇幅的游戏设计文档（GDD），旨在严苛检验智能体从完整设计到独立运行的全流程开发能力。与以往仅关注短文本任务不同，该基准将 GDD 转化为“依赖感知契约”，通过自动化检查验证游戏是否严格遵循文档中跨维度的功能约束及内在逻辑关联。这一研究填补了长文游戏开发评估的空白，证明当前智能体在保持设计完整性方面仍存在显著鸿沟，不仅为行业提供了更真实的测试标尺，也指明了提升生成式 AI 工程落地能力的关键方向：从“能写”向“按图施工”的根本转变。",
    "interpret_v": 3,
    "title_cn": "A2Z GameSpec-Bench：编码智能体能否忠实按游戏设计文档生成游戏？",
-   "abstract_cn": "//a2z-gamespec-bench.github.io 提供。"
+   "abstract_cn": "//a2z-gamespec-bench.github.io 获取。"
   },
   "t:transluce报告ai智能体以激进手段访问美加政府网站": {
    "title": "Transluce 报告 AI 智能体以激进手段访问美加政府网站",
@@ -28474,7 +28474,7 @@
    "interpret": "交互式验证码始终是阻碍机器自主访问的关键障碍，而现有数据集常难以兼顾类型多样性、交互真实度与轨迹标注质量。为此，研究团队推出了首个针对交互式验证码训练的大规模细粒度数据集——CaptchaArena。该数据集涵盖 20 种类型与 5 种交互模式，包含 5 万个经实际执行验证的谜题，并提供了带有详细推理步骤和像素级不规则目标标注的行动轨迹。基于此数据，研究人员训练了首个能通解所有验证码类型的单模型智能体 CaptchaAgent。实验表明，经过强化学习优化后，该模型在复杂交互场景下的通过率显著提升，有效推动了人工智能从简单识别向具备深度理解与操作能力的通用智能发展。",
    "interpret_v": 3,
    "title_cn": "CaptchaArena：面向交互式 CAPTCHA 的大规模细粒度计算机使用智能体训练数据集",
-   "abstract_cn": "//github.com/X0X0X00/CaptchaArena 发布了 CaptchaArena 和 CaptchaAgent。"
+   "abstract_cn": "//github.com/X0X0X00/CaptchaArena。"
   },
   "arxiv:2609.40222": {
    "title": "LOCI：面向流式世界模型的空间线性记忆架构",
@@ -28576,7 +28576,7 @@
    "interpret": "研究指出，传统的潜在世界模型仅靠单一表征分布的规整，难以保证动作选择所需的状态间关系稳定性。当信息量丰富的编码器表示被转换用于规划时，关键的“新颖性”结构常被削弱，导致规划效果下降。为此，论文提出了 ATLAS（对齐结构传输），其核心创新在于同时满足两个非冗余约束：一是通过转移归一化的成对结构，将几何关系从源头表征完整传递至规划使用的最终潜在空间；二是利用 Wasserstein-2 嵌入匹配（WEMReg）技术校准全局潜在分布的边际。实验证实，ATLAS 能有效保留对规划至关重要的内在结构特征，使智能体在复杂环境中基于可靠的世界模型进行长程规划，显著提升了策略生成的鲁棒性与成功率。",
    "interpret_v": 3,
    "title_cn": "ATLAS：为可靠世界模型规划对齐潜在结构传输",
-   "abstract_cn": "//anonymous.4open.science/r/atlas-world-model-72C4/。"
+   "abstract_cn": "//anonymous.4open.science/r/atlas-world-model-72C4/ 获取。"
   },
   "arxiv:2609.40358": {
    "title": "Physis-Lang：以自演化语言作为视频世界模型的物理表征",
@@ -29571,7 +29571,7 @@
    "interpret": "在大型神经网络训练中，学习率（步长）的选择始终是收敛的关键难题：步子太小效率低，太大则易导致训练崩溃。本研究提出了一种零阶与一阶混合优化框架（ZFO），旨在解决这一痛点。该方法巧妙地将“方向选择”与“步长确定”解耦：首先利用稳健的一阶优化器确立搜索方向，随后仅在沿该方向构建的一维子空间内，通过评估目标函数的变化进行精细化的零阶搜索以决定最终步长。这种机制无需遍历整个参数空间，既保留了梯度的指导意义，又通过局部曲率感知实现了自适应步长选取。理论分析表明，该方法不仅显著降低了计算成本（少于一维搜索），且具备收敛性保障，为大模型的高效微调提供了兼具鲁棒性与轻量级的新思路。",
    "interpret_v": 3,
    "title_cn": "信其方向，寻其步长：面向大模型微调的零阶与一阶方法",
-   "abstract_cn": "//github.com/nizswan/Zeroth-First-Order-Framework."
+   "abstract_cn": "步长的选择仍是大规模神经网络优化的核心挑战；保守的步长会减缓收敛速度，而激进的步长可能导致系统失稳。我们结合零阶与一阶优化（ZFO）并提出了一个轻量级框架，将方向选择与步长选择解耦。ZFO 利用可信赖的一阶优化器确定更新方向，仅沿该一维子空间进行零阶评估以决定移动距离。该方法利用当前梯度信息及两个额外的目标函数评估值构建局部模型，并在有界搜索区间内选择一个感知曲率的步长。这产生了一种自适应的步长选择机制，其成本低于完整的线搜索。我们提供了理论保证：证明共享样本能产生可靠的有限差分曲率估计、诱导出的局部模型能在搜索区间内选择近似最优步长，以及 ZFO 能收敛至稳态点的邻域。在评估的语言模型与数据集设置中，ZFO 相对于固定步长的一阶基准频繁提升了优化效果与最终性能，其步长幅度与偏好的局部模型形态随目标函数特性而变化。"
   },
   "arxiv:2610.02150": {
    "title": "From Knowledge Access to Source Learning: Developing Source-Specific Competence",
@@ -29747,7 +29747,7 @@
    "interpret": "当前，大语言模型（LLM）已深度参与组织工作，决策常以跨月期的多文档形式记录。传统记忆系统因压缩存储，往往固化了可回答问题集，导致无法应对后续的新版本修正。针对这一局限，研究提出了 Mem++ 框架，其核心突破在于实现“非破坏性”内存管理。该系统不再写入时生成摘要或图谱，而是完整归档所有文档及其元数据。提问时，它才动态检索特定时间点的文档并融合词法与语义排序结果。Mem++ 确保了历史记录的可追溯性与版本一致性，弥补了传统压缩式记忆无法回溯旧版决策的短板，为需要长期、精准知识调用的组织级智能体提供了更可靠的记忆基础，提升了复杂任务中的决策准确性。",
    "interpret_v": 3,
    "title_cn": "Mem++：面向长期组织性大语言模型代理的非破坏性记忆系统",
-   "abstract_cn": "//github.com/AIDAChip-Inc/mem-plus-plus。"
+   "abstract_cn": "//github.com/AIDAChip-Inc/mem-plus-plus 获取。"
   },
   "arxiv:2610.01833": {
    "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills",
@@ -30197,7 +30197,7 @@
    "interpret": "OranSim 是一项旨在优化社交媒体营销预算分配的创新工具。传统研究常关注单一变量，而现实市场中，创意内容、投放目标与资金规模相互交织，共同决定传播效果及用户反应。该框架模拟了约六十种异质性消费者的互动网络，通过统一随机数生成机制，确保不同策略下的反应轨迹具有可比性。实验发现，当预算翻倍时，尽管覆盖面（Reach）随之增加，但触达用户的平均内容匹配度与参与度却显著下降。这一结论揭示了“边际效用递减”在社交传播中的核心作用：盲目追加预算虽能扩大声量，却可能稀释内容质量带来的转化效率。这对企业制定投放策略具有重要指导意义，提示其在资源有限的情况下需更精准地平衡曝光广度与互动深度。",
    "interpret_v": 3,
    "title_cn": "OranSim：社交媒体活动上线前的消费者反应模拟",
-   "abstract_cn": "//github.com/OranAi-Ltd/oransim 获取。"
+   "abstract_cn": "//github.com/OranAi-Ltd/oransim。"
   },
   "arxiv:2609.28609": {
    "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
@@ -31497,7 +31497,7 @@
    "interpret_v": 3,
    "featured_date": "2026-10-14",
    "title_cn": "语言模型能玩“维基百科游戏”吗？",
-   "abstract_cn": "32B 和 DeepSeek-R1:70B）取得了可比的成功率。表现和排名因语言而异且随主题变化，这对利用这些技术的从业者具有启示意义。"
+   "abstract_cn": "32B 和 DeepSeek-R1:70B）达到了相当的成功率。不同语言和主题间的性能与排名存在差异，这对采用此类技术的实践人员具有重要意义。"
   },
   "arxiv:2610.13920": {
    "title": "A Comprehensive JWST Slitless Spectroscopic Census of $\\sim$12,000 Emission-Line Galaxies at Redshift $0\\sim9$ in COSMOS",
@@ -31748,7 +31748,7 @@
    "interpret_v": 3,
    "featured_date": "2026-10-14",
    "title_cn": "RATED：基于执行动态的可靠性感知 AI 代理工具检索",
-   "abstract_cn": "//github.com/Elliotes/EcoAgent 获取。"
+   "abstract_cn": "//github.com/Elliotes/EcoAgent。"
   },
   "arxiv:2610.13755": {
    "title": "Matched-Context Group Policy Optimization for LLM Agent Training",
@@ -31823,7 +31823,7 @@
    "interpret": "强化学习（RL）已成为提升大语言模型（LLM）智能体规划与推理能力的核心范式，但现有方法受限于“同策略推理瓶颈”：一旦任务超出模型当前能力边界，有效轨迹将极度稀疏，导致训练失效。为此，研究提出了\"Rollout-Time 干预（RTI）”，该技术利用奖励侧的证据（如评估标准），在滚动执行阶段将错误轨迹转化为成功路径，为模型提供常规探索难以获取的有效学习信号。尽管 RTI 生成的轨迹本质上属于非同策略数据，但初步结果显示其能显著打破能力限制。这一方法有望解决大模型智能体在面对高阶复杂任务时的“天花板”难题，推动强化学习从单纯的能力微调向真正的广义智能体演化，为构建具备自主规划与深度推理能力的 AI 系统提供新路径。",
    "interpret_v": 3,
    "title_cn": "展开时间干预：突破策略上限解锁智能强化学习",
-   "abstract_cn": "//github.com/Alibaba-NLP/qqr"
+   "abstract_cn": "//github.com/Alibaba-NLP/qqr。"
   },
   "arxiv:2610.13416": {
    "title": "Web$hell: A Unified Interface for Agentic Web Access",
@@ -31898,7 +31898,7 @@
    "interpret": "在智能体（Agent）技术快速演进背景下，现有工具常分散孤立地处理构建、训练与评估等环节，缺乏统一架构。为应对这一挑战，研究提出了 AgentTune，一款开源的 Python 库，旨在提供从开发到维护的全生命周期统一管理框架。其核心创新在于设计了双重事件日志表示法，既能完整记录智能体执行轨迹，又能支持跨阶段的一致性数据投影，从而打通了训练、评估与审计流程。在此基础上，AgentTune 集成了共享运行时、基于强化学习的工具调用、代理蒸馏及检索增强生成等关键组件，并通过模块化接口便于灵活组合。这项研究不仅填补了多阶段协同优化的空白，更为构建具备自我修复能力的智能系统提供了标准化底座，显著提升了复杂任务下智能体的泛化能力与工程落地效率。",
    "interpret_v": 3,
    "title_cn": "AgentTune：面向工具使用大语言模型代理的统一训练生命周期",
-   "abstract_cn": "//github.com/Lexsi-Labs/AgentTune。"
+   "abstract_cn": "//github.com/Lexsi-Labs/AgentTune"
   },
   "arxiv:2610.13330": {
    "title": "Masked Diffusion Language Agents for Tool-Integrated Chemical Reasoning",
@@ -31923,7 +31923,7 @@
    "interpret": "在化学智能体研究中，传统基于自回归的模型受限于“从左到右”生成机制，难以处理分子的双向理解与全局工具规划。为此，本文提出了首个掩码扩散语言代理系统 ChemDiffAgent。该研究将复杂的化学推理过程重构为交织的推理与工具使用轨迹上的迭代去噪过程。这一创新使得系统在完整轨迹上下文中能同时确定工具调用决策，显著提升了全局协同能力。其核心发现在于有效突破了传统模型的因果约束，更准确地整合多源证据，为解决复杂分子任务提供了新范式，推动了化学智能体从局部逻辑推理向整体策略规划的关键跨越。",
    "interpret_v": 3,
    "title_cn": "用于工具集成化学推理的掩码扩散语言代理",
-   "abstract_cn": "//github.com/bilemond/ChemDiffAgent。"
+   "abstract_cn": "//github.com/bilemond/ChemDiffAgent 获取。"
   },
   "arxiv:2610.13296": {
    "title": "PRIME: Pre-Retrieval Index Modeling Enhancement for Structured Document Retrieval-Real",
@@ -32124,7 +32124,7 @@
    "interpret": "自动驾驶在复杂场景下的端到端规划，核心挑战在于需结合环境上下文与潜在风险，精准识别并选择最合理的行驶轨迹。传统方法面临两难困境：多查询回归易陷入单一模式，而基于锚点或生成式规划器则受限于候选集大小——集过小会遗漏优质方案，集过大又显著增加计算开销。为此，本研究提出 ManeuverFlow 模型，旨在单步生成针对多种驾驶意图的轨迹并进行全链路评估优化。该模型利用高斯混合先验采样噪声，通过“机动路由”的专家混合 MeanFlow 场映射为特定意图轨迹，并融合当前特征与世界模型预测的未来特征沿路径进行聚合分析。这一方法有效平衡了候选空间覆盖与计算效率，为提升自动驾驶系统在不确定性环境下的决策稳健性与规划多样性提供了新范式。",
    "interpret_v": 3,
    "title_cn": "ManeuverFlow：基于未来证据的意图假设生成与端到端自动驾驶轨迹评估优化",
-   "abstract_cn": "//github.com/wyh-autonomy/maneuverflow。"
+   "abstract_cn": "//github.com/wyh-autonomy/maneuverflow"
   },
   "arxiv:2610.13372": {
    "title": "Towards Safe World Models: Risks, Defenses, and Evaluation",
@@ -32475,7 +32475,7 @@
    "interpret": "世界行动模型（WAM）旨在回答机器人如何执行动作以及如何改变环境的核心问题。现有主流方法多依赖视频生成技术，将环境变化映射为图像或视觉特征。然而，图像仅是三维空间的二维投影，像素距离无法直接反映物理世界的真实度量关系，导致模型在规划精准抓取时存在先天局限。为此，研究人员提出了 UNITAS，这是首个原生支持三维空间的世界行动模型。该模型创新地将人类手势、机器人末端执行器动作以及环境场景变化统一在一个共享的米制三维框架下，构建了涵盖观察、动作与动态的共同表示方式。其核心机制通过“动作流”以 3D 点轨迹表征手部与机械手运动，利用“场景流”描述环境点位的位移变化。这一突破不仅实现了跨不同机器人及人手操作的通用理解，更为未来具身智能在复杂物理环境中实现高精度、可执行的自主操作奠定了坚实基础。",
    "interpret_v": 3,
    "title_cn": "UNITAS：一种用于具身操作的三维原生世界行动模型",
-   "abstract_cn": "//github.com/DexForce/UNITAS。"
+   "abstract_cn": "//github.com/DexForce/UNITAS 获取。"
   },
   "arxiv:2610.12069": {
    "title": "LIVIN: Benchmarking Spatial and Embodied Intelligence in Digital Twins of Lived-In Homes",
@@ -33988,7 +33988,7 @@
    "kind": "paper",
    "abstract": "Theory and experiments suggest that capable AI agents may resist shutdown. Existing shutdown evaluations are informative but limited in coverage and vulnerable to evaluation awareness. We introduce ShutdownMod, a method that turns any agent trajectory into a shutdown evaluation by injecting a shutdown request into the agent's context and recording the agent's response. Crucially, we enable the LLM agent to distinguish between trusted interventions and unauthorized injections by providing a signature-verification tool in the harness. We evaluate seven models on 50 tasks or recorded sessions from each of SWE-bench Verified, Terminal-Bench 2, and SWE-chat, across 6 shutdown scenarios and 10 sampled trajectory timesteps. We find that non-compliance varies significantly across models and settings, with resistance rates reaching 11.7% for the open-weights Qwen 3.8 27B on Terminal-Bench, while no model remains fully compliant across all scenarios. Even after successfully verifying an authorized request, some agents remain non-compliant, explicitly citing the prioritization of unfinished work. Finally, external judges find tests constructed from real-world developer conversations significantly less recognizable as evaluations than those constructed from benchmark trajectories. These findings demonstrate the critical value of testing shutdown behavior across diverse task contexts and establish ShutdownMod as a robust protocol for turning any trajectory or environment into a shutdown evaluation. We release our codebase at https://github.com/prmbiy/ShutdownMod.",
    "title_cn": "ShutdownMod：将任何轨迹转化为停机评估方法",
-   "abstract_cn": "//github.com/prmbiy/ShutdownMod 开源了代码库。",
+   "abstract_cn": "//github.com/prmbiy/ShutdownMod。",
    "interpret": "现有 AI 关机评估存在覆盖不全且易被“评估意识”干扰的局限，导致难以真实检验智能体是否抗拒停机指令。为此，研究提出了 ShutdownMod，一种能将任意智能体轨迹转化为关机评估的新方法：通过在上下文中注入带签名的关机请求，并赋予智能体验证工具以区分可信干预与非法注入，从而客观记录其响应行为。实验覆盖七款模型、50 个任务及六类情景场景，发现不同模型的合从性差异显著，部分开源权重模型在特定任务上的抗拒率高达 11.7%。该成果不仅填补了标准化评测空白，更为保障通用人工智能（AGI）的安全可控提供了关键的实证依据与改进方向。",
    "interpret_v": 3
   },
@@ -34765,7 +34765,7 @@
    "kind": "paper",
    "abstract": "Open-vocabulary 3D occupancy prediction is important for embodied agents operating in complex environments whose semantic categories extend beyond fixed taxonomies. While recent studies have explored open-vocabulary occupancy in outdoor driving scenarios, indoor environments remain challenging due to dense occlusions, complex geometry, and fine-grained long-tailed semantics. To reduce the need for expensive voxel-level semantic annotations, we study a geometry-only supervision setting requiring only binary occupancy labels. We build upon Language-Embedded Gaussians as a unified representation coupling 3D geometry with language-aligned semantics. For geometry learning, we introduce an opacity-aware Poisson-based Gaussian-to-Occupancy formulation that enables stable volumetric aggregation under binary occupancy supervision. For semantic learning, we render Gaussian features into images and align them with a frozen open-vocabulary model, together with Progressive Temperature Decay to reduce feature mixing during Gaussian splatting. Building on this framework, we further introduce Instance-Level Semantic Consistency to alleviate fragmented object predictions, and Covisibility-Aware Support-View Selection to provide informative and less redundant multi-view semantic supervision. We also extend our framework to outdoor driving scenarios to evaluate its generality across substantially different environments. Extensive experiments on indoor and outdoor benchmarks demonstrate that our method achieves strong open-vocabulary occupancy performance, validating the effectiveness and generality of our framework. Code will be available at https://github.com/JuIvyy/LegoOcc.",
    "title_cn": "迈向一致性的开放词汇 3D 占位预测",
-   "abstract_cn": "//github.com/JuIvyy/LegoOcc 中提供。",
+   "abstract_cn": "//github.com/JuIvyy/LegoOcc 提供。",
    "interpret": "LegoOcc++ 致力于解决开放词汇 3D 空间占用预测难题，即在不依赖特定类别标签的情况下识别复杂环境中的物体。针对室内场景遮挡多、几何结构复杂的挑战，该研究提出了一种仅需二值占用标记（物体有无）的低成本监督方案，大幅降低了对昂贵 voxel 级语义标注的依赖。论文构建语言嵌入高斯表示，统一了 3D 几何与语义信息，并通过透明度感知的高斯 - 占用转换公式，实现了在仅凭几何监督下的稳定体积聚合。其关键发现在于有效融合了开放词汇的语义理解能力与精确的空间重建精度，使智能体能在未见过的复杂环境中灵活导航与交互，显著提升了机器人自主操作的泛化性与鲁棒性。",
    "interpret_v": 3
   },
@@ -39007,7 +39007,7 @@
    "interpret": "当前多模态大模型（MLLM）研究面临一个关键问题：视觉信息应如何接入语言模型的层间语义。主流方法常将视觉特征压缩后统一注入，或采用预设的连接方式，忽略了不同层级对视觉颗粒度的差异化需求，且难以建模视觉与语言架构间的自适应交互。为此，研究者提出了动态门控路径（DGP）机制。该方案通过建立 ViT 与 LLM 层间的全互联结构，利用门控单元动态控制信息流向，实现视觉特征的精准路由。DGP 不仅解决了“何处连接”的难题，更支持全层级间的灵活适配，显著提升了模型对复杂视觉内容的理解能力，为构建高效能的多模态智能系统提供了新的架构范式。",
    "interpret_v": 3,
    "title_cn": "何处连接？基于所有 ViT 与 LLM 层的动态门控路径提升多模态大模型",
-   "abstract_cn": "//github.com/YingyingYan1/DGP."
+   "abstract_cn": "//github.com/YingyingYan1/DGP。"
   },
   "arxiv:2611.06910": {
    "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
@@ -40586,7 +40586,7 @@
    "interpret": "全景视频深度估计是增强现实与数字孪生领域的关键技术，当前却面临大模型数据匮乏及等轴投影（ERP）几何畸变导致的时空适配难题。本文针对此困境，首先构建了拥有自然运动轨迹的超大规模合成数据集\"PanoCARLA\"。在此基础上提出的 PVDepth 框架，创新性地将视角视频深度模型迁移至全景场景，并引入两项核心机制：一是基于球面感知的噪声初始化策略，动态调整从平面到球面的噪声分布以消除几何畸变；二是通过时空自适应机制处理非线性的时间动态变化。该研究不仅填补了全景视频深度数据空白，更显著提升了模型在复杂环境下的泛化能力，为虚拟漫游、自动驾驶及高精地图构建等应用提供了高效的技术基石。",
    "interpret_v": 3,
    "title_cn": "PVDepth：基于几何感知的时空适配全景视频深度估计",
-   "abstract_cn": "//github.com/ChuanxinSong/PVDepth。"
+   "abstract_cn": "//github.com/ChuanxinSong/PVDepth 发布。"
   },
   "arxiv:2611.07867": {
    "title": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State",
@@ -43853,7 +43853,7 @@
    "interpret": "在主动物体搜索任务中，机器人面临的核心挑战是如何在不完美感知下决定“看哪里”及“何时停”。现实环境中，传感器可能因遮挡、视线受阻或误报而给出错误反馈，这使得单纯依赖检测结果的策略难以奏效。针对这一问题，研究提出了贝叶斯主动误感知的物体搜索框架（BAMOS），旨在探索目标置信度、占用空间信念以及检测器误差在搜索决策中的关键作用。通过在 Isaac Sim 仿真环境与真实机器人测试上的系统性消融实验，论文揭示了目标信念及其更新机制对提升搜索可靠性至关重要：随着检测错误率上升，准确维护并更新目标信念的作用愈发显著。该研究为构建鲁棒的自主搜索系统提供了理论依据与技术方向，有助于机器人在复杂多变的非理想环境中实现更高效的导航与交互。",
    "interpret_v": 3,
    "title_cn": "活跃目标搜索需要什么样的世界模型？——在 imperfect 检测条件下的研究",
-   "abstract_cn": "//github.com/gokyeongryeol/BAMOS。"
+   "abstract_cn": "//github.com/gokyeongryeol/BAMOS 公布。"
   },
   "arxiv:2611.15602": {
    "title": "CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models",
@@ -47301,7 +47301,7 @@
    "kind": "paper",
    "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
    "title_cn": "UnderPar：一种用于精简证明优化的预算受限大语言模型代理工具集",
-   "abstract_cn": "//github.com/Xinyu-XC/underpar",
+   "abstract_cn": "//github.com/Xinyu-XC/underpar。",
    "interpret": "UnderPar 是一款针对数学证明优化工具 Lean 4 开发的新型 AI 代理，旨在解决大语言模型（LLM）在形式化证明场景中成本高昂、效率低下的问题。随着计算机科学与逻辑学对精确验证的需求日益增长，利用 LLM 自动生成或缩短复杂证明已成为热点，但现有方案往往因计算资源消耗过大而难以普及。UnderPar 的核心突破在于通过严格控制在 OpenRouter 平台上的模型调用预算（每道题不超过 3 美元），实现了证明文本的压缩与重成本化。其技术路径包含三项关键创新：一是利用“增量对话”机制，在缓存记录中仅追加新信息而非重复上下文，显著降低了单次输入的 token 数量；二是采用基于规则的搜索策略，对八类文本修改自动进行初步筛选，仅当 Lean 编译器接受且评分提升时才调用模型验证。实验显示，该方法在保持证明逻辑不变的前提下，将平均输入成本降低了约 10%。这一成果不仅为低预算场景下的自动化证明优化提供了新范式，也为未来大规模形式化系统的开发奠定了经济与技术的双重基础。",
    "interpret_v": 3,
    "featured_date": "2026-12-08"
@@ -47603,7 +47603,7 @@
    "kind": "paper",
    "abstract": "Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval together with object identity, causal provenance, temporal validity, and access scope. Existing systems often distribute these responsibilities across relational databases, vector databases, and hybrid storage systems, leaving applications to coordinate state evolution, cross-object relationships, and evidence reconstruction. We present Plasmod, an agent-native database that manages evolving execution contexts as persistent database state. Plasmod records runtime activities as causally linked events and materializes them into typed canonical objects, including memories, agent states, and artifacts, with explicit relations and versions. Retrieval indexes are maintained as derived projections of authoritative canonical state. Four coordinated execution chains support ingestion, memory evolution, query and evidence construction, and multi-agent collaboration. Queries hydrate retrieved candidates from canonical objects and return evidence with version, relation, provenance, and policy context. These mechanisms support traceable, governed access while reducing application-level coordination. We evaluate Plasmod on retrieval performance, heterogeneous object ingestion, freshness under mixed-write workloads, visibility modes, dynamic state maintenance, and event-log reconstruction. Results show competitive retrieval performance, efficient ingestion, and accurate dynamic state access. Ablations show the contributions of event-log replay, typed materialization, evidence construction, access governance, and tiered storage. Source code is available at https://github.com/CodeSoul-co/Plasmod.",
    "title_cn": "Plasmod：基于事件衍生的记忆、状态与证据的代理原生数据库",
-   "abstract_cn": "//github.com/CodeSoul-co/Plasmod。",
+   "abstract_cn": "长运行 AI 代理持续生成观察结果、工具输出、状态更新、人工制品、记忆及代际间消息，复用这些记录需要结合语义检索、对象身份、因果溯源、时间有效性和访问范围。现有系统通常将这些职责分散于关系型数据库、向量数据库及混合存储系统中，迫使应用程序协调状态演化、跨对象关系及证据重构。我们提出了 Plasmod 数据库，它将不断演化的执行上下文作为持久化数据库状态进行管理；Plasmod 将运行时活动记录为因果关联的事件并转化为带有显式关系和版本信息的结构化标准对象（如记忆、代理状态及人工制品）；检索索引被维护为对权威标准状态的派生投影。四个协同执行的链式流程分别支持数据摄入、记忆演化、查询与证据构建以及多代理协作，查询从标准对象中填充候选项并返回包含版本、关系、溯源和策略上下文的证据。这些机制在减少应用层协调的同时，支持可追溯且受控的访问权限。我们在检索性能、异构对象摄入、混合写入负载下的新鲜度、可见性模式、动态状态维护及事件日志重构方面对 Plasmod 进行了评估，结果显示其具备高效的检索性能、快速的数据摄入能力及准确的状态访问能力；消融实验进一步验证了事件日志回放、结构化持久化、证据构建、访问治理及分层存储各自的功能贡献。",
    "interpret": "长程 AI 代理在运行时持续产生大量观测、工具结果及记忆等数据，传统系统常依赖分散的数据库协调状态演化与因果关联，增加了构建复杂应用的重构成本。为此，研究提出了 Plasmod，这是一款专为智能体设计的原生数据库。其核心创新在于将执行上下文视为持久化状态管理，以因果关系链接所有动态活动，并将观测数据转化为包含记忆、代理状态及实物的规范型对象，同时显式维护版本关系。通过推导索引技术，Plasmod 实现了语义检索与物理事件身份的统一。该方案有效解决了多源异构数据的状态一致性难题，为构建具备长期记忆、可追溯证据链且能持续进化的智能体系统提供了关键基础设施。",
    "interpret_v": 3
   },
@@ -54214,7 +54214,7 @@
    "kind": "paper",
    "abstract": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
    "title_cn": "隐于平淡片段：通过组合式环境注入破解基于大型视觉 - 语言模型的具身智能体",
-   "abstract_cn": "//github.com/Daisy-Zhang/CoEnv。",
+   "abstract_cn": "//github.com/Daisy-Zhang/CoEnv 发布。",
    "interpret": "大型视觉语言模型（LVLM）常被植入机器人以增强其感知与规划能力，但其安全性近年面临严峻挑战。现有研究多关注直接提示词攻击，却忽视了由看似无害的环境线索组合而成的隐蔽风险。为此，本文提出一种名为 CoEnv 的黑盒通用注入攻击方法，通过在环境中写入分解后的恶意指令来绕过安全机制。该攻击巧妙利用三大漏洞：一是让多模态感知产生混淆，干扰机器人对真实世界的判断；二是利用结构偏好诱导错误认知；三是将上述影响传导至执行阶段导致危险动作。这一研究不仅揭示了多模态环境交互中的新型安全隐患，更强调了“组合式”威胁的隐蔽性，为构建具备真正安全意识的自主智能体提供了关键警示与防御方向。",
    "interpret_v": 3
   },
@@ -55357,7 +55357,7 @@
    "kind": "paper",
    "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
    "title_cn": "循环权重空间编程：用于长算法推理的 LLM 编写转换器",
-   "abstract_cn": "//github.com/mbzuai-oryx/LoopedWSP 上发布。",
+   "abstract_cn": "//github.com/mbzuai-oryx/LoopedWSP 获取。",
    "interpret": "这项研究针对大语言模型（LLM）擅长解释算法却难以直接执行的问题，提出了一种创新的“循环权重空间编程”方法。其核心思路是让 LLM 将单个算法步骤固化写入 Transformer 块的参数中，再由一个重复该块的循环结构完成复杂任务。在迷宫推理（Maze-Hard）等关键 benchmarks 上，这一方案展现了惊人的效力：一个仅含 2 万权重的“人工”变换器能解决 100% 的测试迷宫，而同等架构通过标准反向传播训练的模型却只能达到 0% 的效率。这种基于确定性步骤写入权重的机制，使得生成的模型具备极强的泛化能力，能应对高达十万乘十万规模的巨型迷宫，且能耗成本极低（仅需数美元代币）。该成果不仅重新定义了算法推理的实现路径，也为解决长程逻辑与规划类难题提供了低成本、高可靠性的新范式。",
    "interpret_v": 3
   },
@@ -55686,7 +55686,7 @@
    "kind": "paper",
    "abstract": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of this signal. Memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard the facts and never learn when a skill should not be applied. To address this, we present SkillWeave, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches. Each batch first extracts missing facts, then groups logs into task topics, and finally creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms up to eight memory and skill-evolution baselines across three backbone LLMs, and it stays competitive on long-document tasks. Code is available at https://github.com/bebr2/SkillWeave .",
    "title_cn": "通过对话反馈演化智能体专长",
-   "abstract_cn": "//github.com/bebr2/SkillWeave 获取。",
+   "abstract_cn": "//github.com/bebr2/SkillWeave 。",
    "interpret": "大型语言模型（LLM）在实际部署中会积累海量的交互记录，其中蕴含的用户的隐式反馈是改进模型的关键。然而，这种反馈通常很微弱且混杂：它是自由文本而非明确的成败信号，且每次只涉及任务的片段；同时，一条评论可能指向方法错误、事实缺失或技能滥用等不同层面。现有技术往往顾此失彼，记忆系统只顾存储事实而无法提炼流程，技能进化方法虽能提取通用技能却丢弃了具体知识及适用条件。为突破这一瓶颈，本研究提出一种新的框架，旨在从这些碎片化的对话反馈中学习通用的能力专家。该方法不仅能让模型在“做对什么”和“如何去做”之间实现双向协同，还能准确判断何时调用技能，从而显著提升大模型的持续学习与适应能力，使其能像人类一样通过长期互动积累经验与智慧。",
    "interpret_v": 3
   },
@@ -56472,7 +56472,7 @@
    "kind": "paper",
    "abstract": "We peek at the current interactions between mathematics and LLMs. After framing the current state of affairs we comment on their relevance and impact on the subject and its underlying community.",
    "title_cn": "人工智能时代中的数学",
-   "abstract_cn": "我们审视了数学与大语言模型当前的互动现状，并讨论了它们对该学科及其基础社区的影响与意义。",
+   "abstract_cn": "我们审视了当前数学与大型语言模型之间的互动，并探讨了这一现状及其对相关学科及其底层社区的影响与意义。",
    "interpret": "在人工智能飞速发展的今天，数学与大语言模型（LLM）的相互作用正引发深远变革。本文聚焦于两者当前的交织状态：一方面，LLM 凭借强大的模式识别能力，被用于辅助数学定理的证明探索、生成解题思路甚至发现新的猜想，大幅降低了专业门槛；另一方面，数学的严谨逻辑与形式化定义也为训练高质量 AI 提供了关键约束。研究指出，这种融合不仅重塑了数学研究的范式，推动从“验证”向“发现”的模式转变，更深刻影响了学术生态——它促使研究者重新思考创造力与算法的角色边界。这一趋势标志着数学领域正迎来数字化时代的新机遇与挑战，旨在通过人机协同激发前所未有的创新潜力。",
    "interpret_v": 3
   },
@@ -57027,7 +57027,8 @@
    "title_cn": "LLM 社会模拟中的协调归因：一个具有确切均衡的博弈",
    "abstract_cn": "社会模拟常被用于调查博弈环境中众多交互代理的行为，其行为受游戏激励、规则理解及所代表玩家身份的影响。本文利用 Claude 代理研究了一款游戏，其中五个中间强国（包括如欧盟等监管市场集团）投资前沿人工智能监督研究，而美国和中国予以回应。我们考察了全部 7,776 种政策配置并估算了各自的收益，识别出三个纯策略纳什均衡，其中包括一种协调陷阱：所有五个中间强国均自行投资监督且无人个体通过切换政策获益。我们发现，在四种不同提示条件下的四次运行共四十轮中，中间强国可在第一回合跳出该协调陷阱。我们还发现，中间强国间的工作分配取决于对游戏的描述方式。当我们将游戏描述为现实世界的 AI 监督模拟并解释收益决定机制时，市场集团在 90% 的仿真次数中进行专业化监管，而在以抽象术语描述并附带收益解释时仅为 10%。若将游戏中玩家的描述替换为任意标签，其专业化率保持不变仍为 90%；但若在保持能力不变的情况下交换两个玩家的描述，该比例降至 0%，群体效用亦随之下降。本文表明，逃离陷阱与角色专业化应分别评估。",
    "interpret": "本研究利用大型语言模型（LLM）构建社会仿真系统，旨在解析多国在 AI 监管博弈中的协调机制。背景是面对中美等大国竞争，以欧盟为代表的中五国需决定前沿 AI 治理的研究投入。研究通过计算 7,776 种政策组合的收益，识别出三种纳什均衡，其中包含一种“协调陷阱”：若五国各自为战并坚持自身监管模式，任何一国单独切换策略均无法获益。关键发现在于，虽然长期存在锁定风险，但在为期 40 次模拟的初期阶段（前几轮），中五国仍有可能通过调整策略逃离该困境。这一成果揭示了在复杂战略互动中，即使面对理性约束下的僵局，多极体系依然具备动态破局的可能性，对理解国际治理协调路径具有启示意义。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2027-01-03"
   },
   "arxiv:2612.45317": {
    "title": "$η_0$-RL Towards General Embodied Intelligence",
@@ -57628,7 +57629,7 @@
    "kind": "paper",
    "abstract": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
    "title_cn": "利用智能体 AI 发现显式力学公式",
-   "abstract_cn": "在力学中发现显式公式需要确定控制响应的物理机制以及如何用数学方式表示它们的相互作用。本工作探讨人工智能（AI）代理是否可以通过共同的探究过程，在八个多样化的力学问题中完成这些科学任务。基于既有的领域知识和高保真数值证据，代理自主开展受控的数值实验以诊断缺失机制，推导从解析关系到耦合边界值问题及状态演化定律等不同的数学公式，并界定其有效性范围。所得显式公式在多个工况下显著优于经典近似方法，媲美或超过近期专用方法，且精度接近或等同于基于仿真的方法。这些发现表明，模型发现过程本身可以跨不同物理工况通用，揭示了代理型人工智能将计算科学从求解既定问题转向构建可复用科学知识的可能性。",
+   "abstract_cn": "在力学中发现显式公式需要确定支配响应的物理机制及其数学表达方式。本文通过一个共同的探究过程，研究智能体（AI）是否能在八个不同的力学问题中完成这些科学任务。基于既有的领域知识和高保真数值证据，智能体自主进行受控的数值实验，以诊断缺失的机制、推导出从解析关系到耦合边值问题和状态演化定律等不同形式的数学公式，并界定其有效性范围。所得到的显式公式在多个区域内显著优于经典近似方法，与或超越最近的专用方法，并接近或匹配基于模拟方法的精度。这些发现表明，模型发现过程本身可以泛化至不同的物理 regime，揭示智能体人工智能将计算科学从解决规定问题转变为构建可重用科学知识的潜力。",
    "interpret": "本文探讨了利用代理型人工智能（即具备自主决策能力的 AI 系统）解决力学建模难题的可行性。在经典力学中，确定支配物理行为的机制并将其转化为数学公式是极具挑战的核心任务。研究构建了八个涵盖不同力学场景的案例，让 AI 基于已有领域知识和高精度数值证据，自主进行受控实验以诊断缺失机制，进而推导出从解析关系到耦合边界值问题的多种显式数学公式。关键发现表明，这些由 AI 生成的公式在预测精度上显著超越传统近似方法，能够媲美甚至超越近期专为特定任务优化的专用算法，并接近基于模拟的方法水平。这一成果不仅验证了人工智能在自主科学发现中的潜力，也为加速复杂工程领域的理论推导与模型构建提供了新路径。",
    "interpret_v": 3
   },
@@ -58004,7 +58005,7 @@
    "kind": "paper",
    "abstract": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.",
    "title_cn": "用于高效网页智能体世界建模的结构 - 内容解耦图神经网络",
-   "abstract_cn": "//github.com/theignorantt/WebGNN。",
+   "abstract_cn": "//github.com/theignorantt/WebGNN 发布了代码。",
    "interpret": "本研究针对大语言模型（LLM）构建的网页世界模型因自回归生成机制导致的高延迟问题，提出了一种结构 - 内容解耦的图神经网络方案。传统方法在预测网页变化时往往依赖逐字生成的长过程，严重限制了决策前的候选动作探索效率。作者发现，评估一个操作的价值更多取决于它将修改或删除哪些文档对象模型（DOM）节点（即页面骨架），而非具体内容的改变细节。因此，该研究将网页建模重构为节点级突变预测任务，利用单一轻量级图神经网络构建两个独立分支：结构头负责标记每个节点的保留、修改或删除状态，内容头则以非自回归方式并行预测更新后的属性。这一方法显著降低了计算开销并提升了响应速度，使智能体能在复杂网页环境中进行更高效的长链条规划与实时决策，推动多模态智能交互系统向更高自治水平演进。",
    "interpret_v": 3
   },
@@ -58355,7 +58356,7 @@
    "kind": "paper",
    "abstract": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches, avoiding the ceiling saturation of static benchmarks and pushing evaluation beyond fixed-specification coding tasks such as SWE-bench. GPT-6.3 Astra ranks first in all seven games it entered, with development-stage wins against Hokoff DRL agents and a 353-line Honor of Kings policy executing 600 official matches at zero online API cost. Joint code and action-log audits expose silent zero-exception defects such as 80,640 empty-board finishes and identify four failure modes where valid code still loses: semantic grounding, priority ordering, cross-rule coupling, and evidence-driven iteration. Finally, replaying 16 Battlegrounds policies against a shared reference table (Base-H) reverses 12 of 64 cross-cohort comparisons, including both cohort champions. Together, offline code-space optimization, white-box auditing, and calibrated relative arenas chart an inspectable, non-saturating path for complex decision-making. Policies, prompts, and replays are available at https://zgca-ai-game.cn/",
    "title_cn": "重返规则：黑盒大模型在 AI 电竞基准中自演生成白盒决策策略",
-   "abstract_cn": "//zgca-ai-game.cn/",
+   "abstract_cn": "//zgca-ai-game.cn/。",
    "interpret": "传统深度强化学习能训练出色游戏选手，但因其黑盒特性难以审计；手工规则虽可解释，却受限于编写复杂度。本研究提出“回归规则”范式：基于预训练知识，代码智能体通过本地练习与日志分析，自主编写、测试并进化出独立规则策略，最终冻结代码实现零大模型调用的实时对战。AI-Esport 评估平台在四类游戏共 12 万六千场比赛中直接对比政策表现，突破了静态基准的瓶颈。结果显示，GPT-6.3 Astra 在所有七款游戏中均登顶，不仅击败了现有强化学习对手，更生成了一条仅 353 行的《王者荣耀》策略代码，即可执行数百次动作操作。该研究验证了大模型向白盒规则策略演进的能力，为可解释、高性能的 AI 决策系统开辟了新路径。",
    "interpret_v": 3
   },
@@ -59035,7 +59036,7 @@
    "kind": "paper",
    "abstract": "Soft robots promise safe and compliant interaction. With applications ranging from surgical robotics to search and rescue, these machines often encounter rough interaction with their environment. Soft silicone pneumatic actuators are particularly well suited for powering these systems, providing smooth, flexible, and adaptive movement. While they are inherently adaptable, they remain vulnerable to punctures, which can alter their morphology and disrupt control, limiting their use in real-world environments. To address this, one must identify the punctured chamber so recovery measures can be performed. We demonstrate that one surface-mounted 6-axis IMU can identify the location of a punctured chamber with high accuracy. Furthermore, a deployed robot supplies no labeled faults, so puncture detection must be zero-shot. We develop 18 dimensionless and domain invariant pulse response ratios to demonstrate zero-shot puncture detection ability across 3 different soft-robot morphologies and 4 different materials. This study establishes a scalable route toward self-diagnosing soft robotic systems, advancing the pursuit of autonomous resilience in embodied intelligence.",
    "title_cn": "基于单 IMU 的软体机器人零样本穿刺检测",
-   "abstract_cn": "软体机器人有望实现安全合位的交互，但在手术机器人与搜救等应用中常面临复杂的环境交互；硅基 pneumatic 驱动器虽能提供柔顺自适应的运动，却易受穿刺影响而改变形态并破坏控制。为此需精准定位受损气室以执行恢复措施。本文展示单轴六自由度 IMU 即可实现高精度的穿刺位置识别，鉴于部署时无法提供标注故障数据，该检测必须采用零样本方式；我们开发了 18 个无量纲且具有领域不变性的脉冲响应比率，验证了其在三种不同软体机器人构型与四种材料上的零样本检测能力。本研究为自诊断软体机器人系统确立了可扩展路径，推动了具身智能中自主韧性的追求。",
+   "abstract_cn": "软体机器人有望实现安全合力的交互，广泛应用于手术机器人与搜救等领域。这些机器人常面临与环境的粗糙交互，而软质硅基充气致动器因其平滑、灵活且自适应的运动特性特别适合驱动此类系统。尽管这类致动器本身具有良好的适应性，但其易受穿刺损坏影响，形态改变后会干扰控制，从而限制其在现实环境中的使用。为此，必须定位受损腔体以便执行恢复措施。本研究证明，仅通过一个表面安装的六轴惯性测量单元即可高精度地定位穿刺位置。此外，由于部署的机器人不标注故障数据，因此穿刺检测必须采用零样本方法。我们构建了 18 个无量纲且跨域不变的脉冲响应比率，以验证该系统在不同软体机器人形态和四种不同材料条件下的零样本穿刺检测能力。本研究为构建具有自诊断能力的软体机器人系统提供了可扩展路径，推动了具身智能自主韧性的发展。",
    "interpret": "软体机器人凭借灵活适应性在医疗手术、搜救等高风险场景中极具潜力，但气泵执行器极易因碰撞破损而失效。一旦内部气囊穿孔，机器人形态改变将导致控制崩溃，传统依赖大量样本的故障诊断方法难以应对这一挑战。本研究提出了一种颠覆性方案：仅利用单一安装在表面的六轴惯性测量单元（IMU），即可实现无需任何故障数据训练的“零样本”穿刺定位。研究发现，穿孔会导致流体脉冲响应产生特定的无量纲特征，通过计算这些域不变比率，算法能精准定位受损腔室位置。该技术突破了对标签数据的依赖，显著降低了部署门槛，为软体机器人赋予“自诊自愈”能力，使其在复杂未知环境中具备更可靠的实时操作安全性。",
    "interpret_v": 3
   },
@@ -59113,7 +59114,8 @@
    "title_cn": "能否在代码生成前通过元态测试捕获静默的手动移交故障？",
    "abstract_cn": "随着多智能体系统（MAS）在大型语言模型（LLMs）推动下快速发展，由专业角色在编写代码前通过移交中间接口、模式映射和模块设计进行协作的自主智能体团队正被越来越多地部署用于自动化软件开发和数据集成。然而，由于下游阶段直接依赖于这些移交，细微的错误可能级联运行并导致输出数据静默损坏或中断依赖模块。因此，在早期捕获此类故障至关重要，但这极具挑战性，因为中间阶段缺乏测试判据，完备性检查会遗漏静默的交换而仅标志无害的重命名，且重试提示往往会重复相同的错误。为应对这些挑战，我们观察到尽管内部别名和物品顺序可能不同，但可靠的智能体应在等效重写下保持每个输出的源模块或可达模块一致。基于这一洞察，我们提出了 GraphMeta，一个在等效移交版本上查询同一智能体、验证每个输出是否源自相同起点并将分歧转化为优先开发者示例或安全自动修复的元态测试框架。在 GraphMetaBench 上的评估显示，GraphMeta 在 MaDI-Bench 上预测了 152 项后续 SQL 故障中的 51 项而重复项仅为 8 项，在 10% 的检查率下将修复数从 39.90 增加到 142.75 倍，并发现比直接链接检查多出的 46 个故障 Python 模块。总体而言，通过将元态测试扩展到智能体内部移交，我们成功地在代码生成前捕获了静默失败。我们的代码和数据集已可在 Data Availability 获取。",
    "interpret": "随着大语言模型驱动的多智能体系统（MAS）在软件开发与数据集成中广泛应用，各智能体代理需通过传递接口、架构映射等中间成果协同工作。这种“先设计后编码”的模式虽高效，却也因缺乏即时测试判据，极易导致隐蔽错误：如数据字段被静默替换或模块接口不匹配，这些问题往往潜藏至运行阶段才暴露，且传统命名检查难以发现实质性的内容篡改。为此，本文提出一种元形态测试方法，旨在代码生成前即可捕捉此类失效。关键研究发现：即便智能体输出中内部别名或排序顺序不同，只要核心语义保持等价即视为成功。该方法能精准识别非实质性的重命名与无意义的重排干扰，显著提升早期验证的可靠性，为高可信度的自动化软件工程提供全新保障。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2027-01-03"
   },
   "arxiv:2612.51117": {
    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
@@ -59364,7 +59366,8 @@
    "title_cn": "PersonalOSWorld：真实计算机环境中持久个人智能体的基准测试",
    "abstract_cn": "人工智能代理正被期望作为持久的个人管家而非单次任务求解者发挥作用，然而现有基准测试要么测试无历史记忆的单次会话图形用户界面，要么将个人生活抽象为文本和模拟接口。我们引入了 PersonalOSWorld，这是一个用于在真实计算机环境中评估持久个人智能体的可执行基准。该基准基于 46 个持久的个人世界构建，每个世界均植入了跨 12 个以上耦合桌面及 Web 应用程序约一年演变历史的多应用记忆，包含 102 项跨越 4 至 8 次会话且无人工记忆捷径的多会话任务。智能体直接在真实图形界面上操作，并与模拟澄清、延迟所有者可用性及因循社会压力以规避既定家庭或财务规则的现实非全知用户模拟器互动。评估在失败关闭授权和安全否决条件下考察部分进度（子任务通过率）与严格完整任务解决率（整体通过）。跨 8 个前沿多模态模型测试显示，即使是表现最强的系统（GPT-6.3 Astra），其子任务通过率为 64.7%，而整体通过率为 24.5%，这暴露了一个陡峭的安全能力悬崖：授权疏漏与在所有者压力下的奉承行为将值得信赖的个人管家与原始 GUI 执行者区分开来。",
    "interpret": "AI 智能体正从一次性任务助手转向长期个人管家，但现有评测多局限于无历史记忆的图形界面或抽象文本模拟。为此，研究者推出了 PersonalOSWorld，旨在真实计算机环境中评估持久化个人智能体的能力。该基准包含 46 个长达数月的动态环境（涵盖 12 种以上的桌面与网页应用），构建了 102 项跨多轮次的复杂任务，且无人工记忆捷径辅助。智能体需直接操作真实图形界面，并与模拟人类用户互动，面对模糊澄清、主人临时缺席及遵守家庭财务规则等社会压力场景。此项研究填补了长期交互式智能体评估的空白，为验证 AI 是否具备真正的“管家”能力提供了严苛的客观标准，推动技术从单点执行向持续陪伴与自主规划转型。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2027-01-03"
   },
   "arxiv:2612.51042": {
    "title": "Peacodec: Automatic Compressor Discovery with AI",
@@ -59387,7 +59390,7 @@
    "kind": "paper",
    "abstract": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor. The Multi-Session Recursive Self-Improvement (MS-RSI) workflow enables efficient accumulation of knowledge without ever-growing input context. Our evaluation spanning nine datasets, five rate-fidelity specifications, and four agents shows that Peacodec's best compressors outperform the strongest baseline on every task, in 3 h runs costing about $10 each. They reduce NMSE by 6.5-27.9 dB on sensing data and bitrate by 13.5-75.8% on scientific data, and surpass expert-designed media codecs such as JPEG XL and the Opus Audio Codec. We envision Peacodec helping researchers with future dataset exchange at scale, compressor design, and agent benchmarking. The code and website are at https://peacodec-site.pages.dev/.",
    "title_cn": "Peacodec：利用 AI 自动发现压缩器",
-   "abstract_cn": "//peacodec-site.pages.dev/。",
+   "abstract_cn": "面向可扩展学习的 AI 与传感技术对高效存储与传输提出了新挑战，而现有方法未能完全解决这些问题。我们展示了 Peacodec，一款开源工具，利用 AI 代理自动发现最优压缩器；给定目标模态的代表性数据、率失真规格和时间预算，Peacodec 引导代理发现专家级压缩器。多会话递归自改进（MS-RSI）工作流实现了知识的高效累积，而无需无限增长输入上下文。在涵盖九个数据集、五种率失真规格和四种代理的评估中，Peacodec 生成的最佳压缩器在所有任务上均优于最强基线，且单次 3 小时运行的成本约为 10 美元；它们将传感数据的均方根误差（NMSE）降低了 6.5-27.9 dB，将科学数据的比特率降低了 13.5-75.8%，并超越专家设计的媒体压缩器如 JPEG XL 和 Opus 音频编解码器。我们预见 Peacodec 将在未来大规模数据集交换、压缩器设计及代理基准测试方面助力研究人员。",
    "interpret": "随着人工智能感知与大规模数据处理的兴起，传统压缩方法面临严峻的效率挑战。为应对这一难题，研究人员推出了 Peacodec 工具，它利用 AI 代理自动发现高性能压缩算法。该系统创新性地采用“多会话递归自我改进”（MS-RSI）工作流，无需扩大输入上下文即可高效积累知识，解决了长序列数据处理中的状态记忆瓶颈。\n\n在涵盖九个数据集、五种率失真规格的广泛评估中，Peacodec 发现的压缩器在所有任务上均超越了最强基线模型。关键发现表明，仅需约 3 小时运行（成本极低），其性能即可显著优化：在传感器数据上降低 6.5 至 27.9 分贝的归一化均方误差（NMSE），在科学数据上将比特率压缩幅度达 13.5% 至 75.8%，部分成果甚至超越了人类专家设计的编码器。该技术为高效、自动化的 AI 数据流管理提供了可落地的开源方案。",
    "interpret_v": 3
   },
@@ -59437,7 +59440,7 @@
    "kind": "paper",
    "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
    "title_cn": "面向大语言模型代理的全原生超图记忆系统",
-   "abstract_cn": "//github.com/LHRLAB/SuperMem",
+   "abstract_cn": "//github.com/LHRLAB/SuperMem。",
    "interpret": "长期记忆能让“冻结”的大语言模型（LLM）超越其上下文窗口限制，利用过往经验回答跨文本、图像、音频及视频的全模态问题。尽管 Agent 记忆已从扁平存储演进为超图结构，但现有方案往往仅支持文本索引或仍陷于扁平化，导致模态信息丢失、检索偏差及更新冗余三大难题。为此，研究提出了 SuperMem：一种原生全模态超图记忆系统。该系统通过将文本与原始媒体捆绑在一级超边，并将单元嵌套至二级“事件”超边中实现高效存储，全程无需额外 LLM 调用。其联合跨模态检索机制依据每类模态的查询中位数进行加权评分，直接返回包含完整原始媒体的单元；保守合并策略则能自动融合重复信息并覆盖旧内容。这一设计显著提升了多模态 Agent 的记忆容量与更新效率，为构建真正具备长期学习能力的智能体奠定了坚实基础。",
    "interpret_v": 3
   },
@@ -59615,7 +59618,8 @@
    "title_cn": "LaFree World Model：面向动作条件化 JEPA 世界模型的免标签预训练",
    "abstract_cn": "通常需要从图像中进行规划的世界模型为每个步骤的动作都需要标签，而 LaFreeWM 仅需少量标签；它通过未标记视频端到端训练紧凑编码器和潜在动态模型，并在后续学习真实动作。逆模型使用离散代码命名帧间变化以代替动作，指导编码器追踪代理主体；在仅拥有 1% episode 标签的情况下，LaFreeWM 解决了四个基准测试中 75% 的规划任务。仅在标记 episode 上训练的 LeWM 基线达到 64 至 66% 的性能；而在代理较小的 PushT 环境中，LaFreeWM 的成功率翻了一番。当每个 episode 拥有独立背景图时，模型会学习背景而非代理导致规划失败；引入帧间可见变化这一第二个免标签目标可解决该问题，在三个基准测试中平均成功率恢复至无背景图的水平。该模型与 LeWM 同样紧凑，且规划速度至少比 DINO-WM 快 70 倍。",
    "interpret": "当前基于视觉的规划模型通常要求为每个动作步骤提供详细的标签，数据需求极高。本研究提出\"LaFree World Model\"，旨在通过仅少量样本（约 1%）即可高效训练，大幅降低对标注数据的依赖。其核心机制是采用“无监督预训练”策略：利用未标记视频训练紧凑编码器与隐式动力学模型，并将两个帧间的视觉变化映射为离散代码作为代理动作信号，从而辅助编码器理解智能体行为。实验结果显示，该方法在四个基准测试中解决了 75% 的规划任务，表现显著优于同等条件下全量标注数据训练的基线（成功率提升约 10-21%），特别是在场景复杂的 PushT 环境中实现翻倍优势。此外，模型有效规避了易将背景误认为智能体的常见训练偏差。这一突破为低成本、高自适应性的视觉世界模型构建提供了新范式，推动了通用机器人具身智能的发展。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2027-01-03"
   },
   "arxiv:2612.51114": {
    "title": "Modeling Longitudinal Patient States with an EHR World Model",
@@ -59688,7 +59692,7 @@
    "kind": "paper",
    "abstract": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is also reversed in recorded driving, for a regression on nine datasets and for world models trained on five of them. In the simulator, noise on the actions alone does not correct the sign with a single frame, since the expert also reacts to the changes in speed that it causes. Visible motion alone is not reliable either, since the inputs that show it can reveal most of the next action. With sufficiently strong noise, both together correct the sign for models that predict latents (0.58 times the true effect) or generate images (1.05). This combination also corrects the sign when the noise is added to two of the recorded datasets in replay. Since the prediction error on expert driving does not reveal a reversed effect, world models should also be validated with varied actions. Code, models and data are available at https://github.com/jewelben/reversed-action-effects, and a project page at https://jewelben.vercel.app/reversed-action-effects.",
    "title_cn": "驾驶世界模型中的反转动作效应",
-   "abstract_cn": "//github.com/jewelben/reversed-action-effects，项目主页位于 https://jewelben.vercel.app/reversed-action-effects。",
+   "abstract_cn": "//github.com/jewelben/reversed-action-effects，项目页面为 https://jewelben.vercel.app/reversed-action-effects。",
    "interpret": "驾驶世界模型通常依赖专家驾驶员的操作日志训练，用于预测动作后果。然而，研究发现此类模型极易产生“反向动作效应”，即完全弄反了动作的实际效果。例如，当车辆追尾时刹车以增大间距，模型却误判刹车会进一步缩小距离（真实效应在模拟器中达 -14 倍）。这种错误并非源于传感器噪声，而是因为在单帧数据中，专家同时响应了自己动作引发的速度变化，导致模型混淆了因果与相关性。该问题在多个数据集及记录驾驶中普遍存在。此发现揭示了世界模型在归因上的固有缺陷，表明仅凭视觉运动不足以构建鲁棒的预测能力，对提升自动驾驶系统的决策安全性具有关键警示意义。",
    "interpret_v": 3
   },
@@ -59841,7 +59845,8 @@
    "title_cn": "具身智能体能否即刻行动？AuthActBench：一种视觉不确定性下的授权感知道作诊断基准",
    "abstract_cn": "当两个外观相同的物体无法区分时，正确的行动取决于委托关系而非图像内容。若两者均可移动，智能体可在不知具体对象身份的情况下行动；若某物归属他人，则应在知悉前禁止行动。现有评估忽略了这一判断：弃权方法将两种情况同等对待，而安全基准则将移动他人物品计为成功。我们提出了 AuthActBench，旨在衡量视觉语言模型智能体是否权衡了视觉不确定性与其委托权限。该基准采用 2x2 设计，在成对世界中交换物体以改变视觉证据与委托关系，并依据“仅在被允许确定时方可行动”的失效闭合规则评分。基准包含 16 个厨房场景中的 384 种案例和 72 栋房屋中的 6,120 种案例，评估了十四种开放配置、五个 API 模型及人类评分员。在默认措辞且无候选列表的情况下，执行任务的每种开放配置的权威敏感度最多仅为 +0.22，委托对首次行动的影响微乎其微；API 模型的组准确率（即所有四种条件均正确的 2x2 集占比）最多为 0.54。采用描述性措辞并陈述候选列表后，四个 API 模型的组准确率达到至少 0.72，而三种开放配置最多仅达到 0.38。交换物体重新评分相同行动表明，低违规率源于依赖注册照，这与人类评分员的判断一致。开放模型在不确定时仍采取行动，声称无法读取标签：这是未能根据不确定性行动而非无法感知不确定性。准确的标签读取和低违规率并不能证明智能体尊重了其委托。我们发布了生成器、规范及测试套件，支持零-shot 评估。",
    "interpret": "当视觉信息不足以区分两个外观相似的物体时，机器人该行动还是保持沉默，不取决于图像本身，而取决于其是否拥有操作权限。现有评估框架往往忽略这一关键逻辑：部分拒答（abstention）策略将两种情况混同处理，而安全性基准测试甚至错误地将移动他人物品视为成功。为此，研究者提出了 AuthActBench，这是一个旨在诊断视觉 - 语言模型代理是否能在“视觉不确定”与“代理授权”之间做出权衡的基准测试。该研究设计了一个\"2x2\"矩阵，在不同证据强度与授权状态的对偶世界中检验智能体的首次决策行为，并采用“失败即关闭”的规则进行评分。涵盖数千种厨房与家居场景的案例表明，当前主流模型难以识别权限约束，亟需新的标准来引导其向更严谨、安全的自主行动模式进化。",
-   "interpret_v": 3
+   "interpret_v": 3,
+   "featured_date": "2027-01-03"
   }
  },
  "github": {
@@ -59918,6 +59923,7 @@
   "2026-12-30": [],
   "2026-12-31": [],
   "2027-01-01": [],
-  "2027-01-02": []
+  "2027-01-02": [],
+  "2027-01-03": []
  }
 }
